@@ -2,11 +2,12 @@
 
 Protocol per data/evaluations/README.md: at one readout position per item,
 each intermediate is scored by its min-over-layers lens rank; the metric is
-pass@k = mean over items of the fraction of intermediates with rank <= k.
+pass@k = the fraction of scoreable intermediate labels with rank <= k.
 
 Writes per-item results to out/lens_eval_results.json and prints a summary.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -14,18 +15,29 @@ import torch
 import transformers
 
 import jlens
-
-import os
+from replication.metrics import summarize_lens_suite
 
 MODEL = "unsloth/gemma-4-E2B-it"
+MODEL_REVISION = os.environ.get(
+    "MODEL_REVISION", "4abfca14e6c6bfb5888b80288185b1243fb8d539"
+)
+DEVICE = os.environ.get(
+    "DEVICE",
+    "mps" if torch.backends.mps.is_available() else (
+        "cuda" if torch.cuda.is_available() else "cpu"
+    ),
+)
 EVAL_DIR = Path("data/evaluations")
 USE_JACOBIAN = "--logit-lens" not in sys.argv
 LENS_PATH = os.environ.get("LENS_PATH", "out/gemma4-e2b-it.jlens.pt")
-OUT_PATH = Path(os.environ.get(
-    "EVAL_OUT",
-    "out/lens_eval_results.json" if USE_JACOBIAN
-    else "out/lens_eval_results_logitlens.json",
-))
+OUT_PATH = Path(
+    os.environ.get(
+        "EVAL_OUT",
+        "out/lens_eval_results.json"
+        if USE_JACOBIAN
+        else "out/lens_eval_results_logitlens.json",
+    )
+)
 PASS_KS = (1, 10, 100)
 
 # order-ops synonym expansion (README: numbers -> digit and word forms,
@@ -80,10 +92,16 @@ def readout_position(eval_slug: str, input_ids, tok) -> int:
 
 
 def main() -> None:
+    dtype = torch.float32 if DEVICE == "cpu" else torch.bfloat16
     hf = transformers.AutoModelForCausalLM.from_pretrained(
-        MODEL, dtype=torch.bfloat16
-    ).to("mps")
-    tok = transformers.AutoTokenizer.from_pretrained(MODEL)
+        MODEL,
+        revision=MODEL_REVISION,
+        dtype=dtype,
+    ).to(DEVICE)
+    tok = transformers.AutoTokenizer.from_pretrained(
+        MODEL,
+        revision=MODEL_REVISION,
+    )
     for owner in (hf, getattr(hf, "model", None)):
         for name in ("vision_tower", "audio_tower", "multi_modal_projector"):
             if owner is not None and getattr(owner, name, None) is not None:
@@ -95,7 +113,8 @@ def main() -> None:
     results: dict[str, list[dict]] = {}
     for path in sorted(EVAL_DIR.glob("lens-eval-*.json")):
         slug = path.stem
-        items = json.load(open(path))["items"]
+        with path.open(encoding="utf-8") as handle:
+            items = json.load(handle)["items"]
         rows = []
         for idx, item in enumerate(items):
             input_ids = model.encode(item["prompt"], max_length=512)
@@ -123,17 +142,29 @@ def main() -> None:
                 print(f"[{slug}] {idx + 1}/{len(items)}", flush=True)
         results[slug] = rows
 
-        scored = [
-            [r["ranks"][w] for w in r["ranks"] if r["ranks"][w] is not None]
-            for r in rows
-        ]
-        scored = [s for s in scored if s]
+        expected_intermediates = sum(
+            len(item["intermediates"]) for item in items
+        )
+        summary = summarize_lens_suite(
+            rows,
+            expected_intermediates=expected_intermediates,
+            ks=PASS_KS,
+        )
         for k in PASS_KS:
-            passk = sum(
-                sum(1 for x in s if x["rank"] <= k) / len(s) for s in scored
-            ) / len(scored)
-            print(f"[{slug}] pass@{k} = {passk:.3f}", flush=True)
+            metric = summary["pass_at"][str(k)]
+            print(
+                f"[{slug}] pass@{k} = {metric['hits']}/{metric['total']} "
+                f"({metric['rate']:.3f})",
+                flush=True,
+            )
+        print(
+            f"[{slug}] coverage = {summary['scored_intermediates']}/"
+            f"{summary['expected_intermediates']} labels; "
+            f"{summary['scored_items']}/{summary['items']} items",
+            flush=True,
+        )
 
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(results, indent=1))
     print(f"RESULTS SAVED to {OUT_PATH}", flush=True)
 

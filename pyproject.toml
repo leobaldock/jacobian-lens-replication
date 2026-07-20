@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "jlens"
 version = "0.1.0"
-description = "Companion code for 'Verbalizable Representations Form a Global Workspace in Language Models'"
+description = "AI-assisted reproductions and exploratory follow-ups to Anthropic's Jacobian-lens work"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
@@ -18,11 +18,13 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/anthropics/jacobian-lens"
+Repository = "https://github.com/leobaldock/jacobian-lens-replication"
+Upstream = "https://github.com/anthropics/jacobian-lens"
 Paper = "https://transformer-circuits.pub/2026/workspace/index.html"
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff", "datasets"]
+dev = ["pytest", "ruff"]
+research = ["datasets", "matplotlib", "requests", "safetensors"]
 
 [tool.ruff]
 line-length = 88
@@ -33,7 +35,7 @@ select = ["E", "F", "W", "I", "B", "UP"]
 ignore = ["E501", "E741"]
 
 [tool.setuptools]
-packages = ["jlens"]
+packages = ["jlens", "replication"]
 
 [tool.setuptools.package-data]
 jlens = ["data/*"]

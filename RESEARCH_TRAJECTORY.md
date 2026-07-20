@@ -1,3 +1,8 @@
+> **Historical planning document.** It contains hypotheses and priorities that were
+> later revised or invalidated. It is retained for transparency, not as a current
+> claim summary or publicly verifiable preregistration. See
+> [RESULTS.md](RESULTS.md).
+
 # Research trajectory — workspace replication and extensions
 
 Written 2026-07-10 (morning after Night 2). Companion to RESEARCH_LOG.md (what

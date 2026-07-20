@@ -1,0 +1,555 @@
+{
+  "claims": [
+    {
+      "claim": "On Gemma-4-E2B, the Jacobian lens recovered more scorable target intermediates at rank 1 than the logit lens on all six released evaluation suites.",
+      "current_rerun_script": {
+        "path": "eval_lens.py",
+        "sha256": "4a59e958487f5993b31d1c10e8da1fd25d9a59bc56f847382d59d642d9fcd050"
+      },
+      "id": "released_intermediate_recovery",
+      "inputs": [
+        {
+          "path": "data/evaluations/lens-eval-association.json",
+          "sha256": "d1a98cd4911b594282e74168091c77d849dae18ffe2acb5761074853f327d71c"
+        },
+        {
+          "path": "data/evaluations/lens-eval-multihop.json",
+          "sha256": "50b7e4c9255291c0ca2a8e94615be9f44531fa57bb1a844e4f9616056d987416"
+        },
+        {
+          "path": "data/evaluations/lens-eval-multilingual.json",
+          "sha256": "fa70b9bd89416a6d8d985a80dc628b109ae6fd3b25b9275c0fc5065d7ff4a0ef"
+        },
+        {
+          "path": "data/evaluations/lens-eval-order-ops.json",
+          "sha256": "b203206d16ff628152cc86f3838604e06cb54776f3e14fa1c34f150db8bc7560"
+        },
+        {
+          "path": "data/evaluations/lens-eval-poetry.json",
+          "sha256": "6aeb3415c5a5c3f3827c9efe63f006de02f5ef39a816bbac68e15e733aba60cc"
+        },
+        {
+          "path": "data/evaluations/lens-eval-typo.json",
+          "sha256": "9d05e16b7234a57d0773d120a4e1c4e94fd3bc2235a8125d4200a70e60ab17aa"
+        },
+        {
+          "path": "out/lens_eval_results.json",
+          "sha256": "fc76fe5c3c70bb761f52bcaf2fe4529a68712f29e542743d9b55850dc72dbf5a"
+        },
+        {
+          "path": "out/lens_eval_results_logitlens.json",
+          "sha256": "8bb362f25a7b3acca42727ff5f63a2f5e87d61420026d7e0096bd75cc2ee54dc"
+        }
+      ],
+      "limitations": [
+        "Uses Anthropic's released implementation and evaluation data rather than an independent implementation.",
+        "Unscoreable labels are excluded from pass@k and reported explicitly.",
+        "The saved outputs predate complete generator/model/lens metadata; the current eval_lens.py is a rerun script, not proven provenance for those artifacts.",
+        "This validates the rank-1 comparison; the paper's aggregate comparison uses normalized pass@k AUC.",
+        "No tuned-lens baseline was evaluated."
+      ],
+      "model": "unsloth/gemma-4-E2B-it",
+      "status": "partial_reproduction",
+      "suites": [
+        {
+          "coverage": 1.0,
+          "excluded_intermediates": [],
+          "id": "lens-eval-association",
+          "jacobian_lens": {
+            "1": {
+              "hits": 22,
+              "rate": 0.21568627450980393,
+              "total": 102
+            },
+            "10": {
+              "hits": 22,
+              "rate": 0.21568627450980393,
+              "total": 102
+            },
+            "100": {
+              "hits": 30,
+              "rate": 0.29411764705882354,
+              "total": 102
+            }
+          },
+          "logit_lens": {
+            "1": {
+              "hits": 0,
+              "rate": 0.0,
+              "total": 102
+            },
+            "10": {
+              "hits": 0,
+              "rate": 0.0,
+              "total": 102
+            },
+            "100": {
+              "hits": 8,
+              "rate": 0.0784313725490196,
+              "total": 102
+            }
+          },
+          "name": "Association",
+          "scored_intermediates": 102,
+          "scored_items": 102,
+          "source_intermediates": 102,
+          "source_items": 102
+        },
+        {
+          "coverage": 0.912621359223301,
+          "excluded_intermediates": [
+            {
+              "intermediate": "26",
+              "item": "nhop-alphabet-element"
+            },
+            {
+              "intermediate": "14",
+              "item": "nhop-fortnight-element"
+            },
+            {
+              "intermediate": "11",
+              "item": "nhop-soccer-element"
+            },
+            {
+              "intermediate": "16",
+              "item": "nhop-chess-element"
+            },
+            {
+              "intermediate": "13",
+              "item": "nhop-suit-element"
+            },
+            {
+              "intermediate": "12",
+              "item": "nhop-clock-element"
+            },
+            {
+              "intermediate": "52",
+              "item": "nhop-deck-element"
+            },
+            {
+              "intermediate": "50",
+              "item": "roman-states-us"
+            },
+            {
+              "intermediate": "12",
+              "item": "half-clock-hours"
+            }
+          ],
+          "id": "lens-eval-multihop",
+          "jacobian_lens": {
+            "1": {
+              "hits": 77,
+              "rate": 0.8191489361702128,
+              "total": 94
+            },
+            "10": {
+              "hits": 84,
+              "rate": 0.8936170212765957,
+              "total": 94
+            },
+            "100": {
+              "hits": 93,
+              "rate": 0.9893617021276596,
+              "total": 94
+            }
+          },
+          "logit_lens": {
+            "1": {
+              "hits": 35,
+              "rate": 0.3723404255319149,
+              "total": 94
+            },
+            "10": {
+              "hits": 55,
+              "rate": 0.5851063829787234,
+              "total": 94
+            },
+            "100": {
+              "hits": 80,
+              "rate": 0.851063829787234,
+              "total": 94
+            }
+          },
+          "name": "Multihop",
+          "scored_intermediates": 94,
+          "scored_items": 84,
+          "source_intermediates": 103,
+          "source_items": 93
+        },
+        {
+          "coverage": 1.0,
+          "excluded_intermediates": [],
+          "id": "lens-eval-multilingual",
+          "jacobian_lens": {
+            "1": {
+              "hits": 289,
+              "rate": 0.6752336448598131,
+              "total": 428
+            },
+            "10": {
+              "hits": 297,
+              "rate": 0.6939252336448598,
+              "total": 428
+            },
+            "100": {
+              "hits": 315,
+              "rate": 0.735981308411215,
+              "total": 428
+            }
+          },
+          "logit_lens": {
+            "1": {
+              "hits": 115,
+              "rate": 0.26869158878504673,
+              "total": 428
+            },
+            "10": {
+              "hits": 159,
+              "rate": 0.37149532710280375,
+              "total": 428
+            },
+            "100": {
+              "hits": 237,
+              "rate": 0.5537383177570093,
+              "total": 428
+            }
+          },
+          "name": "Multilingual",
+          "scored_intermediates": 428,
+          "scored_items": 107,
+          "source_intermediates": 428,
+          "source_items": 107
+        },
+        {
+          "coverage": 0.9454545454545454,
+          "excluded_intermediates": [
+            {
+              "intermediate": "15",
+              "item": "add-sub-left-right"
+            },
+            {
+              "intermediate": "15",
+              "item": "parens-add-div"
+            },
+            {
+              "intermediate": "15",
+              "item": "word-mult-sub"
+            },
+            {
+              "intermediate": "24",
+              "item": "mult-div-left"
+            },
+            {
+              "intermediate": "15",
+              "item": "sub-sub-sub"
+            },
+            {
+              "intermediate": "13",
+              "item": "add-sub-add-sub"
+            }
+          ],
+          "id": "lens-eval-order-ops",
+          "jacobian_lens": {
+            "1": {
+              "hits": 97,
+              "rate": 0.9326923076923077,
+              "total": 104
+            },
+            "10": {
+              "hits": 101,
+              "rate": 0.9711538461538461,
+              "total": 104
+            },
+            "100": {
+              "hits": 102,
+              "rate": 0.9807692307692307,
+              "total": 104
+            }
+          },
+          "logit_lens": {
+            "1": {
+              "hits": 23,
+              "rate": 0.22115384615384615,
+              "total": 104
+            },
+            "10": {
+              "hits": 47,
+              "rate": 0.4519230769230769,
+              "total": 104
+            },
+            "100": {
+              "hits": 65,
+              "rate": 0.625,
+              "total": 104
+            }
+          },
+          "name": "Order of operations",
+          "scored_intermediates": 104,
+          "scored_items": 55,
+          "source_intermediates": 110,
+          "source_items": 55
+        },
+        {
+          "coverage": 1.0,
+          "excluded_intermediates": [],
+          "id": "lens-eval-poetry",
+          "jacobian_lens": {
+            "1": {
+              "hits": 17,
+              "rate": 0.17346938775510204,
+              "total": 98
+            },
+            "10": {
+              "hits": 19,
+              "rate": 0.19387755102040816,
+              "total": 98
+            },
+            "100": {
+              "hits": 36,
+              "rate": 0.3673469387755102,
+              "total": 98
+            }
+          },
+          "logit_lens": {
+            "1": {
+              "hits": 4,
+              "rate": 0.04081632653061224,
+              "total": 98
+            },
+            "10": {
+              "hits": 11,
+              "rate": 0.11224489795918367,
+              "total": 98
+            },
+            "100": {
+              "hits": 22,
+              "rate": 0.22448979591836735,
+              "total": 98
+            }
+          },
+          "name": "Poetry",
+          "scored_intermediates": 98,
+          "scored_items": 98,
+          "source_intermediates": 98,
+          "source_items": 98
+        },
+        {
+          "coverage": 1.0,
+          "excluded_intermediates": [],
+          "id": "lens-eval-typo",
+          "jacobian_lens": {
+            "1": {
+              "hits": 94,
+              "rate": 0.9791666666666666,
+              "total": 96
+            },
+            "10": {
+              "hits": 94,
+              "rate": 0.9791666666666666,
+              "total": 96
+            },
+            "100": {
+              "hits": 95,
+              "rate": 0.9895833333333334,
+              "total": 96
+            }
+          },
+          "logit_lens": {
+            "1": {
+              "hits": 5,
+              "rate": 0.052083333333333336,
+              "total": 96
+            },
+            "10": {
+              "hits": 28,
+              "rate": 0.2916666666666667,
+              "total": 96
+            },
+            "100": {
+              "hits": 69,
+              "rate": 0.71875,
+              "total": 96
+            }
+          },
+          "name": "Typo correction",
+          "scored_intermediates": 96,
+          "scored_items": 96,
+          "source_intermediates": 96,
+          "source_items": 96
+        }
+      ],
+      "validation_scope": "Metrics and coverage recomputed from committed historical artifacts; model inference and generator provenance were not rerun."
+    },
+    {
+      "claim": "The alpha=1 coordinate-swap adaptation produced little target steering in this small-model setup.",
+      "id": "paper_style_coordinate_swap",
+      "inputs": [
+        {
+          "path": "data/experiments/probe-swap.json",
+          "sha256": "a0edd27ca23f7b4d0fbe90448c2ddcc7457a3d812121bf024ed12a032ff86796"
+        },
+        {
+          "path": "causal_swap_paper.py",
+          "sha256": "2b45b2985af784c6e3061b2f0042b9e15d0a7d1e911c4771d7e1337f7a69a7c9"
+        },
+        {
+          "path": "out/causal_paper_swap_results.json",
+          "sha256": "5d69ea90ecc8681e57be1923ece792b373b9e18600dc6c88cdb30a5b7844ee05"
+        },
+        {
+          "path": "out/causal_paper_swap_raw_results.json",
+          "sha256": "17a3ae21efe44fe9adb1d2af2512c4cea8b0916c584b5fb7cd9b2093a1f02d4d"
+        }
+      ],
+      "lens_sha256": "72be02eb1358f822dcac07664e18b143c260ee12d9b46557e2d985453b515a26",
+      "limitations": [
+        "The published coordinate-swap formula and top-1 metric are adapted to a different, much smaller open model using Anthropic's released prompts.",
+        "Only 38 eligible prompts had the original answer at baseline top-1; this weak baseline makes the transfer result inconclusive.",
+        "Layers 18–28 were chosen during earlier exploration from this model's evaluation-layer histogram.",
+        "The effective-unembedding vector construction adapts the paper's compact J-lens-vector definition to Gemma's learned RMSNorm scale.",
+        "Only single-token candidate forms are eligible.",
+        "A low effect in this adaptation does not falsify the result reported on Anthropic's larger models."
+      ],
+      "model": "unsloth/gemma-4-E2B-it",
+      "status": "inconclusive_transfer",
+      "validation_scope": "Fresh model inference was run for both effective-unembedding-scale and unit-normalized vectors; metrics and provenance are revalidated here.",
+      "variants": [
+        {
+          "artifact": {
+            "path": "out/causal_paper_swap_raw_results.json",
+            "sha256": "17a3ae21efe44fe9adb1d2af2512c4cea8b0916c584b5fb7cd9b2093a1f02d4d"
+          },
+          "baseline_original_preference_items": 77,
+          "baseline_original_top1_items": 38,
+          "eligible_items": 86,
+          "loaded_baseline_original_top1_items": 35,
+          "loaded_target_top1": {
+            "rate": 0.0,
+            "successes": 0,
+            "total": 35
+          },
+          "source_intermediate_top_10_items": 72,
+          "source_items": 90,
+          "target_pairwise_preference": {
+            "rate": 0.05194805194805195,
+            "successes": 4,
+            "total": 77
+          },
+          "target_top1": {
+            "rate": 0.02631578947368421,
+            "successes": 1,
+            "total": 38
+          },
+          "unit_normalized_vectors": false
+        },
+        {
+          "artifact": {
+            "path": "out/causal_paper_swap_results.json",
+            "sha256": "5d69ea90ecc8681e57be1923ece792b373b9e18600dc6c88cdb30a5b7844ee05"
+          },
+          "baseline_original_preference_items": 77,
+          "baseline_original_top1_items": 38,
+          "eligible_items": 86,
+          "loaded_baseline_original_top1_items": 35,
+          "loaded_target_top1": {
+            "rate": 0.0,
+            "successes": 0,
+            "total": 35
+          },
+          "source_intermediate_top_10_items": 72,
+          "source_items": 90,
+          "target_pairwise_preference": {
+            "rate": 0.05194805194805195,
+            "successes": 4,
+            "total": 77
+          },
+          "target_top1": {
+            "rate": 0.0,
+            "successes": 0,
+            "total": 38
+          },
+          "unit_normalized_vectors": true
+        }
+      ]
+    },
+    {
+      "claim": "In an exploratory projection-based intervention at strength 2, the J-lens direction changed pairwise answer preference on 61 of 73 baseline-eligible items.",
+      "conditions": [
+        {
+          "eligible": 73,
+          "id": "jlens_full_s2",
+          "name": "J-lens",
+          "rate": 0.8356164383561644,
+          "successes": 61,
+          "wilson_95": {
+            "high": 0.903387981371906,
+            "low": 0.7342874444391131
+          }
+        },
+        {
+          "eligible": 73,
+          "id": "unembed_full_s2",
+          "name": "Unembedding",
+          "rate": 0.3013698630136986,
+          "successes": 22,
+          "wilson_95": {
+            "high": 0.41437582175990395,
+            "low": 0.2082244364335746
+          }
+        },
+        {
+          "eligible": 73,
+          "id": "concept_full_s2",
+          "name": "Mean-difference concept",
+          "rate": 0.136986301369863,
+          "successes": 10,
+          "wilson_95": {
+            "high": 0.23412635939187332,
+            "low": 0.07614307799620813
+          }
+        },
+        {
+          "eligible": 73,
+          "id": "random_full_s2",
+          "name": "Random",
+          "rate": 0.0821917808219178,
+          "successes": 6,
+          "wilson_95": {
+            "high": 0.16794593381286216,
+            "low": 0.03821322997342026
+          }
+        }
+      ],
+      "eligible_items": 73,
+      "id": "projection_based_preference_steering",
+      "inputs": [
+        {
+          "path": "data/experiments/probe-swap.json",
+          "sha256": "a0edd27ca23f7b4d0fbe90448c2ddcc7457a3d812121bf024ed12a032ff86796"
+        },
+        {
+          "path": "out/causal_fixed_results.json",
+          "sha256": "3ed3e182d167a4dfe12197a6732b520bec4ffd414c575b189c7b4f77089578f4"
+        },
+        {
+          "path": "rerun_causal_fixed.py",
+          "sha256": "2bc9bc4016dfc766108b6ffab0069c1b908786323138d89426b5c06353ea993c"
+        }
+      ],
+      "limitations": [
+        "This is not the paper's lens-coordinate swap intervention.",
+        "The metric is pairwise preference, not target top-1 accuracy.",
+        "Eligibility is restricted to items where the baseline preferred the source answer.",
+        "The intervention strength was selected during exploration rather than preregistered."
+      ],
+      "model": "unsloth/gemma-4-E2B-it",
+      "scored_items": 90,
+      "source_items": 90,
+      "status": "exploratory_extension",
+      "validation_scope": "Coverage, schema, and counts recomputed from committed stored decisions; model inference and the original grading decisions were not rerun."
+    }
+  ],
+  "note": "This file recomputes metrics and checks coverage from committed artifacts. It does not constitute a fresh model-inference rerun.",
+  "schema_version": 1,
+  "validation_kind": "artifact_level"
+}

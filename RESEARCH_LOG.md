@@ -1,6 +1,13 @@
+> **Historical AI-assisted research notebook.** Entries preserve the exploration
+> process and include superseded claims, implementation errors and later
+> retractions. They are not ordered as a clean public preregistration record:
+> predictions were sometimes recorded locally before runs and published
+> retrospectively. See [RESULTS.md](RESULTS.md) for current claims.
+
 # Research log — Gemma 4 E2B workspace replication
 
-Autonomous session, night of 2026-07-09 (start 23:03 CEST).
+AI-assisted session, night of 2026-07-09 (start 23:03 CEST), directed by Leo
+Baldock.
 
 ---
 

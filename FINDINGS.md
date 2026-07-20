@@ -1,3 +1,8 @@
+> **Historical working document, not the current result set.** Several claims below
+> were later narrowed, contradicted or found to use invalid protocols. See
+> [RESULTS.md](RESULTS.md) for the canonical evidence review. This file is preserved
+> to show how the interpretation changed.
+
 # Findings scorecard — workspace replication on Gemma 4 E2B (2.3B)
 
 ## BASE-vs-IT + IGNITION-LADDER SESSION (2026-07-11/12, RESEARCH_LOG 48-49) — read this first
