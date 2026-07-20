@@ -1,10 +1,10 @@
 {
   "claims": [
     {
-      "claim": "On Gemma-4-E2B, the Jacobian lens recovered more scorable target intermediates at rank 1 than the logit lens on all six released evaluation suites.",
+      "claim": "In the historical label-weighted Gemma-4-E2B artifacts, the Jacobian lens recovered more scorable target intermediates at rank 1 than the logit lens on all six released evaluation suites.",
       "current_rerun_script": {
         "path": "eval_lens.py",
-        "sha256": "4a59e958487f5993b31d1c10e8da1fd25d9a59bc56f847382d59d642d9fcd050"
+        "sha256": "4b1e68d9816b26d77214ff4f24c1894a68f8919fbbf3d21882a8e96aad5e6f53"
       },
       "id": "released_intermediate_recovery",
       "inputs": [
@@ -46,10 +46,11 @@
         "Unscoreable labels are excluded from pass@k and reported explicitly.",
         "The saved outputs predate complete generator/model/lens metadata; the current eval_lens.py is a rerun script, not proven provenance for those artifacts.",
         "This validates the rank-1 comparison; the paper's aggregate comparison uses normalized pass@k AUC.",
+        "Anthropic's released evaluation README uses an item-level mean; this historical validator flattens scoreable labels and is not the new primary metric.",
         "No tuned-lens baseline was evaluated."
       ],
       "model": "unsloth/gemma-4-E2B-it",
-      "status": "partial_reproduction",
+      "status": "historical_diagnostic",
       "suites": [
         {
           "coverage": 1.0,

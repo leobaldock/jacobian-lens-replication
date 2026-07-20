@@ -1,8 +1,10 @@
 """Run the data/evaluations lens-quality suites against the fitted Gemma lens.
 
-Protocol per data/evaluations/README.md: at one readout position per item,
-each intermediate is scored by its min-over-layers lens rank; the metric is
-pass@k = the fraction of scoreable intermediate labels with rank <= k.
+At one readout position per item, each intermediate is scored by its
+min-over-layers lens rank. The current console summary is the repository's
+historical label-weighted diagnostic, not the item-weighted primary metric
+specified by data/evaluations/README.md. See REPRODUCTION_PLAN.md for the
+fresh protocol.
 
 Writes per-item results to out/lens_eval_results.json and prints a summary.
 """

@@ -9,6 +9,13 @@
 > released `jlens` implementation and evaluation datasets; it is not an independent
 > reimplementation or peer-reviewed validation.
 
+> **Protocol correction identified after this review.** Anthropic's released
+> evaluation README defines pass@k as an item-level mean. The current historical
+> table is label weighted, so it is retained as a validated diagnostic rather than
+> presented as the released primary metric. The fresh protocol in
+> [REPRODUCTION_PLAN.md](REPRODUCTION_PLAN.md) makes item weighting primary and
+> label weighting a sensitivity analysis.
+
 The most robust current result is that, on Gemma-4-E2B, the Jacobian lens recovered
 Anthropic's released target intermediates at rank 1 more often than the logit lens
 on all six evaluation suites. Several broader intervention, ablation and cross-model
@@ -34,15 +41,17 @@ boundary is [disclosed below](#research-ownership-and-ai-assistance).
 
 | Question | Status | Defensible conclusion |
 |---|---|---|
-| Does the J-lens improve on the logit lens on the released suites? | **Partial reproduction** | On the tested Gemma-4-E2B setup, J-lens had higher label-weighted pass@1 on all six suites. This is one selected metric; coverage and historical provenance limits are reported below. |
+| Does the J-lens improve on the logit lens on the released suites? | **Historical diagnostic** | On the tested Gemma-4-E2B setup, J-lens had higher label-weighted pass@1 on all six suites. This is not the released primary aggregation; coverage and provenance limits are reported below. |
 | Does the paper's causal coordinate-swap effect transfer? | **Inconclusive, low effect** | The α=1 adaptation produced target top-1 on 1/38 or 0/38 baseline-correct prompts under two vector conventions, and 0/35 when the exact swapped source vector was also J-lens top-10. |
 | Can a stronger custom J-lens intervention shift answer-token preference? | **Exploratory extension** | A projection-based intervention outperformed three tested directions, but it is not the paper's coordinate-swap protocol or success metric. |
 | Which broader claims survived review? | **Excluded from current findings** | The ablation, universal-geometry, capacity-scaling, ignition and confabulation headlines were inconclusive, confounded or invalid under their implemented protocols. |
 
 <!-- BEGIN VALIDATED RESULTS -->
-### Validated selected metric: released intermediate recovery
+### Validated historical diagnostic: released intermediate recovery
 
-On Gemma-4-E2B, the Jacobian lens recovered more scorable target intermediates at rank 1 than the logit lens on all six released evaluation suites.
+In the historical label-weighted Gemma-4-E2B artifacts, the Jacobian lens recovered more scorable target intermediates at rank 1 than the logit lens on all six released evaluation suites.
+
+**Weighting note.** This table flattens scoreable intermediate labels. Anthropic's released README specifies an item-level mean; the fresh protocol will use that definition as primary.
 
 | Suite | J-lens pass@1 | Logit lens pass@1 | Scored coverage |
 |---|---:|---:|---:|
@@ -84,9 +93,10 @@ _The validator recomputes these metrics from committed artifacts; it does not it
 
 ## What changed during review
 
-- The original evaluation summary averaged item-level rates. The canonical result
-  now follows the paper's definition and weights each scoreable intermediate label
-  equally.
+- The first review changed the evaluation summary from item weighting to label
+  weighting. A later audit found that Anthropic's released README explicitly uses
+  an item-level mean. The current table is therefore a historical label-weighted
+  diagnostic; the next protocol restores item weighting as primary.
 - The existing steering experiment uses a custom projection intervention at strength
   2 and pairwise preference, so it has been relabelled as an exploratory extension
   rather than a reproduction of the paper's causal result.
@@ -111,8 +121,9 @@ python scripts/validate_results.py --check
 
 That command uses only the Python standard library. It checks exact item and target
 coverage against the released datasets, validates result schemas, recomputes the
-headline metrics and verifies SHA-256-bound inputs. It validates committed
-artifacts; it does **not** rerun model inference.
+historical diagnostic metrics and verifies SHA-256-bound inputs. It validates
+committed artifacts; it does **not** rerun model inference or implement the new
+protocol.
 
 For a fresh inference run, fitted-lens hashes and environment notes, see
 [REPRODUCING.md](REPRODUCING.md).
@@ -147,6 +158,8 @@ not peer-reviewed research.
 
 ## Repository guide
 
+- [REPRODUCTION_PLAN.md](REPRODUCTION_PLAN.md): locked-study process, protocol
+  gaps, validation gates and claim language for the next fresh reproduction.
 - [RESULTS.md](RESULTS.md): current claims, evidence status and limitations.
 - [REPRODUCING.md](REPRODUCING.md): environment, artifacts and commands.
 - [`results/validated_summary.json`](results/validated_summary.json): canonical

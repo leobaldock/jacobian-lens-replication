@@ -13,12 +13,13 @@ def summarize_lens_suite(
     expected_intermediates: int,
     ks: Iterable[int] = (1, 10, 100),
 ) -> dict[str, Any]:
-    """Summarize one lens-evaluation suite using the paper's label weighting.
+    """Summarize one lens-evaluation suite using historical label weighting.
 
-    Anthropic defines pass@k as the fraction of target intermediates recovered.
-    Weighting each item equally gives a different result when items contain
-    different numbers of intermediate labels, so this function deliberately
-    flattens all scoreable labels.
+    Anthropic's released evaluation README defines an item-level mean. This
+    helper deliberately flattens scoreable labels to preserve and audit the
+    repository's historical diagnostic. The next locked reproduction protocol
+    will implement item weighting as the primary metric and retain this result
+    only as a sensitivity analysis.
     """
     if expected_intermediates < 0:
         raise ValueError("expected_intermediates must be non-negative")

@@ -1,7 +1,7 @@
 from replication.metrics import summarize_lens_suite
 
 
-def test_pass_at_k_is_weighted_over_intermediate_labels() -> None:
+def test_historical_pass_at_k_is_weighted_over_intermediate_labels() -> None:
     rows = [
         {"ranks": {"a": {"rank": 1}, "b": {"rank": 100}}},
         {"ranks": {"c": {"rank": 1}}},

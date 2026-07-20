@@ -100,7 +100,7 @@ def validate_eval_suite(
     jacobian_rows: list[dict[str, Any]],
     logit_rows: list[dict[str, Any]],
 ) -> dict[str, Any]:
-    """Check exact source coverage and compute label-weighted pass@k metrics."""
+    """Check coverage and compute the historical label-weighted diagnostic."""
 
     source = _unique_by_name(source_items, "evaluation source")
     jacobian = _unique_by_name(jacobian_rows, "J-lens result")
@@ -205,12 +205,12 @@ def build_lens_claim(root: Path = ROOT) -> dict[str, Any]:
 
     return {
         "id": "released_intermediate_recovery",
-        "status": "partial_reproduction",
+        "status": "historical_diagnostic",
         "model": "unsloth/gemma-4-E2B-it",
         "claim": (
-            "On Gemma-4-E2B, the Jacobian lens recovered more scorable target "
-            "intermediates at rank 1 than the logit lens on all six released "
-            "evaluation suites."
+            "In the historical label-weighted Gemma-4-E2B artifacts, the "
+            "Jacobian lens recovered more scorable target intermediates at "
+            "rank 1 than the logit lens on all six released evaluation suites."
         ),
         "validation_scope": (
             "Metrics and coverage recomputed from committed historical artifacts; "
@@ -221,6 +221,7 @@ def build_lens_claim(root: Path = ROOT) -> dict[str, Any]:
             "Unscoreable labels are excluded from pass@k and reported explicitly.",
             "The saved outputs predate complete generator/model/lens metadata; the current eval_lens.py is a rerun script, not proven provenance for those artifacts.",
             "This validates the rank-1 comparison; the paper's aggregate comparison uses normalized pass@k AUC.",
+            "Anthropic's released evaluation README uses an item-level mean; this historical validator flattens scoreable labels and is not the new primary metric.",
             "No tuned-lens baseline was evaluated.",
         ],
         "inputs": [file_record(path) for path in sorted(set(input_paths))],
@@ -624,9 +625,15 @@ def render_markdown(summary: dict[str, Any]) -> str:
 
     lines = [
         BEGIN_MARKER,
-        "### Validated selected metric: released intermediate recovery",
+        "### Validated historical diagnostic: released intermediate recovery",
         "",
         lens["claim"],
+        "",
+        (
+            "**Weighting note.** This table flattens scoreable intermediate labels. "
+            "Anthropic's released README specifies an item-level mean; the fresh "
+            "protocol will use that definition as primary."
+        ),
         "",
         "| Suite | J-lens pass@1 | Logit lens pass@1 | Scored coverage |",
         "|---|---:|---:|---:|",

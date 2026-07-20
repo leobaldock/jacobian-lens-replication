@@ -6,17 +6,21 @@ that were later narrowed or retracted.
 
 ## 1. Released intermediate-recovery suites
 
-**Status: partial reproduction of a selected metric.**
+**Status: validated historical diagnostic; fresh primary metric pending.**
 
 On `unsloth/gemma-4-E2B-it`, the Jacobian lens recovered more scoreable target
 intermediates at rank 1 than the logit lens on each of Anthropic's six released
 evaluation suites.
 
-The metric is label-weighted pass@k: the number of scoreable intermediate labels
-whose best rank across evaluated layers is at most k, divided by all scoreable
-intermediate labels. This corrects the repository's original item-weighted summary.
-Exact counts, coverage and input hashes are generated in the README and
-[`results/validated_summary.json`](results/validated_summary.json).
+The currently validated artifact uses label-weighted pass@k: the number of
+scoreable intermediate labels whose best rank across evaluated layers is at most k,
+divided by all scoreable intermediate labels. Anthropic's released evaluation
+README instead specifies an item-level mean. The label-weighted result is therefore
+a sensitivity-style diagnostic, not the primary reproduction metric. The fresh
+protocol in [`REPRODUCTION_PLAN.md`](REPRODUCTION_PLAN.md) restores item weighting,
+adds normalized log-k AUC and requires new provenance-bound inference. Exact counts,
+coverage and input hashes for the historical diagnostic are generated in the README
+and [`results/validated_summary.json`](results/validated_summary.json).
 
 Important boundaries:
 
@@ -27,7 +31,7 @@ Important boundaries:
 - Only 84 of 93 multihop items contain at least one scoreable label.
 - A tuned-lens baseline has not been run.
 - The paper's primary aggregate comparison uses normalized pass@k AUC; this result
-  validates the directional ordering at pass@1.
+  validates only a historical label-weighted directional ordering at pass@1.
 - The validator recomputes saved results but does not itself rerun model inference.
 - The saved inference outputs predate a complete generator/model/lens sidecar. Their
   hashes, schemas and metrics are validated, but the current `eval_lens.py` is a
