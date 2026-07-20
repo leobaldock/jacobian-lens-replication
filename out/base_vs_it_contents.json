@@ -1,0 +1,30 @@
+{
+ "base": {
+  "emotion": {
+   "modulate_hits": 3,
+   "modulate_n": 40,
+   "control_hits": 0,
+   "control_n": 8,
+   "offtarget_median": 1215
+  },
+  "steering": {
+   "scored": 30,
+   "jlens_flips": 25,
+   "random_flips": 9
+  }
+ },
+ "it": {
+  "emotion": {
+   "modulate_hits": 20,
+   "modulate_n": 40,
+   "control_hits": 0,
+   "control_n": 8,
+   "offtarget_median": 771
+  },
+  "steering": {
+   "scored": 30,
+   "jlens_flips": 25,
+   "random_flips": 3
+  }
+ }
+}

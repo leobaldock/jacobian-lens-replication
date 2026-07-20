@@ -1,0 +1,33 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  50%|████▉     | 970/1951 [00:00<00:00, 9671.85it/s]Loading weights:  99%|█████████▉| 1938/1951 [00:00<00:00, 8899.06it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9014.50it/s]
+  country:France/Germany: width min=0.350 band-mean=nan
+  country:Germany/Spain: width min=0.378 band-mean=nan
+  country:Spain/Italy: width min=0.377 band-mean=nan
+  country:Italy/Japan: width min=0.376 band-mean=nan
+  country:Japan/Brazil: width min=0.294 band-mean=nan
+  country:Brazil/China: width min=0.284 band-mean=nan
+  country:China/Russia: width min=0.338 band-mean=nan
+  country:Russia/Egypt: width min=0.354 band-mean=nan
+  country:Egypt/India: width min=0.396 band-mean=nan
+  country:India/Canada: width min=0.347 band-mean=nan
+  country:Canada/Mexico: width min=0.395 band-mean=nan
+  country:Mexico/France: width min=0.347 band-mean=nan
+  altword:France/blue: width min=0.299 band-mean=nan
+  altword:France/table: width min=0.374 band-mean=nan
+  altword:France/run: no crossings
+  altword:France/love: width min=0.409 band-mean=nan
+  idiom:bread/butter: width min=0.462 band-mean=nan
+  idiom:salt/pepper: width min=0.526 band-mean=nan
+  idiom:thunder/lightning: no crossings
+  idiom:lock/key: no crossings
+  scrambled:bread/chips: width min=0.359 band-mean=nan
+  scrambled:salt/thread: width min=0.400 band-mean=nan
+  scrambled:thunder/arrow: width min=0.362 band-mean=nan
+  scrambled:lock/nail: width min=0.721 band-mean=nan
+
+=== IGNITION v2: mean 10->90 width in alpha, by layer group ===
+  country     early_L5-12=0.749  mid_L13-23=0.353  late_L24-33=None
+  altword     early_L5-12=None  mid_L13-23=0.361  late_L24-33=None
+  idiom       early_L5-12=None  mid_L13-23=0.494  late_L24-33=None
+  scrambled   early_L5-12=None  mid_L13-23=0.461  late_L24-33=None
+RESULTS SAVED

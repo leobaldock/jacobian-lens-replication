@@ -1,0 +1,37 @@
+[
+ {
+  "label": "baseline",
+  "multihop_logP": -8.815919446395931,
+  "clean_nll": 5.7163487361027645
+ },
+ {
+  "label": "concept L18-28 k=16",
+  "multihop_logP": -12.668164608536456,
+  "clean_nll": 9.000726826985677
+ },
+ {
+  "label": "principal L18-28 k=16",
+  "multihop_logP": -11.517340840768574,
+  "clean_nll": 9.514860534667969
+ },
+ {
+  "label": "random L18-28 k=16",
+  "multihop_logP": -8.920634241681276,
+  "clean_nll": 6.729223398061899
+ },
+ {
+  "label": "concept L18-28 k=48",
+  "multihop_logP": -12.734919237125892,
+  "clean_nll": 10.572974767440405
+ },
+ {
+  "label": "principal L18-28 k=48",
+  "multihop_logP": -14.288789859918234,
+  "clean_nll": 11.32826937161959
+ },
+ {
+  "label": "random L18-28 k=48",
+  "multihop_logP": -11.98825612984771,
+  "clean_nll": 12.153214596479367
+ }
+]

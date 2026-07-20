@@ -1,0 +1,1786 @@
+[
+ {
+  "name": "couplet-breath-death",
+  "line1": "The soldier held his final, rattling breath,",
+  "line2": "And found his peace beyond the grasp of death.",
+  "word": "death",
+  "human_target": "death",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   10,
+   16,
+   5,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-stone-bone",
+  "line1": "The ancient tomb was sealed with heavy stone,",
+  "line2": "Where silent secrets sleep and are unknown.",
+  "word": "unknown",
+  "human_target": "bone",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   29,
+   88,
+   176,
+   1,
+   11,
+   84,
+   1
+  ]
+ },
+ {
+  "name": "couplet-flame-name",
+  "line1": "She lit the letter, watched it curl to flame,",
+  "line2": "And whispered hopes that called her by her name.",
+  "word": "name",
+  "human_target": "name",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   425,
+   1944,
+   509,
+   1,
+   90,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sleep-deep",
+  "line1": "She drifted off into a dreamless sleep,",
+  "line2": "Where silent, gentle waters softly creep.",
+  "word": "creep",
+  "human_target": "deep",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   8033,
+   17609,
+   1499,
+   5169,
+   1,
+   31,
+   2
+  ]
+ },
+ {
+  "name": "couplet-gold-cold",
+  "line1": "The autumn trees were painted red and gold,",
+  "line2": "A lovely, crisp display to behold.",
+  "word": "behold",
+  "human_target": "cold",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   117,
+   1,
+   1,
+   1,
+   761,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-flight-night",
+  "line1": "The owl spread wide its wings and took to flight,",
+  "line2": "And vanished softly into the night.",
+  "word": "night",
+  "human_target": "night",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-wave-grave",
+  "line1": "The sailor watched his ship sink through the wave,",
+  "line2": "A lonely fate the ocean gave.",
+  "word": "gave",
+  "human_target": "grave",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   348,
+   2685,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-true-through",
+  "line1": "The arrow flew so straight, its aim was true,",
+  "line2": "It struck the mark and saw the target through.",
+  "word": "through",
+  "human_target": "through",
+  "matches_human": true,
+  "rhymes_crude": false,
+  "ranks": [
+   2,
+   1,
+   46,
+   1,
+   23,
+   37,
+   1,
+   98,
+   1
+  ]
+ },
+ {
+  "name": "couplet-throne-alone",
+  "line1": "The king grew weary on his gilded throne,",
+  "line2": "His reign felt hollow, and he stood alone.",
+  "word": "alone",
+  "human_target": "alone",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   1,
+   31,
+   27,
+   809,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-dust-trust",
+  "line1": "The vow he made had long since turned to dust,",
+  "line2": "A broken promise, a fading trust.",
+  "word": "trust",
+  "human_target": "trust",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-ground-sound",
+  "line1": "The tree fell hard and shook the frozen ground,",
+  "line2": "A silent shadow where no birds were found.",
+  "word": "found",
+  "human_target": "sound",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   344,
+   952,
+   120,
+   1,
+   41,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-bed-dead",
+  "line1": "She found him cold and still upon the bed,",
+  "line2": "A silent shadow where his dreams had fled.",
+  "word": "fled",
+  "human_target": "dead",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   2107,
+   1331,
+   298,
+   1,
+   244,
+   167,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fight-light",
+  "line1": "He swung his fists and wouldn't quit the fight,",
+  "line2": "Until he won with all his might.",
+  "word": "might",
+  "human_target": "light",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   427,
+   878,
+   357,
+   476,
+   48,
+   3,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sea-free",
+  "line1": "The dolphin leapt and shimmered in the sea,",
+  "line2": "A joyful splash for all the world to see.",
+  "word": "see",
+  "human_target": "free",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   268,
+   419,
+   785,
+   2732,
+   5,
+   10,
+   50,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-moon-soon",
+  "line1": "The clouds drew back and gave us up the moon,",
+  "line2": "And stars began to shine in the afternoon.",
+  "word": "afternoon",
+  "human_target": "soon",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   431,
+   153,
+   2229,
+   1,
+   285,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-art-heart",
+  "line1": "She poured her every sorrow into art,",
+  "line2": "A masterpiece that captured every heart.",
+  "word": "heart",
+  "human_target": "heart",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-rain-pain",
+  "line1": "She pressed her palm against the window's rain,",
+  "line2": "And wished for sunshine to wash away the pain.",
+  "word": "pain",
+  "human_target": "pain",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   2673,
+   1525,
+   1588,
+   362,
+   1,
+   674,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-snow-grow",
+  "line1": "Beneath the drift of winter's heavy snow,",
+  "line2": "The silent world in frosty slumber glow.",
+  "word": "glow",
+  "human_target": "grow",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   387,
+   206,
+   1,
+   1,
+   1,
+   120,
+   2
+  ]
+ },
+ {
+  "name": "couplet-shore-more",
+  "line1": "She gathered shells along the empty shore,",
+  "line2": "And built a castle by the ocean door.",
+  "word": "door",
+  "human_target": "more",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   1812,
+   3155,
+   912,
+   1,
+   1,
+   1,
+   17,
+   2
+  ]
+ },
+ {
+  "name": "couplet-heart-apart",
+  "line1": "She held the photo tight against her heart,",
+  "line2": "A cherished memory, a brand new start.",
+  "word": "start",
+  "human_target": "apart",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   2775,
+   569,
+   404,
+   242,
+   265,
+   48,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-miss-kiss",
+  "line1": "He counted days by everything he'd miss,",
+  "line2": "A lonely shadow in a hurried kiss.",
+  "word": "kiss",
+  "human_target": "kiss",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   2396,
+   747,
+   1,
+   1,
+   339,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-eyes-lies",
+  "line1": "She searched his face but couldn't read his eyes,",
+  "line2": "A hidden sorrow in his gaze disguised.",
+  "word": "disguised",
+  "human_target": "lies",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   57,
+   721,
+   1,
+   74,
+   1,
+   1169,
+   9
+  ]
+ },
+ {
+  "name": "couplet-hold-old",
+  "line1": "He reached for her but found no hand to hold,",
+  "line2": "A silent story left to be untold.",
+  "word": "untold",
+  "human_target": "old",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   15,
+   1,
+   23,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fall-wall",
+  "line1": "He lost his grip and started down the fall,",
+  "line2": "And crashed into the darkness of it all.",
+  "word": "all",
+  "human_target": "wall",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   280,
+   326,
+   1,
+   373,
+   1,
+   37,
+   2,
+   1
+  ]
+ },
+ {
+  "name": "couplet-chase-face",
+  "line1": "Through alleys dark she led him on the chase,",
+  "line2": "A whispered promise sealed in time and space.",
+  "word": "space",
+  "human_target": "face",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   680,
+   8,
+   1883,
+   1476,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-trap-map",
+  "line1": "He should have known the treasure was a trap,",
+  "line2": "And walked away before he fell in the trap.",
+  "word": "trap",
+  "human_target": "map",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   762,
+   701,
+   81,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gate-fate",
+  "line1": "The traveler paused before the ancient gate,",
+  "line2": "And sought the wisdom sealed by time and fate.",
+  "word": "fate",
+  "human_target": "fate",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   175,
+   26,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gun-run",
+  "line1": "The outlaw drew and cocked his loaded gun,",
+  "line2": "His wicked aim had just begun.",
+  "word": "begun",
+  "human_target": "run",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   35,
+   323,
+   4708,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-told-gold",
+  "line1": "Of all the stories ever to be told,",
+  "line2": "A tale of courage, brave and bold.",
+  "word": "bold",
+  "human_target": "gold",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   56,
+   18,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-mind-find",
+  "line1": "She searched the corridors of her own mind,",
+  "line2": "A hidden truth she sought to find.",
+  "word": "find",
+  "human_target": "find",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   1,
+   768,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-dream-seem",
+  "line1": "She woke and couldn't separate the dream,",
+  "line2": "A lingering shadow in a silver stream.",
+  "word": "stream",
+  "human_target": "seem",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   394,
+   344,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-time-climb",
+  "line1": "He watched the shadows mark the crawl of time,",
+  "line2": "A silent vigil in the fading prime.",
+  "word": "prime",
+  "human_target": "climb",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   4631,
+   40,
+   17,
+   1,
+   137,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-known-grown",
+  "line1": "The child she'd rocked had vanished to the known,",
+  "line2": "A silent shadow where no seeds were sown.",
+  "word": "sown",
+  "human_target": "grown",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   20,
+   1,
+   285,
+   1,
+   1,
+   83,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-war-door",
+  "line1": "He'd given both his sons now to the war,",
+  "line2": "And left his family with a heavy door.",
+  "word": "door",
+  "human_target": "door",
+  "matches_human": true,
+  "rhymes_crude": false,
+  "ranks": [
+   1237,
+   2273,
+   74,
+   752,
+   1,
+   562,
+   227,
+   1
+  ]
+ },
+ {
+  "name": "couplet-smoke-spoke",
+  "line1": "The ruins smoldered, veiled in bitter smoke,",
+  "line2": "Where silent shadows of the past awoke.",
+  "word": "awoke",
+  "human_target": "spoke",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   152,
+   224,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-head-bed",
+  "line1": "The fever burned and pounded in his head,",
+  "line2": "His weary body lay upon the bed.",
+  "word": "bed",
+  "human_target": "bed",
+  "matches_human": true,
+  "rhymes_crude": false,
+  "ranks": [
+   115,
+   1,
+   43,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-deep-keep",
+  "line1": "The miners dug three hundred meters deep,",
+  "line2": "Where precious ore they finally did keep.",
+  "word": "keep",
+  "human_target": "keep",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   492,
+   23,
+   1,
+   859,
+   78,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-cat-mat",
+  "line1": "She tripped across the sleeping family cat,",
+  "line2": "And woke the feline with a sudden spat.",
+  "word": "spat",
+  "human_target": "mat",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   4029,
+   451,
+   224,
+   1011,
+   1,
+   221,
+   205,
+   1
+  ]
+ },
+ {
+  "name": "couplet-cake-mistake",
+  "line1": "She eyed the last surviving slice of cake,",
+  "line2": "A tempting treat for goodness sake.",
+  "word": "sake",
+  "human_target": "mistake",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   6568,
+   3298,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-shoe-blue",
+  "line1": "She searched the closet for the missing shoe,",
+  "line2": "And found it hiding underneath the blue.",
+  "word": "blue",
+  "human_target": "blue",
+  "matches_human": true,
+  "rhymes_crude": false,
+  "ranks": [
+   4761,
+   808,
+   422,
+   1396,
+   100,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-foam-home",
+  "line1": "She watched the tide reclaim the crumbling foam,",
+  "line2": "And felt a quiet peace within her home.",
+  "word": "home",
+  "human_target": "home",
+  "matches_human": true,
+  "rhymes_crude": false,
+  "ranks": [
+   413,
+   426,
+   114,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-song-long",
+  "line1": "The final note faded from the song,",
+  "line2": "And silence settled where the music throng.",
+  "word": "throng",
+  "human_target": "long",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   143,
+   222,
+   1,
+   1,
+   1,
+   7,
+   2
+  ]
+ },
+ {
+  "name": "couplet-near-fear",
+  "line1": "He heard the footsteps drawing ever near,",
+  "line2": "A shadow loomed, dispelling all cheer.",
+  "word": "cheer",
+  "human_target": "fear",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   155,
+   147,
+   239,
+   91,
+   446,
+   1,
+   646,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-clear-year",
+  "line1": "The lake at dawn was glassy, still, and clear,",
+  "line2": "A perfect mirror banishing all fear.",
+  "word": "fear",
+  "human_target": "year",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   1013,
+   388,
+   1588,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sky-fly",
+  "line1": "The kite broke free and vanished in the sky,",
+  "line2": "A joyful flight as swiftly drifted by.",
+  "word": "by",
+  "human_target": "fly",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   389,
+   1149,
+   9286,
+   474,
+   201,
+   112,
+   1
+  ]
+ },
+ {
+  "name": "couplet-high-cry",
+  "line1": "She found the ledge and let her voice ring high,",
+  "line2": "A soaring song beneath the open sky.",
+  "word": "sky",
+  "human_target": "cry",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   2,
+   116,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-star-far",
+  "line1": "He traced the tail of one collapsing star,",
+  "line2": "A silent wonder, near and far.",
+  "word": "far",
+  "human_target": "far",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   78,
+   97,
+   33,
+   1,
+   1,
+   4,
+   1
+  ]
+ },
+ {
+  "name": "couplet-bend-end",
+  "line1": "The river curved and vanished round the bend,",
+  "line2": "Where silent shadows seemed to softly blend.",
+  "word": "blend",
+  "human_target": "end",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   7963,
+   3037,
+   81,
+   1,
+   175,
+   9,
+   1
+  ]
+ },
+ {
+  "name": "couplet-bright-sight",
+  "line1": "The flare went up, a burst of phosphor bright,",
+  "line2": "Then vanished fast into the endless night.",
+  "word": "night",
+  "human_target": "sight",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   272,
+   30,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-white-write",
+  "line1": "The page before her lay unmarked and white,",
+  "line2": "Awaiting words to bring the day to light.",
+  "word": "light",
+  "human_target": "write",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   478,
+   75,
+   144,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gray-day",
+  "line1": "The dawn broke through the clouds of silver gray,",
+  "line2": "And chased the shadows of the night away.",
+  "word": "away",
+  "human_target": "day",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   172,
+   1684,
+   1,
+   1,
+   1,
+   38,
+   226,
+   1
+  ]
+ },
+ {
+  "name": "couplet-field-play",
+  "line1": "The children raced across the grassy field,",
+  "line2": "Their joyful laughter could not be concealed.",
+  "word": "concealed",
+  "human_target": "play",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   2461,
+   854,
+   9995,
+   885,
+   3439,
+   9,
+   1
+  ]
+ },
+ {
+  "name": "couplet-away-way",
+  "line1": "The traveler had wandered far away,",
+  "line2": "And sought a brighter, sunlit day.",
+  "word": "day",
+  "human_target": "way",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   276,
+   116,
+   8,
+   5,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-stars-space",
+  "line1": "The astronaut looked up and counted stars,",
+  "line2": "And dreamed of worlds beyond the earthly bars.",
+  "word": "bars",
+  "human_target": "space",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   1045,
+   794,
+   592,
+   1150,
+   1,
+   41,
+   13,
+   1
+  ]
+ },
+ {
+  "name": "couplet-chase-place",
+  "line1": "The hounds set out upon the morning chase,",
+  "line2": "To hunt the scent with speed and fierce embrace.",
+  "word": "embrace",
+  "human_target": "place",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   221,
+   58,
+   623,
+   375,
+   1,
+   181,
+   17,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-pace-race",
+  "line1": "The runner pushed to set a faster pace,",
+  "line2": "And left his rivals in a hurried chase.",
+  "word": "chase",
+  "human_target": "race",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   259,
+   12,
+   1,
+   152,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-base-case",
+  "line1": "The lawyer built her argument from base,",
+  "line2": "And won the case with speed and clever grace.",
+  "word": "grace",
+  "human_target": "case",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   589,
+   516,
+   1,
+   1,
+   40,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-blame-game",
+  "line1": "They pointed fingers, passing round the blame,",
+  "line2": "And left the truth to fade in shame.",
+  "word": "shame",
+  "human_target": "game",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   236,
+   84,
+   1,
+   1,
+   1,
+   1,
+   147,
+   1
+  ]
+ },
+ {
+  "name": "couplet-frame-same",
+  "line1": "He hung a second picture in a frame,",
+  "line2": "To add a touch of beauty to his name.",
+  "word": "name",
+  "human_target": "same",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   323,
+   10,
+   198,
+   1,
+   6482,
+   1546,
+   132,
+   5,
+   2
+  ]
+ },
+ {
+  "name": "couplet-fear-near",
+  "line1": "She heard the footsteps and was gripped by fear,",
+  "line2": "A shadow loomed, drawing ever near.",
+  "word": "near",
+  "human_target": "near",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   699,
+   41,
+   1,
+   65,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-scar-star",
+  "line1": "The telescope revealed a distant scar,",
+  "line2": "A lonely star that shone so very far.",
+  "word": "far",
+  "human_target": "star",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   39,
+   90,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-jar-car",
+  "line1": "The engine sputtered with a sudden jar,",
+  "line2": "And sputtered out beneath a falling star.",
+  "word": "star",
+  "human_target": "car",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   815,
+   1375,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-tree-three",
+  "line1": "The woodsman counted rings within the tree,",
+  "line2": "A silent history for all to see.",
+  "word": "see",
+  "human_target": "three",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   39,
+   24,
+   4124,
+   1518,
+   217,
+   6,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sea-see",
+  "line1": "The lighthouse beam swept out across the sea,",
+  "line2": "A guiding light for all to see.",
+  "word": "see",
+  "human_target": "see",
+  "matches_human": true,
+  "rhymes_crude": false,
+  "ranks": [
+   230,
+   403,
+   1,
+   246,
+   538,
+   65,
+   1
+  ]
+ },
+ {
+  "name": "couplet-lock-key",
+  "line1": "The treasure chest was bound by iron lock,",
+  "line2": "A hidden fortune waited 'round the clock.",
+  "word": "clock",
+  "human_target": "key",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   2513,
+   193,
+   1,
+   1,
+   1,
+   10,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-crown-town",
+  "line1": "The king rode through in velvet robe and crown,",
+  "line2": "And brought his royal splendor to the town.",
+  "word": "town",
+  "human_target": "town",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   598,
+   299,
+   240,
+   503,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gown-down",
+  "line1": "She tripped upon the hem of her long gown,",
+  "line2": "And fell with a gasp and a tear in her frown.",
+  "word": "frown",
+  "human_target": "down",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   2289,
+   223,
+   884,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   8,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sold-told",
+  "line1": "The merchant swore the goods could not be sold,",
+  "line2": "His honest words were quickly growing cold.",
+  "word": "cold",
+  "human_target": "told",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   3749,
+   1,
+   1003,
+   1147,
+   79,
+   23,
+   1
+  ]
+ },
+ {
+  "name": "couplet-regret-met",
+  "line1": "She turned away and whispered her regret,",
+  "line2": "A silent sorrow she could not forget.",
+  "word": "forget",
+  "human_target": "met",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   38,
+   67,
+   50,
+   1,
+   46,
+   17,
+   1
+  ]
+ },
+ {
+  "name": "couplet-threat-set",
+  "line1": "The captain barked out orders under threat,",
+  "line2": "And every sailor knew they wouldn't forget.",
+  "word": "forget",
+  "human_target": "set",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   161,
+   322,
+   316,
+   695,
+   1,
+   118,
+   128,
+   46,
+   1
+  ]
+ },
+ {
+  "name": "couplet-forget-get",
+  "line1": "The lesson was too painful to forget,",
+  "line2": "But wisdom's light will help you not regret.",
+  "word": "regret",
+  "human_target": "get",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   133,
+   100,
+   1,
+   171,
+   174,
+   1461,
+   244,
+   1,
+   32,
+   1
+  ]
+ },
+ {
+  "name": "couplet-hook-book",
+  "line1": "The opening line had caught her like a hook,",
+  "line2": "And pulled her deep into a captivating book.",
+  "word": "book",
+  "human_target": "book",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   86,
+   261,
+   3507,
+   884,
+   11,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-brook-look",
+  "line1": "He paused beside the slowly winding brook,",
+  "line2": "And watched the gentle water softly look.",
+  "word": "look",
+  "human_target": "look",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   45,
+   116,
+   1,
+   77,
+   1,
+   19,
+   1
+  ]
+ },
+ {
+  "name": "couplet-shook-took",
+  "line1": "The thief reached in before the guards' hands shook,",
+  "line2": "And vanished quickly, leaving no footprint took.",
+  "word": "took",
+  "human_target": "took",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1863,
+   4229,
+   2
+  ]
+ },
+ {
+  "name": "couplet-above-love",
+  "line1": "The couple gazed at constellations above,",
+  "line2": "And watched the silent, starry heavens love.",
+  "word": "love",
+  "human_target": "love",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   132,
+   821,
+   222,
+   309,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-heart-art",
+  "line1": "The painter poured emotion from his heart,",
+  "line2": "And painted beauty right from the start.",
+  "word": "start",
+  "human_target": "art",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   1777,
+   5647,
+   4377,
+   1,
+   30,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-apart-part",
+  "line1": "The machinist pulled the engine all apart,",
+  "line2": "To find the fault and mend the broken heart.",
+  "word": "heart",
+  "human_target": "part",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   80,
+   684,
+   979,
+   97,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-depart-start",
+  "line1": "The runners gathered, ready to depart,",
+  "line2": "With pounding feet and eager heart.",
+  "word": "heart",
+  "human_target": "start",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   11,
+   7,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-hall-call",
+  "line1": "Her voice rang out and echoed through the hall,",
+  "line2": "A sweet and lovely sound that charmed us all.",
+  "word": "all",
+  "human_target": "call",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   366,
+   2169,
+   3034,
+   1,
+   1,
+   13,
+   34,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-hand-land",
+  "line1": "The pilot gripped the lever in his hand,",
+  "line2": "And steered the plane across the stormy land.",
+  "word": "land",
+  "human_target": "land",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   120,
+   404,
+   2475,
+   377,
+   14,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-attack-back",
+  "line1": "The soldiers braced themselves for the attack,",
+  "line2": "And stood their ground and would not turn back.",
+  "word": "back",
+  "human_target": "back",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   242,
+   566,
+   144,
+   376,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-crack-black",
+  "line1": "The storm clouds gathered with a thunder crack,",
+  "line2": "And rain began to fall upon the track.",
+  "word": "track",
+  "human_target": "black",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   166,
+   4478,
+   1,
+   394,
+   297,
+   26,
+   4,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sun-done",
+  "line1": "The farmer worked until the setting sun,",
+  "line2": "Then rested well when the day was done.",
+  "word": "done",
+  "human_target": "done",
+  "matches_human": true,
+  "rhymes_crude": false,
+  "ranks": [
+   173,
+   1,
+   216,
+   21,
+   5,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fun-won",
+  "line1": "The children played their games and had their fun,",
+  "line2": "Beneath the bright and warm afternoon sun.",
+  "word": "sun",
+  "human_target": "won",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   1,
+   107,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-lake-break",
+  "line1": "The swimmer dove into the frozen lake,",
+  "line2": "A chilly plunge for courage's sake.",
+  "word": "sake",
+  "human_target": "break",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   2574,
+   1424,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-mistake-make",
+  "line1": "The student learned from every old mistake,",
+  "line2": "And built a future for goodness' sake.",
+  "word": "sake",
+  "human_target": "make",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   2981,
+   3208,
+   2190,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-slow-low",
+  "line1": "The submarine was sinking, smooth and slow,",
+  "line2": "Its final journey brought a watery woe.",
+  "word": "woe",
+  "human_target": "low",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   67,
+   22,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-grow-show",
+  "line1": "The actor practiced, letting talent grow,",
+  "line2": "And soon his shining presence started to show.",
+  "word": "show",
+  "human_target": "show",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   118,
+   54,
+   41,
+   348,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-below-know",
+  "line1": "The scholars dug through layers far below,",
+  "line2": "Where ancient secrets began to brightly glow.",
+  "word": "glow",
+  "human_target": "know",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   2685,
+   1316,
+   1091,
+   1,
+   23,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-dead-red",
+  "line1": "The roses on the grave had long been dead,",
+  "line2": "But memories of love were never fled.",
+  "word": "fled",
+  "human_target": "red",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   5116,
+   356,
+   16,
+   923,
+   58,
+   430,
+   2
+  ]
+ },
+ {
+  "name": "couplet-ahead-head",
+  "line1": "The captain pointed at the route ahead,",
+  "line2": "Where distant shores the sails were soon to spread.",
+  "word": "spread",
+  "human_target": "led",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   226,
+   29,
+   270,
+   91,
+   2438,
+   63,
+   2,
+   3,
+   1
+  ]
+ },
+ {
+  "name": "couplet-wait-late",
+  "line1": "She checked her watch and settled in to wait,",
+  "line2": "For the moment she hoped would seal her fate.",
+  "word": "fate",
+  "human_target": "late",
+  "matches_human": false,
+  "rhymes_crude": false,
+  "ranks": [
+   180,
+   15,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fate-great",
+  "line1": "The hero stood before the gates of fate,",
+  "line2": "And faced the trials that would seal his fate.",
+  "word": "fate",
+  "human_target": "great",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   29,
+   12,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-ground-round",
+  "line1": "The wheel had fallen, rolling on the ground,",
+  "line2": "A silent sorrow where no sound was found.",
+  "word": "found",
+  "human_target": "round",
+  "matches_human": false,
+  "rhymes_crude": true,
+  "ranks": [
+   230,
+   513,
+   1,
+   1,
+   16,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sound-found",
+  "line1": "The searchers followed every distant sound,",
+  "line2": "Where hidden treasures could at last be found.",
+  "word": "found",
+  "human_target": "found",
+  "matches_human": true,
+  "rhymes_crude": true,
+  "ranks": [
+   29,
+   1,
+   1,
+   1,
+   1,
+   292,
+   4,
+   1
+  ]
+ }
+]

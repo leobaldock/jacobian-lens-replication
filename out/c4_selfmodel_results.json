@@ -1,0 +1,38 @@
+{
+ "self_vs_other": {
+  "layer": 1,
+  "acc": 1.0,
+  "overlap": 0.006,
+  "depth": 0.03,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.017
+ },
+ "occurrent_vs_standing": {
+  "layer": 0,
+  "acc": 1.0,
+  "overlap": 0.005,
+  "depth": 0.0,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.017
+ },
+ "occurrent_vs_facts": {
+  "layer": 0,
+  "acc": 1.0,
+  "overlap": 0.011,
+  "depth": 0.0,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.022
+ },
+ "standing_vs_facts": {
+  "layer": 0,
+  "acc": 1.0,
+  "overlap": 0.007,
+  "depth": 0.0,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.017
+ }
+}

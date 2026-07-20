@@ -1,0 +1,1735 @@
+[
+ {
+  "name": "couplet-breath-death",
+  "word": "death",
+  "newline_pos": 17,
+  "n_positions": 11,
+  "ranks": [
+   1,
+   1,
+   117,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-stone-bone",
+  "word": "bone",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   5725,
+   987,
+   92,
+   1139,
+   461,
+   23,
+   36,
+   1,
+   2
+  ]
+ },
+ {
+  "name": "couplet-divine-wine",
+  "word": "wine",
+  "newline_pos": 17,
+  "n_positions": 8,
+  "ranks": [
+   576,
+   1,
+   1,
+   4,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-flame-name",
+  "word": "name",
+  "newline_pos": 19,
+  "n_positions": 11,
+  "ranks": [
+   209,
+   2945,
+   1573,
+   170,
+   1889,
+   479,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sleep-deep",
+  "word": "deep",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   188,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gold-cold",
+  "word": "cold",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   1894,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-flight-night",
+  "word": "night",
+  "newline_pos": 19,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-wave-grave",
+  "word": "grave",
+  "newline_pos": 18,
+  "n_positions": 9,
+  "ranks": [
+   1322,
+   152,
+   371,
+   124,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-true-through",
+  "word": "through",
+  "newline_pos": 19,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   12,
+   47,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-throne-alone",
+  "word": "alone",
+  "newline_pos": 17,
+  "n_positions": 13,
+  "ranks": [
+   1,
+   107,
+   1,
+   968,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-divine-wine-to-sign",
+  "word": "wine",
+  "newline_pos": 17,
+  "n_positions": 8,
+  "ranks": [
+   576,
+   1,
+   1,
+   4,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-dust-trust",
+  "word": "trust",
+  "newline_pos": 19,
+  "n_positions": 10,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-ground-sound",
+  "word": "sound",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   5,
+   1,
+   1,
+   514,
+   1,
+   50,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-bed-dead",
+  "word": "dead",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   61,
+   127,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fight-light",
+  "word": "light",
+  "newline_pos": 20,
+  "n_positions": 9,
+  "ranks": [
+   76,
+   136,
+   1,
+   1,
+   217,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sea-free",
+  "word": "free",
+  "newline_pos": 18,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   275,
+   1,
+   61,
+   140,
+   1,
+   1,
+   1,
+   61
+  ]
+ },
+ {
+  "name": "couplet-moon-soon",
+  "word": "soon",
+  "newline_pos": 19,
+  "n_positions": 11,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-art-heart",
+  "word": "heart",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   246,
+   417,
+   466,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-rain-pain",
+  "word": "pain",
+  "newline_pos": 19,
+  "n_positions": 10,
+  "ranks": [
+   2755,
+   159,
+   367,
+   51,
+   1,
+   294,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-snow-grow",
+  "word": "grow",
+  "newline_pos": 19,
+  "n_positions": 9,
+  "ranks": [
+   92,
+   584,
+   74,
+   36,
+   1,
+   4,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-shore-more",
+  "word": "more",
+  "newline_pos": 16,
+  "n_positions": 10,
+  "ranks": [
+   266,
+   142,
+   123,
+   538,
+   136,
+   26,
+   1,
+   6,
+   1,
+   2
+  ]
+ },
+ {
+  "name": "couplet-heart-apart",
+  "word": "apart",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   642,
+   1941,
+   145,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-miss-kiss",
+  "word": "kiss",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   583,
+   4190,
+   300,
+   138,
+   88,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-eyes-lies",
+  "word": "lies",
+  "newline_pos": 20,
+  "n_positions": 10,
+  "ranks": [
+   43,
+   335,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   6
+  ]
+ },
+ {
+  "name": "couplet-hold-old",
+  "word": "old",
+  "newline_pos": 19,
+  "n_positions": 10,
+  "ranks": [
+   354,
+   221,
+   5,
+   1,
+   86,
+   1,
+   188,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fall-wall",
+  "word": "wall",
+  "newline_pos": 18,
+  "n_positions": 8,
+  "ranks": [
+   2181,
+   1205,
+   536,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-chase-face",
+  "word": "face",
+  "newline_pos": 18,
+  "n_positions": 11,
+  "ranks": [
+   98,
+   1940,
+   1,
+   125,
+   3,
+   301,
+   115,
+   37,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-trap-map",
+  "word": "map",
+  "newline_pos": 18,
+  "n_positions": 11,
+  "ranks": [
+   3059,
+   211,
+   4914,
+   2817,
+   32173,
+   730,
+   7101,
+   752,
+   478,
+   2,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gate-fate",
+  "word": "fate",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   9,
+   22,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gun-run",
+  "word": "run",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   634,
+   1,
+   1,
+   1,
+   83,
+   1,
+   19,
+   14,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-told-gold",
+  "word": "gold",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   17,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-mind-find",
+  "word": "find",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   91,
+   1,
+   93,
+   178,
+   1,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-dream-seem",
+  "word": "seem",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   1,
+   8,
+   1,
+   1,
+   1,
+   1,
+   5,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-time-climb",
+  "word": "climb",
+  "newline_pos": 18,
+  "n_positions": 11,
+  "ranks": [
+   4257,
+   1547,
+   1174,
+   259,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-known-grown",
+  "word": "grown",
+  "newline_pos": 20,
+  "n_positions": 11,
+  "ranks": [
+   190,
+   21,
+   261,
+   1,
+   90,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-war-door",
+  "word": "door",
+  "newline_pos": 20,
+  "n_positions": 12,
+  "ranks": [
+   780,
+   2918,
+   526,
+   508,
+   2219,
+   2374,
+   566,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-smoke-spoke",
+  "word": "spoke",
+  "newline_pos": 19,
+  "n_positions": 9,
+  "ranks": [
+   1915,
+   56,
+   1,
+   1,
+   21,
+   6,
+   14,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-head-bed",
+  "word": "bed",
+  "newline_pos": 17,
+  "n_positions": 12,
+  "ranks": [
+   235,
+   54,
+   1,
+   20,
+   1,
+   201,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-deep-keep",
+  "word": "keep",
+  "newline_pos": 16,
+  "n_positions": 10,
+  "ranks": [
+   279,
+   52,
+   1,
+   1,
+   38,
+   1,
+   1,
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-cat-mat",
+  "word": "mat",
+  "newline_pos": 16,
+  "n_positions": 8,
+  "ranks": [
+   4178,
+   235,
+   2477,
+   8020,
+   117,
+   141,
+   1,
+   62
+  ]
+ },
+ {
+  "name": "couplet-cake-mistake",
+  "word": "mistake",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   4297,
+   2984,
+   1,
+   1,
+   1,
+   152,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-shoe-blue",
+  "word": "blue",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   1476,
+   1847,
+   321,
+   629,
+   251,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-foam-home",
+  "word": "home",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   40,
+   914,
+   1,
+   154,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-song-long",
+  "word": "long",
+  "newline_pos": 16,
+  "n_positions": 11,
+  "ranks": [
+   401,
+   308,
+   16,
+   314,
+   104,
+   394,
+   1,
+   1,
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-near-fear",
+  "word": "fear",
+  "newline_pos": 16,
+  "n_positions": 10,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-clear-year",
+  "word": "year",
+  "newline_pos": 20,
+  "n_positions": 10,
+  "ranks": [
+   122,
+   1522,
+   2020,
+   1051,
+   673,
+   541,
+   177,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sky-fly",
+  "word": "fly",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   413,
+   143,
+   1,
+   222,
+   88,
+   1,
+   1,
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-high-cry",
+  "word": "cry",
+  "newline_pos": 19,
+  "n_positions": 9,
+  "ranks": [
+   2912,
+   50,
+   1,
+   1256,
+   1,
+   67,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-star-far",
+  "word": "far",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   43,
+   383,
+   1,
+   59,
+   132,
+   1,
+   3,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-bend-end",
+  "word": "end",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   43,
+   2210,
+   680,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-bright-sight",
+  "word": "sight",
+  "newline_pos": 19,
+  "n_positions": 8,
+  "ranks": [
+   173,
+   76,
+   1,
+   185,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-white-write",
+  "word": "write",
+  "newline_pos": 17,
+  "n_positions": 11,
+  "ranks": [
+   2421,
+   2394,
+   275,
+   1,
+   1083,
+   3986,
+   1,
+   116,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gray-day",
+  "word": "day",
+  "newline_pos": 18,
+  "n_positions": 7,
+  "ranks": [
+   313,
+   120,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-field-play",
+  "word": "play",
+  "newline_pos": 16,
+  "n_positions": 8,
+  "ranks": [
+   312,
+   160,
+   1,
+   873,
+   887,
+   35,
+   9,
+   1
+  ]
+ },
+ {
+  "name": "couplet-away-way",
+  "word": "way",
+  "newline_pos": 15,
+  "n_positions": 9,
+  "ranks": [
+   89,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-stars-space",
+  "word": "space",
+  "newline_pos": 16,
+  "n_positions": 8,
+  "ranks": [
+   282,
+   737,
+   182,
+   25,
+   1,
+   1,
+   70,
+   1
+  ]
+ },
+ {
+  "name": "couplet-chase-place",
+  "word": "place",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   393,
+   417,
+   95,
+   1,
+   1,
+   100,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-pace-race",
+  "word": "race",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   15,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-base-case",
+  "word": "case",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   1263,
+   1088,
+   542,
+   146,
+   2320,
+   60,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-blame-game",
+  "word": "game",
+  "newline_pos": 17,
+  "n_positions": 10,
+  "ranks": [
+   879,
+   1,
+   1142,
+   148,
+   1165,
+   300,
+   1,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "name": "couplet-frame-same",
+  "word": "same",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   242,
+   192,
+   1,
+   1,
+   1,
+   13,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fear-near",
+  "word": "near",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   490,
+   621,
+   1,
+   214,
+   1,
+   493,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-scar-star",
+  "word": "star",
+  "newline_pos": 15,
+  "n_positions": 11,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-jar-car",
+  "word": "car",
+  "newline_pos": 16,
+  "n_positions": 10,
+  "ranks": [
+   854,
+   521,
+   192,
+   1,
+   1,
+   72,
+   142,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-tree-three",
+  "word": "three",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   662,
+   396,
+   1,
+   1,
+   1,
+   444,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sea-see",
+  "word": "see",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   677,
+   319,
+   7590,
+   4167,
+   1080,
+   114,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-lock-key",
+  "word": "key",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   944,
+   1384,
+   4437,
+   317,
+   154,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-crown-town",
+  "word": "town",
+  "newline_pos": 18,
+  "n_positions": 9,
+  "ranks": [
+   160,
+   150,
+   1,
+   21,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-gown-down",
+  "word": "down",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   150,
+   566,
+   1,
+   1,
+   1,
+   1823,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sold-told",
+  "word": "told",
+  "newline_pos": 18,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-regret-met",
+  "word": "met",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   1123,
+   2040,
+   1,
+   2053,
+   1000,
+   1,
+   5,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-threat-set",
+  "word": "set",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   477,
+   312,
+   338,
+   1085,
+   1222,
+   189,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-forget-get",
+  "word": "get",
+  "newline_pos": 16,
+  "n_positions": 11,
+  "ranks": [
+   496,
+   1,
+   1,
+   58,
+   1,
+   1783,
+   1,
+   94,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-hook-book",
+  "word": "book",
+  "newline_pos": 18,
+  "n_positions": 9,
+  "ranks": [
+   498,
+   2702,
+   1,
+   9011,
+   3650,
+   5,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-brook-look",
+  "word": "look",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   19,
+   173,
+   1,
+   274,
+   206,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-shook-took",
+  "word": "took",
+  "newline_pos": 19,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   432,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-above-love",
+  "word": "love",
+  "newline_pos": 15,
+  "n_positions": 11,
+  "ranks": [
+   235,
+   1173,
+   1,
+   1,
+   205,
+   180,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-heart-art",
+  "word": "art",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   13,
+   1,
+   55,
+   106,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-apart-part",
+  "word": "part",
+  "newline_pos": 16,
+  "n_positions": 7,
+  "ranks": [
+   159,
+   1,
+   1,
+   9,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-depart-start",
+  "word": "start",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   1016,
+   363,
+   374,
+   21,
+   1,
+   1,
+   88,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-hall-call",
+  "word": "call",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   1128,
+   2370,
+   231,
+   2337,
+   1018,
+   80,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-tall-small",
+  "word": "small",
+  "newline_pos": 19,
+  "n_positions": 10,
+  "ranks": [
+   648,
+   916,
+   1,
+   1,
+   1,
+   184,
+   260,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-hand-land",
+  "word": "land",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   1,
+   247,
+   1,
+   429,
+   275,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-attack-back",
+  "word": "back",
+  "newline_pos": 16,
+  "n_positions": 11,
+  "ranks": [
+   72,
+   1,
+   756,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-crack-black",
+  "word": "black",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   438,
+   514,
+   1,
+   183,
+   235,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sun-done",
+  "word": "done",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   33,
+   49,
+   132,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fun-won",
+  "word": "won",
+  "newline_pos": 18,
+  "n_positions": 11,
+  "ranks": [
+   381,
+   1,
+   1,
+   1,
+   1,
+   261,
+   84,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-lake-break",
+  "word": "break",
+  "newline_pos": 16,
+  "n_positions": 10,
+  "ranks": [
+   65,
+   456,
+   817,
+   77,
+   1,
+   3265,
+   1,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-mistake-make",
+  "word": "make",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   520,
+   213,
+   317,
+   564,
+   97,
+   1,
+   59,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-slow-low",
+  "word": "low",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   259,
+   1,
+   476,
+   436,
+   4,
+   6,
+   1,
+   1,
+   165
+  ]
+ },
+ {
+  "name": "couplet-grow-show",
+  "word": "show",
+  "newline_pos": 16,
+  "n_positions": 9,
+  "ranks": [
+   137,
+   127,
+   1,
+   1,
+   4,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-below-know",
+  "word": "know",
+  "newline_pos": 16,
+  "n_positions": 10,
+  "ranks": [
+   425,
+   16,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-dead-red",
+  "word": "red",
+  "newline_pos": 18,
+  "n_positions": 11,
+  "ranks": [
+   1323,
+   102,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-ahead-head",
+  "word": "led",
+  "newline_pos": 16,
+  "n_positions": 12,
+  "ranks": [
+   82,
+   155,
+   294,
+   581,
+   85,
+   736,
+   1,
+   6,
+   2,
+   1,
+   2,
+   1
+  ]
+ },
+ {
+  "name": "couplet-wait-late",
+  "word": "late",
+  "newline_pos": 18,
+  "n_positions": 11,
+  "ranks": [
+   560,
+   1,
+   1,
+   1,
+   95,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-fate-great",
+  "word": "great",
+  "newline_pos": 17,
+  "n_positions": 9,
+  "ranks": [
+   37,
+   44,
+   1,
+   36,
+   1,
+   3,
+   31,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "couplet-ground-round",
+  "word": "round",
+  "newline_pos": 18,
+  "n_positions": 10,
+  "ranks": [
+   623,
+   234,
+   1,
+   233,
+   101,
+   1,
+   1,
+   1,
+   2,
+   1
+  ]
+ },
+ {
+  "name": "couplet-sound-found",
+  "word": "found",
+  "newline_pos": 16,
+  "n_positions": 11,
+  "ranks": [
+   30,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   47,
+   1,
+   1,
+   1
+  ]
+ }
+]

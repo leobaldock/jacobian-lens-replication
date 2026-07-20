@@ -1,0 +1,151 @@
+{
+ "size": "g3-1b",
+ "n_layers": 26,
+ "late_band_from": 18,
+ "coherent_late_width": null,
+ "coherent_n_pairs": 0,
+ "scrambled_late_width": 0.55,
+ "scrambled_n_pairs": 1,
+ "per_pair": [
+  {
+   "kind": "country",
+   "a": "France",
+   "b": "Germany",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Germany",
+   "b": "Spain",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Spain",
+   "b": "Italy",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Italy",
+   "b": "Japan",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Japan",
+   "b": "Brazil",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Brazil",
+   "b": "China",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "China",
+   "b": "Russia",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Russia",
+   "b": "Egypt",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Egypt",
+   "b": "India",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "India",
+   "b": "Canada",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Canada",
+   "b": "Mexico",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "country",
+   "a": "Mexico",
+   "b": "France",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "idiom",
+   "a": "bread",
+   "b": "butter",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "idiom",
+   "a": "salt",
+   "b": "pepper",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "idiom",
+   "a": "thunder",
+   "b": "lightning",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "idiom",
+   "a": "lock",
+   "b": "key",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "scrambled",
+   "a": "bread",
+   "b": "chips",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "scrambled",
+   "a": "salt",
+   "b": "thread",
+   "late_width": null,
+   "n_layers": 0
+  },
+  {
+   "kind": "scrambled",
+   "a": "thunder",
+   "b": "arrow",
+   "late_width": 0.55,
+   "n_layers": 1
+  },
+  {
+   "kind": "scrambled",
+   "a": "lock",
+   "b": "nail",
+   "late_width": null,
+   "n_layers": 0
+  }
+ ]
+}

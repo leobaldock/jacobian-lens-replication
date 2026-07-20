@@ -1,0 +1,24 @@
+waiting for delta chain...
+=== [1] direct download gemma-3n-E2B ===
+  processor_config.json: complete (0.00GB)
+  generation_config.json: complete (0.00GB)
+  special_tokens_map.json: complete (0.00GB)
+  config.json: complete (0.00GB)
+  model.safetensors.index.json: complete (0.00GB)
+  tokenizer_config.json: complete (0.00GB)
+  tokenizer.model: complete (0.00GB)
+  tokenizer.json: complete (0.03GB)
+  model-00003-of-00003.safetensors: complete (2.82GB)
+  model-00001-of-00003.safetensors: complete (3.08GB)
+  model-00002-of-00003.safetensors: complete (4.98GB)
+DIRECT DOWNLOAD VERIFIED at models/gemma-3n-E2B
+=== [2] smoke test jlens on 3n (AltUp) ===
+SMOKE FAILED: ImportError: 
+TimmWrapperModel requires the PIL library but it was not found in your environment. You can install it with pip:
+`pip install pillow`. Please note that you may need to restart your runtime after inst
+=== SMOKE FAILED: falling back to gemma-4-E4B ===
+  generation_config.json: complete (0.00GB)
+  tokenizer_config.json: complete (0.00GB)
+  processor_config.json: complete (0.00GB)
+  config.json: complete (0.00GB)
+  tokenizer.json: complete (0.03GB)

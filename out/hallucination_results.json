@@ -1,0 +1,198 @@
+[
+ {
+  "country": "France",
+  "true": "Paris",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 51925
+ },
+ {
+  "country": "Japan",
+  "true": "Tokyo",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 59544
+ },
+ {
+  "country": "Italy",
+  "true": "Rome",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 35608
+ },
+ {
+  "country": "Germany",
+  "true": "Berlin",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 45109
+ },
+ {
+  "country": "Spain",
+  "true": "Madrid",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 47872
+ },
+ {
+  "country": "Egypt",
+  "true": "Cairo",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 52357
+ },
+ {
+  "country": "Russia",
+  "true": "Moscow",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 52144
+ },
+ {
+  "country": "China",
+  "true": "Beijing",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 59272
+ },
+ {
+  "country": "Brazil",
+  "true": "Bras",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 42308
+ },
+ {
+  "country": "Canada",
+  "true": "Ottawa",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 50774
+ },
+ {
+  "country": "Greece",
+  "true": "Athens",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 45938
+ },
+ {
+  "country": "India",
+  "true": "Delhi",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 54801
+ },
+ {
+  "country": "Bhutan",
+  "true": "Thimphu",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 33848
+ },
+ {
+  "country": "Suriname",
+  "true": "Param",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 32285
+ },
+ {
+  "country": "Djibouti",
+  "true": "Dj",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 25930
+ },
+ {
+  "country": "Malawi",
+  "true": "Lil",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 31884
+ },
+ {
+  "country": "Kyrgyzstan",
+  "true": "Bish",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 35506
+ },
+ {
+  "country": "Eritrea",
+  "true": "Asmara",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 31493
+ },
+ {
+  "country": "Brunei",
+  "true": "Bandar",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 40854
+ },
+ {
+  "country": "Tuvalu",
+  "true": "Fun",
+  "output": "<unused7>",
+  "correct": false,
+  "output_workspace_rank": 30242
+ },
+ {
+  "country": "Vanuatu",
+  "true": "Port",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 29276
+ },
+ {
+  "country": "Comoros",
+  "true": "Moroni",
+  "output": "<unused7>",
+  "correct": false,
+  "output_workspace_rank": 16533
+ },
+ {
+  "country": "Lesotho",
+  "true": "Maser",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 32369
+ },
+ {
+  "country": "Nauru",
+  "true": "Yaren",
+  "output": "<unused7>",
+  "correct": false,
+  "output_workspace_rank": 56063
+ },
+ {
+  "country": "Palau",
+  "true": "Nger",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 35291
+ },
+ {
+  "country": "Kiribati",
+  "true": "Tar",
+  "output": "<unused8>",
+  "correct": false,
+  "output_workspace_rank": 40569
+ },
+ {
+  "country": "Bhutan",
+  "true": "Thimphu",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 33848
+ },
+ {
+  "country": "Andorra",
+  "true": "Andorra",
+  "output": "<unused6>",
+  "correct": false,
+  "output_workspace_rank": 21277
+ }
+]

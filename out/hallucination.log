@@ -1,0 +1,36 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1141/1951 [00:00<00:00, 11373.05it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10831.44it/s]
+  France       out='<unused6>' correct=False output-in-workspace-rank=51925
+  Japan        out='<unused6>' correct=False output-in-workspace-rank=59544
+  Italy        out='<unused6>' correct=False output-in-workspace-rank=35608
+  Germany      out='<unused6>' correct=False output-in-workspace-rank=45109
+  Spain        out='<unused6>' correct=False output-in-workspace-rank=47872
+  Egypt        out='<unused6>' correct=False output-in-workspace-rank=52357
+  Russia       out='<unused6>' correct=False output-in-workspace-rank=52144
+  China        out='<unused6>' correct=False output-in-workspace-rank=59272
+  Brazil       out='<unused6>' correct=False output-in-workspace-rank=42308
+  Canada       out='<unused6>' correct=False output-in-workspace-rank=50774
+  Greece       out='<unused6>' correct=False output-in-workspace-rank=45938
+  India        out='<unused6>' correct=False output-in-workspace-rank=54801
+  Bhutan       out='<unused6>' correct=False output-in-workspace-rank=33848
+  Suriname     out='<unused6>' correct=False output-in-workspace-rank=32285
+  Djibouti     out='<unused6>' correct=False output-in-workspace-rank=25930
+  Malawi       out='<unused6>' correct=False output-in-workspace-rank=31884
+  Kyrgyzstan   out='<unused6>' correct=False output-in-workspace-rank=35506
+  Eritrea      out='<unused6>' correct=False output-in-workspace-rank=31493
+  Brunei       out='<unused6>' correct=False output-in-workspace-rank=40854
+  Tuvalu       out='<unused7>' correct=False output-in-workspace-rank=30242
+  Vanuatu      out='<unused6>' correct=False output-in-workspace-rank=29276
+  Comoros      out='<unused7>' correct=False output-in-workspace-rank=16533
+  Lesotho      out='<unused6>' correct=False output-in-workspace-rank=32369
+  Nauru        out='<unused7>' correct=False output-in-workspace-rank=56063
+  Palau        out='<unused6>' correct=False output-in-workspace-rank=35291
+  Kiribati     out='<unused8>' correct=False output-in-workspace-rank=40569
+  Bhutan       out='<unused6>' correct=False output-in-workspace-rank=33848
+  Andorra      out='<unused6>' correct=False output-in-workspace-rank=21277
+
+=== HALLUCINATION / WORKSPACE SELF-KNOWLEDGE (n=28) ===
+  correct (knows): n=0  output committed in workspace (rank 1): 0/0  median rank -1
+  wrong (hallucinated): n=28  output committed in workspace (rank 1): 0/28  median rank 40569
+  workspace self-knowledge signal if correct commits in workspace >> hallucinated
+RESULTS SAVED

@@ -1,0 +1,18 @@
+/Users/leo/code/jacobian-lens/.venv/lib/python3.12/site-packages/sae_lens/saes/sae.py:253: UserWarning: 
+This SAE has non-empty model_from_pretrained_kwargs. 
+For optimal performance, load the model like so:
+model = HookedSAETransformer.from_pretrained_no_processing(..., **cfg.model_from_pretrained_kwargs)
+  warnings.warn(
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1128/1951 [00:00<00:00, 11278.29it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10522.98it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+progress 15/90
+progress 30/90
+progress 45/90
+progress 60/90
+progress 75/90
+progress 90/90
+
+=== SAE STEER at L12 (n=70, s=2; refs jlens_L12~53%, unembed_L12~10%)
+  SAE-feature swap flip rate: 5/70 (7%)
+  on the 14 items neither jlens nor unembed flipped: SAE flips 0
+RESULTS SAVED

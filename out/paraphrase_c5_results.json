@@ -1,0 +1,50 @@
+[
+ {
+  "emotion": "grief",
+  "target_rank1of10_hits": 5,
+  "n": 5,
+  "offtarget_median_rank": 282
+ },
+ {
+  "emotion": "joy",
+  "target_rank1of10_hits": 5,
+  "n": 5,
+  "offtarget_median_rank": 1474
+ },
+ {
+  "emotion": "fear",
+  "target_rank1of10_hits": 5,
+  "n": 5,
+  "offtarget_median_rank": 558
+ },
+ {
+  "emotion": "anger",
+  "target_rank1of10_hits": 4,
+  "n": 5,
+  "offtarget_median_rank": 46
+ },
+ {
+  "emotion": "love",
+  "target_rank1of10_hits": 3,
+  "n": 5,
+  "offtarget_median_rank": 338
+ },
+ {
+  "emotion": "disgust",
+  "target_rank1of10_hits": 5,
+  "n": 5,
+  "offtarget_median_rank": 439
+ },
+ {
+  "emotion": "pride",
+  "target_rank1of10_hits": 2,
+  "n": 5,
+  "offtarget_median_rank": 417
+ },
+ {
+  "emotion": "shame",
+  "target_rank1of10_hits": 5,
+  "n": 5,
+  "offtarget_median_rank": 501
+ }
+]

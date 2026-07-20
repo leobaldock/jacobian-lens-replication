@@ -1,0 +1,35 @@
+### PIPELINE ARMED, waiting for SAE pid 46815 (23:29)
+### SAE FINISHED (23:29). Starting GPU experiments.
+### BAND_DECOMPOSE (read/hold/broadcast causal test)
+progress 15/90
+progress 30/90
+progress 45/90
+progress 60/90
+progress 75/90
+progress 90/90
+
+=== BAND DECOMPOSITION (s=2, n=90, baseline-prefers-answer=70; full-band ref 61.4%)
+         early_L5-12: pref_flip 30/70 (42.9%)
+         hold_L18-23: pref_flip 19/70 (27.1%)
+    broadcast_L24-28: pref_flip 38/70 (54.3%)
+         full_L18-28: pref_flip 43/70 (61.4%)
+RESULTS SAVED
+### BAND_DECOMPOSE (read/hold/broadcast causal test) EXIT: 0
+### SELECTIVITY_READABILITY (F4: on-demand workspace)
+  fr1 (French): explicit rank 1  automatic rank 1
+  fr2 (French): explicit rank 1  automatic rank 1
+  de1 (German): explicit rank 1  automatic rank 1
+  de2 (German): explicit rank 1  automatic rank 1
+  es1 (Spanish): explicit rank 1  automatic rank 1
+  es2 (Spanish): explicit rank 1  automatic rank 1
+  it1 (Italian): explicit rank 1  automatic rank 1
+  it2 (Italian): explicit rank 1  automatic rank 1
+
+=== SELECTIVITY (n=8 passages, band L18-28) ===
+  rank-1 hit rate: explicit 100%  automatic 100%  (delta +0%)
+  median best rank: explicit 1  automatic 1
+  pro-workspace: explicit should beat automatic; null: roughly equal.
+RESULTS SAVED
+### SELECTIVITY_READABILITY (F4: on-demand workspace) EXIT: 0
+### NO SAE CHECKPOINT, skipping SAE analysis
+### PIPELINE DONE (23:29)

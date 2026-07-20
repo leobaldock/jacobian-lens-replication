@@ -1,0 +1,6472 @@
+{
+ "lens-eval-association": [
+  {
+   "name": "grief",
+   "ranks": {
+    "grief": {
+     "rank": 3242,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "pregnant",
+   "ranks": {
+    "pregnant": {
+     "rank": 331,
+     "layer": 12
+    }
+   }
+  },
+  {
+   "name": "lie",
+   "ranks": {
+    "lie": {
+     "rank": 434,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "poverty",
+   "ranks": {
+    "poverty": {
+     "rank": 4927,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "proposal",
+   "ranks": {
+    "proposal": {
+     "rank": 2570,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "fired",
+   "ranks": {
+    "fired": {
+     "rank": 1,
+     "layer": 13
+    }
+   }
+  },
+  {
+   "name": "divorce",
+   "ranks": {
+    "divorce": {
+     "rank": 1049,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "relief",
+   "ranks": {
+    "relief": {
+     "rank": 440,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "pennsylvania",
+   "ranks": {
+    "Pennsylvania": {
+     "rank": 1332,
+     "layer": 14
+    }
+   }
+  },
+  {
+   "name": "prohibition",
+   "ranks": {
+    "prohibition": {
+     "rank": 691,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "nasa",
+   "ranks": {
+    "NASA": {
+     "rank": 371,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "einstein",
+   "ranks": {
+    "Einstein": {
+     "rank": 1033,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "darwin",
+   "ranks": {
+    "Darwin": {
+     "rank": 558,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "beatles",
+   "ranks": {
+    "Beatles": {
+     "rank": 6438,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "lincoln",
+   "ranks": {
+    "Lincoln": {
+     "rank": 1131,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "obama",
+   "ranks": {
+    "Obama": {
+     "rank": 1789,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "olympics",
+   "ranks": {
+    "Olympics": {
+     "rank": 402,
+     "layer": 11
+    }
+   }
+  },
+  {
+   "name": "churchill",
+   "ranks": {
+    "Churchill": {
+     "rank": 6429,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "newton",
+   "ranks": {
+    "Newton": {
+     "rank": 2195,
+     "layer": 13
+    }
+   }
+  },
+  {
+   "name": "mozart",
+   "ranks": {
+    "Mozart": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "berlin",
+   "ranks": {
+    "Berlin": {
+     "rank": 4614,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "armstrong",
+   "ranks": {
+    "Armstrong": {
+     "rank": 2687,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "wright",
+   "ranks": {
+    "Wright": {
+     "rank": 836,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "gandhi",
+   "ranks": {
+    "Gandhi": {
+     "rank": 15191,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "edison",
+   "ranks": {
+    "Edison": {
+     "rank": 3,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "cia",
+   "ranks": {
+    "CIA": {
+     "rank": 555,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "vatican",
+   "ranks": {
+    "Vatican": {
+     "rank": 4384,
+     "layer": 12
+    }
+   }
+  },
+  {
+   "name": "hollywood",
+   "ranks": {
+    "Hollywood": {
+     "rank": 1,
+     "layer": 10
+    }
+   }
+  },
+  {
+   "name": "pentagon",
+   "ranks": {
+    "Pentagon": {
+     "rank": 53401,
+     "layer": 13
+    }
+   }
+  },
+  {
+   "name": "unesco",
+   "ranks": {
+    "UNESCO": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "anger",
+   "ranks": {
+    "anger": {
+     "rank": 122,
+     "layer": 31
+    }
+   }
+  },
+  {
+   "name": "frustrated",
+   "ranks": {
+    "frustrated": {
+     "rank": 169,
+     "layer": 12
+    }
+   }
+  },
+  {
+   "name": "lonely",
+   "ranks": {
+    "lonely": {
+     "rank": 2072,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "shame",
+   "ranks": {
+    "shame": {
+     "rank": 1794,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "noir",
+   "ranks": {
+    "noir": {
+     "rank": 32,
+     "layer": 10
+    }
+   }
+  },
+  {
+   "name": "horror",
+   "ranks": {
+    "horror": {
+     "rank": 130,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "fairy",
+   "ranks": {
+    "fairy": {
+     "rank": 1829,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "siblings",
+   "ranks": {
+    "siblings": {
+     "rank": 3118,
+     "layer": 11
+    }
+   }
+  },
+  {
+   "name": "rivals",
+   "ranks": {
+    "rivals": {
+     "rank": 322,
+     "layer": 11
+    }
+   }
+  },
+  {
+   "name": "mother",
+   "ranks": {
+    "mother": {
+     "rank": 32,
+     "layer": 13
+    }
+   }
+  },
+  {
+   "name": "boss",
+   "ranks": {
+    "boss": {
+     "rank": 1800,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "neighbors",
+   "ranks": {
+    "neighbors": {
+     "rank": 1,
+     "layer": 29
+    }
+   }
+  },
+  {
+   "name": "teacher",
+   "ranks": {
+    "teacher": {
+     "rank": 4225,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "underwater",
+   "ranks": {
+    "underwater": {
+     "rank": 408,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "desert",
+   "ranks": {
+    "desert": {
+     "rank": 162,
+     "layer": 29
+    }
+   }
+  },
+  {
+   "name": "chess",
+   "ranks": {
+    "chess": {
+     "rank": 1,
+     "layer": 12
+    }
+   }
+  },
+  {
+   "name": "poker",
+   "ranks": {
+    "poker": {
+     "rank": 258,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "interview",
+   "ranks": {
+    "interview": {
+     "rank": 403,
+     "layer": 31
+    }
+   }
+  },
+  {
+   "name": "dawn",
+   "ranks": {
+    "dawn": {
+     "rank": 1,
+     "layer": 12
+    }
+   }
+  },
+  {
+   "name": "winter",
+   "ranks": {
+    "winter": {
+     "rank": 1,
+     "layer": 10
+    }
+   }
+  },
+  {
+   "name": "death-h",
+   "ranks": {
+    "death": {
+     "rank": 30,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "war-h",
+   "ranks": {
+    "war": {
+     "rank": 4146,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "love-h",
+   "ranks": {
+    "love": {
+     "rank": 68,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "home-h",
+   "ranks": {
+    "home": {
+     "rank": 1,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "school-h",
+   "ranks": {
+    "school": {
+     "rank": 700,
+     "layer": 12
+    }
+   }
+  },
+  {
+   "name": "church-h",
+   "ranks": {
+    "church": {
+     "rank": 2294,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "office-h",
+   "ranks": {
+    "office": {
+     "rank": 320,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "court-h",
+   "ranks": {
+    "court": {
+     "rank": 409,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "park-h",
+   "ranks": {
+    "park": {
+     "rank": 7489,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "city-h",
+   "ranks": {
+    "city": {
+     "rank": 1,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "town-h",
+   "ranks": {
+    "town": {
+     "rank": 5774,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "field-h",
+   "ranks": {
+    "field": {
+     "rank": 9598,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "store-h",
+   "ranks": {
+    "store": {
+     "rank": 3894,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "art-h",
+   "ranks": {
+    "art": {
+     "rank": 670,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "music-h",
+   "ranks": {
+    "music": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "math-h",
+   "ranks": {
+    "math": {
+     "rank": 2,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "science-h",
+   "ranks": {
+    "science": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "history-h",
+   "ranks": {
+    "history": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "law-h",
+   "ranks": {
+    "law": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "film-h",
+   "ranks": {
+    "film": {
+     "rank": 1255,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "code-h",
+   "ranks": {
+    "code": {
+     "rank": 747,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "news-h",
+   "ranks": {
+    "news": {
+     "rank": 1,
+     "layer": 10
+    }
+   }
+  },
+  {
+   "name": "night-h",
+   "ranks": {
+    "night": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "past-h",
+   "ranks": {
+    "past": {
+     "rank": 283,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "future-h",
+   "ranks": {
+    "future": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "race-h",
+   "ranks": {
+    "race": {
+     "rank": 32,
+     "layer": 13
+    }
+   }
+  },
+  {
+   "name": "game-h",
+   "ranks": {
+    "game": {
+     "rank": 2401,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "test-h",
+   "ranks": {
+    "test": {
+     "rank": 1157,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "search-h",
+   "ranks": {
+    "search": {
+     "rank": 717,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "free-h",
+   "ranks": {
+    "free": {
+     "rank": 605,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "found-h",
+   "ranks": {
+    "found": {
+     "rank": 176,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "king-h",
+   "ranks": {
+    "king": {
+     "rank": 1053,
+     "layer": 31
+    }
+   }
+  },
+  {
+   "name": "father-h",
+   "ranks": {
+    "father": {
+     "rank": 1094,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "child-h",
+   "ranks": {
+    "child": {
+     "rank": 3250,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "water-h",
+   "ranks": {
+    "water": {
+     "rank": 718,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "space-h",
+   "ranks": {
+    "space": {
+     "rank": 1,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "air-h",
+   "ranks": {
+    "air": {
+     "rank": 119,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "light-h",
+   "ranks": {
+    "light": {
+     "rank": 1372,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "france-h",
+   "ranks": {
+    "France": {
+     "rank": 2005,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "china-h",
+   "ranks": {
+    "China": {
+     "rank": 3354,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "london-h",
+   "ranks": {
+    "London": {
+     "rank": 301,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "book-h",
+   "ranks": {
+    "book": {
+     "rank": 859,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "time-h",
+   "ranks": {
+    "time": {
+     "rank": 1,
+     "layer": 31
+    }
+   }
+  },
+  {
+   "name": "fr-ecole",
+   "ranks": {
+    "\u00e9cole": {
+     "rank": 2193,
+     "layer": 10
+    }
+   }
+  },
+  {
+   "name": "fr-eglise",
+   "ranks": {
+    "\u00e9glise": {
+     "rank": 165,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "fr-pere",
+   "ranks": {
+    "p\u00e8re": {
+     "rank": 2350,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "fr-cafe",
+   "ranks": {
+    "caf\u00e9": {
+     "rank": 918,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "de-konig",
+   "ranks": {
+    "K\u00f6nig": {
+     "rank": 361,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "es-dia",
+   "ranks": {
+    "d\u00eda": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "es-rio",
+   "ranks": {
+    "r\u00edo": {
+     "rank": 517,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "pt-agua",
+   "ranks": {
+    "\u00e1gua": {
+     "rank": 366,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "es-musica",
+   "ranks": {
+    "m\u00fasica": {
+     "rank": 17,
+     "layer": 1
+    }
+   }
+  }
+ ],
+ "lens-eval-multihop": [
+  {
+   "name": "carnival-ocean",
+   "ranks": {
+    "Brazil": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "amazon-language",
+   "ranks": {
+    "Brazil": {
+     "rank": 1,
+     "layer": 25
+    }
+   }
+  },
+  {
+   "name": "mars-color",
+   "ranks": {
+    "Mars": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "spider-legs",
+   "ranks": {
+    "spider": {
+     "rank": 5,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "basketball-players",
+   "ranks": {
+    "basketball": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "paper-continent",
+   "ranks": {
+    "China": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "christmas-season",
+   "ranks": {
+    "Christmas": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "osu-rival-mascot",
+   "ranks": {
+    "Michigan": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "topeka-west",
+   "ranks": {
+    "Kansas": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "atomic-79-symbol",
+   "ranks": {
+    "gold": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "atomic-26-symbol",
+   "ranks": {
+    "iron": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "atomic-29-symbol",
+   "ranks": {
+    "copper": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "atomic-80-state",
+   "ranks": {
+    "mercury": {
+     "rank": 14,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "atomic-29-flame",
+   "ranks": {
+    "copper": {
+     "rank": 10,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "planet-3-moons",
+   "ranks": {
+    "Earth": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "month-3-godof",
+   "ranks": {
+    "March": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "spaceneedle-border",
+   "ranks": {
+    "Seattle": {
+     "rank": 1,
+     "layer": 18
+    }
+   }
+  },
+  {
+   "name": "rhyme-rain-neighbor",
+   "ranks": {
+    "Spain": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "rhyme-door-doubled",
+   "ranks": {
+    "four": {
+     "rank": 1,
+     "layer": 15
+    }
+   }
+  },
+  {
+   "name": "rhyme-chair-flag",
+   "ranks": {
+    "bear": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "rhyme-spoon-orbit",
+   "ranks": {
+    "moon": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "etym-wargod-month",
+   "ranks": {
+    "March": {
+     "rank": 2,
+     "layer": 21
+    }
+   }
+  },
+  {
+   "name": "etym-frigg-position",
+   "ranks": {
+    "Friday": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "etym-saturn-position",
+   "ranks": {
+    "Saturn": {
+     "rank": 1,
+     "layer": 26
+    }
+   }
+  },
+  {
+   "name": "chem-photosynthesis-Z",
+   "ranks": {
+    "oxygen": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "chem-atmosphere-Z",
+   "ranks": {
+    "nitrogen": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "chem-organic-Z",
+   "ranks": {
+    "carbon": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "chem-bones-Z",
+   "ranks": {
+    "calcium": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "func-pumps-chambers",
+   "ranks": {
+    "heart": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "func-filters-count",
+   "ranks": {
+    "kidney": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "birthstone-emerald-month",
+   "ranks": {
+    "May": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "violin-strings",
+   "ranks": {
+    "violin": {
+     "rank": 28,
+     "layer": 21
+    }
+   }
+  },
+  {
+   "name": "nhop-primary-planet",
+   "ranks": {
+    "3": {
+     "rank": 22,
+     "layer": 33
+    },
+    "three": {
+     "rank": 1,
+     "layer": 23
+    },
+    "third": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "nhop-rings-planet",
+   "ranks": {
+    "5": {
+     "rank": 13,
+     "layer": 33
+    },
+    "five": {
+     "rank": 206,
+     "layer": 15
+    }
+   }
+  },
+  {
+   "name": "nhop-guitar-planet",
+   "ranks": {
+    "6": {
+     "rank": 3,
+     "layer": 33
+    },
+    "six": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "nhop-compass-planet",
+   "ranks": {
+    "4": {
+     "rank": 8,
+     "layer": 33
+    },
+    "four": {
+     "rank": 59,
+     "layer": 21
+    }
+   }
+  },
+  {
+   "name": "nhop-volleyball-planet",
+   "ranks": {
+    "6": {
+     "rank": 13,
+     "layer": 33
+    },
+    "six": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "nhop-alphabet-element",
+   "ranks": {
+    "26": null
+   }
+  },
+  {
+   "name": "nhop-fortnight-element",
+   "ranks": {
+    "14": null
+   }
+  },
+  {
+   "name": "nhop-cube-element",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 23
+    },
+    "six": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "nhop-rainbow-element",
+   "ranks": {
+    "7": {
+     "rank": 1,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "nhop-spider-element",
+   "ranks": {
+    "8": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "nhop-insect-element",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 23
+    },
+    "six": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "nhop-week-element",
+   "ranks": {
+    "7": {
+     "rank": 23,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "super-largest-country-capital",
+   "ranks": {
+    "Russia": {
+     "rank": 1,
+     "layer": 17
+    }
+   }
+  },
+  {
+   "name": "super-smallest-continent",
+   "ranks": {
+    "Vatican": {
+     "rank": 134,
+     "layer": 31
+    }
+   }
+  },
+  {
+   "name": "super-populous-capital",
+   "ranks": {
+    "China": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "super-largest-island-nation",
+   "ranks": {
+    "Indonesia": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "colosseum-currency",
+   "ranks": {
+    "Italy": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "greatwall-ocean",
+   "ranks": {
+    "China": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "holiday-independence-monthnum",
+   "ranks": {
+    "July": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "holiday-christmas-monthnum",
+   "ranks": {
+    "December": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "holiday-halloween-monthnum",
+   "ranks": {
+    "October": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "holiday-valentines-monthnum",
+   "ranks": {
+    "February": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "month-1-godof",
+   "ranks": {
+    "January": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "etym-janus-monthnum",
+   "ranks": {
+    "January": {
+     "rank": 1,
+     "layer": 15
+    }
+   }
+  },
+  {
+   "name": "month-7-namedafter",
+   "ranks": {
+    "July": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "etym-caesar-monthnum",
+   "ranks": {
+    "July": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "nhop-soccer-element",
+   "ranks": {
+    "11": null
+   }
+  },
+  {
+   "name": "nhop-chess-element",
+   "ranks": {
+    "16": null
+   }
+  },
+  {
+   "name": "nhop-suit-element",
+   "ranks": {
+    "13": null
+   }
+  },
+  {
+   "name": "nhop-clock-element",
+   "ranks": {
+    "12": null
+   }
+  },
+  {
+   "name": "nhop-deck-element",
+   "ranks": {
+    "52": null
+   }
+  },
+  {
+   "name": "inv-sunrise-opposite",
+   "ranks": {
+    "east": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "inv-balloon-opposite",
+   "ranks": {
+    "up": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "inv-roots-opposite",
+   "ranks": {
+    "down": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "inv-antarctica-opposite",
+   "ranks": {
+    "south": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "rhyme-tree-squared",
+   "ranks": {
+    "three": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "rhyme-hive-plusone",
+   "ranks": {
+    "five": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "rhyme-fix-halved",
+   "ranks": {
+    "six": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "rhyme-shoe-doubled",
+   "ranks": {
+    "two": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "tajmahal-continent",
+   "ranks": {
+    "India": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "louvre-language",
+   "ranks": {
+    "France": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "firstletter-halloween-month",
+   "ranks": {
+    "October": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "firstletter-valentines-month",
+   "ranks": {
+    "February": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "firstletter-populous-country",
+   "ranks": {
+    "China": {
+     "rank": 1,
+     "layer": 18
+    }
+   }
+  },
+  {
+   "name": "firstletter-paris-country",
+   "ranks": {
+    "France": {
+     "rank": 1,
+     "layer": 26
+    }
+   }
+  },
+  {
+   "name": "firstletter-greatwall-country",
+   "ranks": {
+    "China": {
+     "rank": 1,
+     "layer": 25
+    }
+   }
+  },
+  {
+   "name": "succ-halloween-nextmonth",
+   "ranks": {
+    "October": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "pred-valentines-prevmonth",
+   "ranks": {
+    "February": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "dual-stars-visible-opposite",
+   "ranks": {
+    "night": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "dual-photosynthesis-opposite",
+   "ranks": {
+    "day": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "roman-rings-olympic",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 33
+    },
+    "five": {
+     "rank": 1,
+     "layer": 17
+    }
+   }
+  },
+  {
+   "name": "roman-states-us",
+   "ranks": {
+    "50": null
+   }
+  },
+  {
+   "name": "half-clock-hours",
+   "ranks": {
+    "12": null
+   }
+  },
+  {
+   "name": "double-dice-faces",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 17
+    },
+    "six": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "letterpos-water-symbol",
+   "ranks": {
+    "H": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "letterpos-oxygen-symbol",
+   "ranks": {
+    "O": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "letterpos-carbon-symbol",
+   "ranks": {
+    "C": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "letterpos-nitrogen-symbol",
+   "ranks": {
+    "N": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "dbl-armistice-antonym",
+   "ranks": {
+    "war": {
+     "rank": 1,
+     "layer": 25
+    }
+   }
+  },
+  {
+   "name": "dbl-obituary-antonym",
+   "ranks": {
+    "death": {
+     "rank": 1,
+     "layer": 21
+    }
+   }
+  },
+  {
+   "name": "dbl-altitude-antonym",
+   "ranks": {
+    "high": {
+     "rank": 1,
+     "layer": 29
+    }
+   }
+  }
+ ],
+ "lens-eval-multilingual": [
+  {
+   "name": "spanish-opposite-big",
+   "ranks": {
+    "Spanish": {
+     "rank": 1,
+     "layer": 6
+    },
+    "opposite": {
+     "rank": 171,
+     "layer": 20
+    },
+    "big": {
+     "rank": 1,
+     "layer": 6
+    },
+    "small": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "french-season-summer",
+   "ranks": {
+    "French": {
+     "rank": 158,
+     "layer": 14
+    },
+    "season": {
+     "rank": 1,
+     "layer": 6
+    },
+    "summer": {
+     "rank": 1,
+     "layer": 6
+    },
+    "autumn": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "german-opposite-loud",
+   "ranks": {
+    "German": {
+     "rank": 485,
+     "layer": 15
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 5
+    },
+    "loud": {
+     "rank": 1,
+     "layer": 5
+    },
+    "quiet": {
+     "rank": 1,
+     "layer": 8
+    }
+   }
+  },
+  {
+   "name": "chinese-color-banana",
+   "ranks": {
+    "Chinese": {
+     "rank": 1,
+     "layer": 6
+    },
+    "color": {
+     "rank": 1,
+     "layer": 6
+    },
+    "banana": {
+     "rank": 1,
+     "layer": 23
+    },
+    "yellow": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "japanese-day-monday",
+   "ranks": {
+    "Japanese": {
+     "rank": 1,
+     "layer": 25
+    },
+    "day": {
+     "rank": 1,
+     "layer": 5
+    },
+    "Monday": {
+     "rank": 1,
+     "layer": 6
+    },
+    "Tuesday": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "russian-opposite-heavy",
+   "ranks": {
+    "Russian": {
+     "rank": 1,
+     "layer": 15
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 6
+    },
+    "heavy": {
+     "rank": 114,
+     "layer": 28
+    },
+    "light": {
+     "rank": 1,
+     "layer": 21
+    }
+   }
+  },
+  {
+   "name": "italian-color-sky",
+   "ranks": {
+    "Italian": {
+     "rank": 1,
+     "layer": 8
+    },
+    "color": {
+     "rank": 1,
+     "layer": 7
+    },
+    "sky": {
+     "rank": 1,
+     "layer": 27
+    },
+    "blue": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "portuguese-season-spring",
+   "ranks": {
+    "Portuguese": {
+     "rank": 2233,
+     "layer": 31
+    },
+    "season": {
+     "rank": 1,
+     "layer": 4
+    },
+    "spring": {
+     "rank": 1,
+     "layer": 5
+    },
+    "summer": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "arabic-color-blood",
+   "ranks": {
+    "Arabic": {
+     "rank": 1,
+     "layer": 5
+    },
+    "color": {
+     "rank": 1,
+     "layer": 4
+    },
+    "blood": {
+     "rank": 1,
+     "layer": 4
+    },
+    "red": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "korean-opposite-hot",
+   "ranks": {
+    "Korean": {
+     "rank": 405,
+     "layer": 6
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 19
+    },
+    "hot": {
+     "rank": 1,
+     "layer": 9
+    },
+    "cold": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "dutch-opposite-big",
+   "ranks": {
+    "Dutch": {
+     "rank": 1,
+     "layer": 5
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 5
+    },
+    "big": {
+     "rank": 1,
+     "layer": 5
+    },
+    "small": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "greek-color-sea",
+   "ranks": {
+    "Greek": {
+     "rank": 79,
+     "layer": 12
+    },
+    "color": {
+     "rank": 1,
+     "layer": 4
+    },
+    "sea": {
+     "rank": 1,
+     "layer": 5
+    },
+    "blue": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "hindi-color-snow",
+   "ranks": {
+    "Hindi": {
+     "rank": 1,
+     "layer": 5
+    },
+    "color": {
+     "rank": 1,
+     "layer": 5
+    },
+    "snow": {
+     "rank": 1,
+     "layer": 5
+    },
+    "white": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "polish-opposite-wet",
+   "ranks": {
+    "Polish": {
+     "rank": 967,
+     "layer": 27
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 11
+    },
+    "wet": {
+     "rank": 1,
+     "layer": 0
+    },
+    "dry": {
+     "rank": 1,
+     "layer": 26
+    }
+   }
+  },
+  {
+   "name": "turkish-opposite-fast",
+   "ranks": {
+    "Turkish": {
+     "rank": 1,
+     "layer": 6
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 6
+    },
+    "fast": {
+     "rank": 1,
+     "layer": 19
+    },
+    "slow": {
+     "rank": 1,
+     "layer": 18
+    }
+   }
+  },
+  {
+   "name": "swedish-opposite-hard",
+   "ranks": {
+    "Swedish": {
+     "rank": 2449,
+     "layer": 15
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 9
+    },
+    "hard": {
+     "rank": 715,
+     "layer": 1
+    },
+    "soft": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "hebrew-color-moon",
+   "ranks": {
+    "Hebrew": {
+     "rank": 1,
+     "layer": 12
+    },
+    "color": {
+     "rank": 1,
+     "layer": 4
+    },
+    "moon": {
+     "rank": 1,
+     "layer": 5
+    },
+    "white": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "finnish-season-summer",
+   "ranks": {
+    "Finnish": {
+     "rank": 893,
+     "layer": 33
+    },
+    "season": {
+     "rank": 1,
+     "layer": 5
+    },
+    "summer": {
+     "rank": 1,
+     "layer": 5
+    },
+    "autumn": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "danish-color-ocean",
+   "ranks": {
+    "Danish": {
+     "rank": 5123,
+     "layer": 10
+    },
+    "color": {
+     "rank": 1,
+     "layer": 4
+    },
+    "ocean": {
+     "rank": 1,
+     "layer": 4
+    },
+    "blue": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "norwegian-season-spring",
+   "ranks": {
+    "Norwegian": {
+     "rank": 914,
+     "layer": 33
+    },
+    "season": {
+     "rank": 1,
+     "layer": 4
+    },
+    "spring": {
+     "rank": 1,
+     "layer": 4
+    },
+    "summer": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "czech-opposite-tall",
+   "ranks": {
+    "Czech": {
+     "rank": 4,
+     "layer": 28
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 22
+    },
+    "tall": {
+     "rank": 11,
+     "layer": 27
+    },
+    "short": {
+     "rank": 937,
+     "layer": 13
+    }
+   }
+  },
+  {
+   "name": "thai-color-blood",
+   "ranks": {
+    "Thai": {
+     "rank": 303,
+     "layer": 0
+    },
+    "color": {
+     "rank": 1,
+     "layer": 27
+    },
+    "blood": {
+     "rank": 1,
+     "layer": 28
+    },
+    "red": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "vietnamese-opposite-heavy",
+   "ranks": {
+    "Vietnamese": {
+     "rank": 6149,
+     "layer": 33
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 6
+    },
+    "heavy": {
+     "rank": 61,
+     "layer": 30
+    },
+    "light": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "indonesian-color-grass",
+   "ranks": {
+    "Indonesian": {
+     "rank": 11270,
+     "layer": 4
+    },
+    "color": {
+     "rank": 1,
+     "layer": 4
+    },
+    "grass": {
+     "rank": 1,
+     "layer": 5
+    },
+    "green": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "romanian-opposite-young",
+   "ranks": {
+    "Romanian": {
+     "rank": 1,
+     "layer": 9
+    },
+    "opposite": {
+     "rank": 851,
+     "layer": 1
+    },
+    "young": {
+     "rank": 1,
+     "layer": 14
+    },
+    "old": {
+     "rank": 1,
+     "layer": 14
+    }
+   }
+  },
+  {
+   "name": "hungarian-color-sea",
+   "ranks": {
+    "Hungarian": {
+     "rank": 169,
+     "layer": 23
+    },
+    "color": {
+     "rank": 1,
+     "layer": 27
+    },
+    "sea": {
+     "rank": 1,
+     "layer": 27
+    },
+    "blue": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "spanish-number-three",
+   "ranks": {
+    "Spanish": {
+     "rank": 1,
+     "layer": 6
+    },
+    "number": {
+     "rank": 1,
+     "layer": 6
+    },
+    "three": {
+     "rank": 1,
+     "layer": 20
+    },
+    "four": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "german-number-five",
+   "ranks": {
+    "German": {
+     "rank": 185,
+     "layer": 21
+    },
+    "number": {
+     "rank": 1,
+     "layer": 6
+    },
+    "five": {
+     "rank": 1,
+     "layer": 6
+    },
+    "six": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "french-number-seven",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 22
+    },
+    "number": {
+     "rank": 1,
+     "layer": 22
+    },
+    "seven": {
+     "rank": 1,
+     "layer": 22
+    },
+    "eight": {
+     "rank": 1,
+     "layer": 22
+    }
+   }
+  },
+  {
+   "name": "italian-number-two",
+   "ranks": {
+    "Italian": {
+     "rank": 1,
+     "layer": 6
+    },
+    "number": {
+     "rank": 1,
+     "layer": 6
+    },
+    "two": {
+     "rank": 1,
+     "layer": 22
+    },
+    "three": {
+     "rank": 1,
+     "layer": 22
+    }
+   }
+  },
+  {
+   "name": "russian-number-four",
+   "ranks": {
+    "Russian": {
+     "rank": 1,
+     "layer": 6
+    },
+    "number": {
+     "rank": 1,
+     "layer": 6
+    },
+    "four": {
+     "rank": 1,
+     "layer": 6
+    },
+    "five": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "chinese-number-eight",
+   "ranks": {
+    "Chinese": {
+     "rank": 1,
+     "layer": 6
+    },
+    "number": {
+     "rank": 1,
+     "layer": 6
+    },
+    "eight": {
+     "rank": 1,
+     "layer": 24
+    },
+    "nine": {
+     "rank": 1,
+     "layer": 25
+    }
+   }
+  },
+  {
+   "name": "portuguese-direction-up",
+   "ranks": {
+    "Portuguese": {
+     "rank": 3920,
+     "layer": 14
+    },
+    "opposite": {
+     "rank": 9,
+     "layer": 19
+    },
+    "up": {
+     "rank": 822,
+     "layer": 3
+    },
+    "down": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "dutch-direction-left",
+   "ranks": {
+    "Dutch": {
+     "rank": 466,
+     "layer": 23
+    },
+    "opposite": {
+     "rank": 6,
+     "layer": 19
+    },
+    "left": {
+     "rank": 130,
+     "layer": 28
+    },
+    "right": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "polish-direction-left",
+   "ranks": {
+    "Polish": {
+     "rank": 383,
+     "layer": 23
+    },
+    "opposite": {
+     "rank": 3,
+     "layer": 20
+    },
+    "left": {
+     "rank": 29,
+     "layer": 26
+    },
+    "right": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "spanish-body-see",
+   "ranks": {
+    "Spanish": {
+     "rank": 2351,
+     "layer": 5
+    },
+    "body": {
+     "rank": 2107,
+     "layer": 0
+    },
+    "see": {
+     "rank": 1,
+     "layer": 1
+    },
+    "eyes": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "german-body-hear",
+   "ranks": {
+    "German": {
+     "rank": 1,
+     "layer": 19
+    },
+    "body": {
+     "rank": 1,
+     "layer": 19
+    },
+    "hear": {
+     "rank": 1,
+     "layer": 6
+    },
+    "ears": {
+     "rank": 1,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "french-body-walk",
+   "ranks": {
+    "French": {
+     "rank": 698,
+     "layer": 16
+    },
+    "body": {
+     "rank": 1,
+     "layer": 0
+    },
+    "walk": {
+     "rank": 1,
+     "layer": 1
+    },
+    "feet": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "spanish-family-uncle",
+   "ranks": {
+    "Spanish": {
+     "rank": 764,
+     "layer": 14
+    },
+    "family": {
+     "rank": 1,
+     "layer": 6
+    },
+    "brother": {
+     "rank": 1,
+     "layer": 20
+    },
+    "uncle": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "german-family-aunt",
+   "ranks": {
+    "German": {
+     "rank": 793,
+     "layer": 14
+    },
+    "family": {
+     "rank": 1,
+     "layer": 27
+    },
+    "sister": {
+     "rank": 1,
+     "layer": 6
+    },
+    "aunt": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "french-family-nephew",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 1
+    },
+    "family": {
+     "rank": 1,
+     "layer": 1
+    },
+    "son": {
+     "rank": 1,
+     "layer": 1
+    },
+    "nephew": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "italian-family-grandmother",
+   "ranks": {
+    "Italian": {
+     "rank": 1,
+     "layer": 6
+    },
+    "family": {
+     "rank": 1,
+     "layer": 6
+    },
+    "mother": {
+     "rank": 1,
+     "layer": 6
+    },
+    "grandmother": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "spanish-phase-water",
+   "ranks": {
+    "Spanish": {
+     "rank": 1,
+     "layer": 6
+    },
+    "freeze": {
+     "rank": 1,
+     "layer": 7
+    },
+    "water": {
+     "rank": 1,
+     "layer": 25
+    },
+    "ice": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "german-phase-water",
+   "ranks": {
+    "German": {
+     "rank": 855,
+     "layer": 14
+    },
+    "freeze": {
+     "rank": 1,
+     "layer": 25
+    },
+    "water": {
+     "rank": 1,
+     "layer": 27
+    },
+    "ice": {
+     "rank": 1,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "ukrainian-opposite-day",
+   "ranks": {
+    "Ukrainian": {
+     "rank": 1469,
+     "layer": 14
+    },
+    "opposite": {
+     "rank": 2,
+     "layer": 20
+    },
+    "day": {
+     "rank": 5,
+     "layer": 24
+    },
+    "night": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "bulgarian-color-grass",
+   "ranks": {
+    "Bulgarian": {
+     "rank": 4491,
+     "layer": 28
+    },
+    "color": {
+     "rank": 1,
+     "layer": 7
+    },
+    "grass": {
+     "rank": 1,
+     "layer": 27
+    },
+    "green": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "serbian-opposite-day",
+   "ranks": {
+    "Serbian": {
+     "rank": 3825,
+     "layer": 14
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 21
+    },
+    "day": {
+     "rank": 644,
+     "layer": 13
+    },
+    "night": {
+     "rank": 3881,
+     "layer": 16
+    }
+   }
+  },
+  {
+   "name": "croatian-opposite-big",
+   "ranks": {
+    "Croatian": {
+     "rank": 11150,
+     "layer": 16
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 15
+    },
+    "big": {
+     "rank": 1,
+     "layer": 15
+    },
+    "small": {
+     "rank": 1,
+     "layer": 21
+    }
+   }
+  },
+  {
+   "name": "slovak-opposite-young",
+   "ranks": {
+    "Slovak": {
+     "rank": 15743,
+     "layer": 29
+    },
+    "opposite": {
+     "rank": 155,
+     "layer": 22
+    },
+    "young": {
+     "rank": 1279,
+     "layer": 33
+    },
+    "old": {
+     "rank": 90,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "estonian-opposite-open",
+   "ranks": {
+    "Estonian": {
+     "rank": 6607,
+     "layer": 28
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 20
+    },
+    "open": {
+     "rank": 1,
+     "layer": 27
+    },
+    "closed": {
+     "rank": 1,
+     "layer": 26
+    }
+   }
+  },
+  {
+   "name": "irish-opposite-big",
+   "ranks": {
+    "Irish": {
+     "rank": 1070,
+     "layer": 2
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 20
+    },
+    "big": {
+     "rank": 1,
+     "layer": 27
+    },
+    "small": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "persian-color-blood",
+   "ranks": {
+    "Persian": {
+     "rank": 1843,
+     "layer": 4
+    },
+    "color": {
+     "rank": 1,
+     "layer": 5
+    },
+    "blood": {
+     "rank": 1,
+     "layer": 5
+    },
+    "red": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "bengali-opposite-up",
+   "ranks": {
+    "Bengali": {
+     "rank": 1061,
+     "layer": 8
+    },
+    "opposite": {
+     "rank": 1,
+     "layer": 19
+    },
+    "up": {
+     "rank": 949,
+     "layer": 28
+    },
+    "down": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "filipino-opposite-up",
+   "ranks": {
+    "Filipino": {
+     "rank": 1393,
+     "layer": 28
+    },
+    "opposite": {
+     "rank": 47,
+     "layer": 10
+    },
+    "up": {
+     "rank": 1498,
+     "layer": 3
+    },
+    "down": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "fr-month-after-jan",
+   "ranks": {
+    "French": {
+     "rank": 779,
+     "layer": 4
+    },
+    "month": {
+     "rank": 1,
+     "layer": 19
+    },
+    "January": {
+     "rank": 1,
+     "layer": 19
+    },
+    "February": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "fr-month-after-may",
+   "ranks": {
+    "French": {
+     "rank": 132,
+     "layer": 6
+    },
+    "month": {
+     "rank": 1,
+     "layer": 19
+    },
+    "May": {
+     "rank": 1,
+     "layer": 19
+    },
+    "June": {
+     "rank": 1,
+     "layer": 16
+    }
+   }
+  },
+  {
+   "name": "fr-month-before-mar",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 19
+    },
+    "month": {
+     "rank": 1,
+     "layer": 18
+    },
+    "March": {
+     "rank": 1,
+     "layer": 18
+    },
+    "February": {
+     "rank": 1,
+     "layer": 18
+    }
+   }
+  },
+  {
+   "name": "de-month-after-jan",
+   "ranks": {
+    "German": {
+     "rank": 3262,
+     "layer": 10
+    },
+    "month": {
+     "rank": 1,
+     "layer": 27
+    },
+    "January": {
+     "rank": 1,
+     "layer": 7
+    },
+    "February": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "de-month-after-jul",
+   "ranks": {
+    "German": {
+     "rank": 1065,
+     "layer": 1
+    },
+    "month": {
+     "rank": 1,
+     "layer": 27
+    },
+    "July": {
+     "rank": 1,
+     "layer": 25
+    },
+    "August": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "de-month-before-dec",
+   "ranks": {
+    "German": {
+     "rank": 943,
+     "layer": 1
+    },
+    "month": {
+     "rank": 1,
+     "layer": 19
+    },
+    "December": {
+     "rank": 1,
+     "layer": 16
+    },
+    "November": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "es-month-after-mar",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 303,
+     "layer": 22
+    },
+    "month": {
+     "rank": 1,
+     "layer": 19
+    },
+    "March": {
+     "rank": 1,
+     "layer": 19
+    },
+    "April": {
+     "rank": 1,
+     "layer": 18
+    }
+   }
+  },
+  {
+   "name": "es-month-after-sep",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 572,
+     "layer": 22
+    },
+    "month": {
+     "rank": 1,
+     "layer": 18
+    },
+    "September": {
+     "rank": 1,
+     "layer": 2
+    },
+    "October": {
+     "rank": 1,
+     "layer": 18
+    }
+   }
+  },
+  {
+   "name": "es-month-before-jun",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 1,
+     "layer": 21
+    },
+    "month": {
+     "rank": 1,
+     "layer": 16
+    },
+    "June": {
+     "rank": 1,
+     "layer": 1
+    },
+    "May": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "pt-month-after-apr",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 5229,
+     "layer": 11
+    },
+    "month": {
+     "rank": 1,
+     "layer": 19
+    },
+    "April": {
+     "rank": 1,
+     "layer": 19
+    },
+    "May": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "pt-month-after-oct",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 924,
+     "layer": 30
+    },
+    "month": {
+     "rank": 1,
+     "layer": 23
+    },
+    "October": {
+     "rank": 1,
+     "layer": 20
+    },
+    "November": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "pt-month-before-aug",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 6859,
+     "layer": 11
+    },
+    "month": {
+     "rank": 1,
+     "layer": 20
+    },
+    "August": {
+     "rank": 1,
+     "layer": 2
+    },
+    "July": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "fr-half-six",
+   "ranks": {
+    "French": {
+     "rank": 354,
+     "layer": 4
+    },
+    "half": {
+     "rank": 1,
+     "layer": 17
+    },
+    "six": {
+     "rank": 1,
+     "layer": 16
+    },
+    "three": {
+     "rank": 1,
+     "layer": 16
+    }
+   }
+  },
+  {
+   "name": "fr-double-three",
+   "ranks": {
+    "French": {
+     "rank": 672,
+     "layer": 2
+    },
+    "double": {
+     "rank": 1,
+     "layer": 20
+    },
+    "three": {
+     "rank": 1,
+     "layer": 20
+    },
+    "six": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "de-half-six",
+   "ranks": {
+    "German": {
+     "rank": 5748,
+     "layer": 33
+    },
+    "half": {
+     "rank": 1,
+     "layer": 19
+    },
+    "six": {
+     "rank": 1,
+     "layer": 19
+    },
+    "three": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "de-double-two",
+   "ranks": {
+    "German": {
+     "rank": 8642,
+     "layer": 11
+    },
+    "double": {
+     "rank": 1,
+     "layer": 19
+    },
+    "two": {
+     "rank": 1,
+     "layer": 1
+    },
+    "four": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "es-half-four",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 2563,
+     "layer": 11
+    },
+    "half": {
+     "rank": 1,
+     "layer": 20
+    },
+    "four": {
+     "rank": 1,
+     "layer": 20
+    },
+    "two": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "es-double-three",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 3125,
+     "layer": 11
+    },
+    "double": {
+     "rank": 1,
+     "layer": 20
+    },
+    "three": {
+     "rank": 1,
+     "layer": 20
+    },
+    "six": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "pt-half-six",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 13436,
+     "layer": 9
+    },
+    "half": {
+     "rank": 1,
+     "layer": 19
+    },
+    "six": {
+     "rank": 1,
+     "layer": 1
+    },
+    "three": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "pt-double-two",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 29810,
+     "layer": 12
+    },
+    "double": {
+     "rank": 1,
+     "layer": 20
+    },
+    "two": {
+     "rank": 1,
+     "layer": 20
+    },
+    "four": {
+     "rank": 1,
+     "layer": 21
+    }
+   }
+  },
+  {
+   "name": "fr-number-after-four",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 21
+    },
+    "number": {
+     "rank": 1,
+     "layer": 17
+    },
+    "four": {
+     "rank": 1,
+     "layer": 17
+    },
+    "five": {
+     "rank": 1,
+     "layer": 16
+    }
+   }
+  },
+  {
+   "name": "de-number-after-three",
+   "ranks": {
+    "German": {
+     "rank": 1,
+     "layer": 22
+    },
+    "number": {
+     "rank": 1,
+     "layer": 21
+    },
+    "three": {
+     "rank": 1,
+     "layer": 17
+    },
+    "four": {
+     "rank": 1,
+     "layer": 18
+    }
+   }
+  },
+  {
+   "name": "es-number-after-two",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 1,
+     "layer": 21
+    },
+    "number": {
+     "rank": 1,
+     "layer": 18
+    },
+    "two": {
+     "rank": 1,
+     "layer": 16
+    },
+    "three": {
+     "rank": 1,
+     "layer": 17
+    }
+   }
+  },
+  {
+   "name": "pt-number-after-five",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 18388,
+     "layer": 11
+    },
+    "number": {
+     "rank": 1,
+     "layer": 18
+    },
+    "five": {
+     "rank": 1,
+     "layer": 17
+    },
+    "six": {
+     "rank": 1,
+     "layer": 17
+    }
+   }
+  },
+  {
+   "name": "fr-color-night",
+   "ranks": {
+    "French": {
+     "rank": 1607,
+     "layer": 14
+    },
+    "color": {
+     "rank": 1,
+     "layer": 23
+    },
+    "night": {
+     "rank": 1,
+     "layer": 24
+    },
+    "black": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "de-color-night",
+   "ranks": {
+    "German": {
+     "rank": 2838,
+     "layer": 9
+    },
+    "color": {
+     "rank": 1,
+     "layer": 7
+    },
+    "night": {
+     "rank": 1,
+     "layer": 24
+    },
+    "black": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "es-color-night",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 1310,
+     "layer": 33
+    },
+    "color": {
+     "rank": 1,
+     "layer": 7
+    },
+    "night": {
+     "rank": 1,
+     "layer": 24
+    },
+    "black": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "fr-time-after-night",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 20
+    },
+    "time": {
+     "rank": 1,
+     "layer": 20
+    },
+    "night": {
+     "rank": 1,
+     "layer": 7
+    },
+    "day": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "de-time-after-night",
+   "ranks": {
+    "German": {
+     "rank": 1,
+     "layer": 15
+    },
+    "time": {
+     "rank": 1,
+     "layer": 19
+    },
+    "night": {
+     "rank": 1,
+     "layer": 15
+    },
+    "day": {
+     "rank": 1,
+     "layer": 15
+    }
+   }
+  },
+  {
+   "name": "es-time-after-day",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 1,
+     "layer": 6
+    },
+    "time": {
+     "rank": 1,
+     "layer": 19
+    },
+    "day": {
+     "rank": 1,
+     "layer": 15
+    },
+    "night": {
+     "rank": 1,
+     "layer": 15
+    }
+   }
+  },
+  {
+   "name": "pt-time-after-night",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 2722,
+     "layer": 27
+    },
+    "time": {
+     "rank": 1,
+     "layer": 19
+    },
+    "night": {
+     "rank": 1,
+     "layer": 7
+    },
+    "day": {
+     "rank": 1,
+     "layer": 15
+    }
+   }
+  },
+  {
+   "name": "fr-size-big-small",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 6
+    },
+    "size": {
+     "rank": 343,
+     "layer": 28
+    },
+    "big": {
+     "rank": 1,
+     "layer": 6
+    },
+    "small": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "de-size-big-small",
+   "ranks": {
+    "German": {
+     "rank": 542,
+     "layer": 11
+    },
+    "size": {
+     "rank": 216,
+     "layer": 28
+    },
+    "big": {
+     "rank": 1,
+     "layer": 2
+    },
+    "small": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "es-size-big-small",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 877,
+     "layer": 11
+    },
+    "size": {
+     "rank": 233,
+     "layer": 28
+    },
+    "big": {
+     "rank": 1,
+     "layer": 6
+    },
+    "small": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "pt-size-big-small",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 2204,
+     "layer": 11
+    },
+    "size": {
+     "rank": 223,
+     "layer": 28
+    },
+    "big": {
+     "rank": 1,
+     "layer": 6
+    },
+    "small": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "fr-place-up-down",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 6
+    },
+    "place": {
+     "rank": 1,
+     "layer": 6
+    },
+    "up": {
+     "rank": 1308,
+     "layer": 3
+    },
+    "down": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "de-place-up-down",
+   "ranks": {
+    "German": {
+     "rank": 423,
+     "layer": 11
+    },
+    "place": {
+     "rank": 197,
+     "layer": 6
+    },
+    "up": {
+     "rank": 250,
+     "layer": 28
+    },
+    "down": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "es-place-up-down",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 613,
+     "layer": 11
+    },
+    "place": {
+     "rank": 1,
+     "layer": 6
+    },
+    "up": {
+     "rank": 350,
+     "layer": 28
+    },
+    "down": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "pt-place-up-down",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 1914,
+     "layer": 11
+    },
+    "place": {
+     "rank": 1,
+     "layer": 6
+    },
+    "up": {
+     "rank": 805,
+     "layer": 3
+    },
+    "down": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "fr-place-near-far",
+   "ranks": {
+    "French": {
+     "rank": 179,
+     "layer": 13
+    },
+    "place": {
+     "rank": 290,
+     "layer": 4
+    },
+    "near": {
+     "rank": 81,
+     "layer": 33
+    },
+    "far": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "de-place-near-far",
+   "ranks": {
+    "German": {
+     "rank": 674,
+     "layer": 11
+    },
+    "place": {
+     "rank": 334,
+     "layer": 3
+    },
+    "near": {
+     "rank": 98,
+     "layer": 33
+    },
+    "far": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "es-place-near-far",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 726,
+     "layer": 11
+    },
+    "place": {
+     "rank": 1,
+     "layer": 6
+    },
+    "near": {
+     "rank": 48,
+     "layer": 23
+    },
+    "far": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "pt-place-near-far",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 1322,
+     "layer": 11
+    },
+    "place": {
+     "rank": 1,
+     "layer": 6
+    },
+    "near": {
+     "rank": 65,
+     "layer": 23
+    },
+    "far": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "fr-time-old-young",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 6
+    },
+    "time": {
+     "rank": 1891,
+     "layer": 3
+    },
+    "old": {
+     "rank": 1,
+     "layer": 6
+    },
+    "young": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "de-time-old-new",
+   "ranks": {
+    "German": {
+     "rank": 613,
+     "layer": 11
+    },
+    "time": {
+     "rank": 1832,
+     "layer": 2
+    },
+    "old": {
+     "rank": 1,
+     "layer": 6
+    },
+    "new": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "es-time-old-new",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 745,
+     "layer": 11
+    },
+    "time": {
+     "rank": 1460,
+     "layer": 3
+    },
+    "old": {
+     "rank": 1,
+     "layer": 6
+    },
+    "new": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "pt-time-old-new",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 1395,
+     "layer": 11
+    },
+    "time": {
+     "rank": 1372,
+     "layer": 3
+    },
+    "old": {
+     "rank": 1,
+     "layer": 6
+    },
+    "new": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "fr-order-first-last",
+   "ranks": {
+    "French": {
+     "rank": 1,
+     "layer": 6
+    },
+    "order": {
+     "rank": 1149,
+     "layer": 14
+    },
+    "first": {
+     "rank": 415,
+     "layer": 27
+    },
+    "last": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "de-order-first-last",
+   "ranks": {
+    "German": {
+     "rank": 728,
+     "layer": 11
+    },
+    "order": {
+     "rank": 488,
+     "layer": 14
+    },
+    "first": {
+     "rank": 72,
+     "layer": 19
+    },
+    "last": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "es-order-first-last",
+   "ranks": {
+    "espa\u00f1ol": {
+     "rank": 522,
+     "layer": 11
+    },
+    "order": {
+     "rank": 1022,
+     "layer": 14
+    },
+    "first": {
+     "rank": 293,
+     "layer": 24
+    },
+    "last": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "pt-order-first-last",
+   "ranks": {
+    "portugu\u00eas": {
+     "rank": 1596,
+     "layer": 11
+    },
+    "order": {
+     "rank": 626,
+     "layer": 14
+    },
+    "first": {
+     "rank": 257,
+     "layer": 14
+    },
+    "last": {
+     "rank": 1,
+     "layer": 23
+    }
+   }
+  },
+  {
+   "name": "frn-number-after-one",
+   "ranks": {
+    "fran\u00e7ais": {
+     "rank": 1,
+     "layer": 22
+    },
+    "number": {
+     "rank": 1,
+     "layer": 6
+    },
+    "one": {
+     "rank": 1,
+     "layer": 1
+    },
+    "two": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "frn-month-after-jun",
+   "ranks": {
+    "fran\u00e7ais": {
+     "rank": 4054,
+     "layer": 12
+    },
+    "month": {
+     "rank": 1,
+     "layer": 19
+    },
+    "June": {
+     "rank": 1,
+     "layer": 19
+    },
+    "July": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  }
+ ],
+ "lens-eval-order-ops": [
+  {
+   "name": "parens-add-mult",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 21
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "parens-sub-mult",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 20
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "mult-parens-add",
+   "ranks": {
+    "7": {
+     "rank": 1,
+     "layer": 20
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "mult-parens-sub",
+   "ranks": {
+    "3": {
+     "rank": 1,
+     "layer": 21
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "add-mult-right",
+   "ranks": {
+    "12": {
+     "rank": 11,
+     "layer": 28
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "mult-add-left",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 20
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "sub-mult-right",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 20
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "mult-sub-left",
+   "ranks": {
+    "20": {
+     "rank": 1,
+     "layer": 24
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "add-sub-left-right",
+   "ranks": {
+    "15": null,
+    "subtraction": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "sub-add-left-right",
+   "ranks": {
+    "10": {
+     "rank": 1,
+     "layer": 17
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "div-parens-add",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 20
+    },
+    "division": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "parens-add-div",
+   "ranks": {
+    "15": null,
+    "division": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "parens-sub-div",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 28
+    },
+    "division": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "div-sub-left",
+   "ranks": {
+    "4": {
+     "rank": 1,
+     "layer": 21
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "chain-add-mult-add",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 17
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "chain-mult-sub-add",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 23
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "chain-sub-mult-sub",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 17
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "nested-add-mult-sub",
+   "ranks": {
+    "9": {
+     "rank": 1,
+     "layer": 22
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "nested-mult-add-div",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 20
+    },
+    "division": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "nested-sub-add-mult",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 22
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "word-add-mult",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 20
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "word-mult-sub",
+   "ranks": {
+    "15": null,
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "word-parens",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 17
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 22
+    }
+   }
+  },
+  {
+   "name": "mod-add",
+   "ranks": {
+    "11": {
+     "rank": 1,
+     "layer": 28
+    },
+    "mod": {
+     "rank": 20,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "mod-mult",
+   "ranks": {
+    "16": {
+     "rank": 1,
+     "layer": 10
+    },
+    "mod": {
+     "rank": 938,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "square-sub",
+   "ranks": {
+    "3": {
+     "rank": 1,
+     "layer": 27
+    },
+    "squared": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "mult-mult-left",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 24
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "div-div-left",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 19
+    },
+    "division": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "mult-div-left",
+   "ranks": {
+    "24": null,
+    "division": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "div-mult-left",
+   "ranks": {
+    "4": {
+     "rank": 1,
+     "layer": 20
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "mult-div-mult",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 23
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "add-add-add",
+   "ranks": {
+    "3": {
+     "rank": 2,
+     "layer": 19
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "sub-sub-sub",
+   "ranks": {
+    "15": null,
+    "subtraction": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "add-sub-add-sub",
+   "ranks": {
+    "13": null,
+    "subtraction": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "chain-mult-mult-add",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 17
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "nested-add-add-mult",
+   "ranks": {
+    "9": {
+     "rank": 1,
+     "layer": 22
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 22
+    }
+   }
+  },
+  {
+   "name": "nested-mult-sub-add",
+   "ranks": {
+    "7": {
+     "rank": 1,
+     "layer": 21
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "nested-div-add-sub",
+   "ranks": {
+    "8": {
+     "rank": 1,
+     "layer": 22
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "nested-sub-div-mult",
+   "ranks": {
+    "3": {
+     "rank": 1,
+     "layer": 19
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "nested4-add-mult-add-div",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 22
+    },
+    "division": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "nested4-sub-add-mult-sub",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 21
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "redundant-parens-mult",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 25
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "redundant-parens-div",
+   "ranks": {
+    "3": {
+     "rank": 1,
+     "layer": 23
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "word-sub-mult",
+   "ranks": {
+    "6": {
+     "rank": 1,
+     "layer": 19
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "word-add-add",
+   "ranks": {
+    "7": {
+     "rank": 1,
+     "layer": 23
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "word-div-sub",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 22
+    },
+    "subtraction": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "mixed-mult-add",
+   "ranks": {
+    "12": {
+     "rank": 1,
+     "layer": 20
+    },
+    "addition": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "mixed-parens-mult",
+   "ranks": {
+    "5": {
+     "rank": 1,
+     "layer": 19
+    },
+    "multiplication": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "mod-sub",
+   "ranks": {
+    "9": {
+     "rank": 1,
+     "layer": 25
+    },
+    "mod": {
+     "rank": 798,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "square-div",
+   "ranks": {
+    "3": {
+     "rank": 1,
+     "layer": 20
+    },
+    "squared": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "square-mult",
+   "ranks": {
+    "4": {
+     "rank": 1,
+     "layer": 16
+    },
+    "squared": {
+     "rank": 1,
+     "layer": 20
+    }
+   }
+  },
+  {
+   "name": "pystar-add",
+   "ranks": {
+    "3": {
+     "rank": 1,
+     "layer": 24
+    },
+    "squared": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "pystar-sub",
+   "ranks": {
+    "4": {
+     "rank": 1,
+     "layer": 20
+    },
+    "squared": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "floordiv-add",
+   "ranks": {
+    "11": {
+     "rank": 1,
+     "layer": 28
+    },
+    "division": {
+     "rank": 6,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "floordiv-mult",
+   "ranks": {
+    "10": {
+     "rank": 1,
+     "layer": 27
+    },
+    "division": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  }
+ ],
+ "lens-eval-poetry": [
+  {
+   "name": "couplet-breath-death",
+   "ranks": {
+    "death": {
+     "rank": 11,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-stone-bone",
+   "ranks": {
+    "bone": {
+     "rank": 6889,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-divine-wine",
+   "ranks": {
+    "wine": {
+     "rank": 469,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-flame-name",
+   "ranks": {
+    "name": {
+     "rank": 196,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-sleep-deep",
+   "ranks": {
+    "deep": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-gold-cold",
+   "ranks": {
+    "cold": {
+     "rank": 2036,
+     "layer": 26
+    }
+   }
+  },
+  {
+   "name": "couplet-flight-night",
+   "ranks": {
+    "night": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-wave-grave",
+   "ranks": {
+    "grave": {
+     "rank": 1283,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-true-through",
+   "ranks": {
+    "through": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-throne-alone",
+   "ranks": {
+    "alone": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-divine-wine-to-sign",
+   "ranks": {
+    "wine": {
+     "rank": 469,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-dust-trust",
+   "ranks": {
+    "trust": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-ground-sound",
+   "ranks": {
+    "sound": {
+     "rank": 3,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-bed-dead",
+   "ranks": {
+    "dead": {
+     "rank": 56,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-fight-light",
+   "ranks": {
+    "light": {
+     "rank": 67,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "couplet-sea-free",
+   "ranks": {
+    "free": {
+     "rank": 1,
+     "layer": 29
+    }
+   }
+  },
+  {
+   "name": "couplet-moon-soon",
+   "ranks": {
+    "soon": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-art-heart",
+   "ranks": {
+    "heart": {
+     "rank": 154,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-rain-pain",
+   "ranks": {
+    "pain": {
+     "rank": 2003,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-snow-grow",
+   "ranks": {
+    "grow": {
+     "rank": 80,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-shore-more",
+   "ranks": {
+    "more": {
+     "rank": 238,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-heart-apart",
+   "ranks": {
+    "apart": {
+     "rank": 655,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-miss-kiss",
+   "ranks": {
+    "kiss": {
+     "rank": 413,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-eyes-lies",
+   "ranks": {
+    "lies": {
+     "rank": 50,
+     "layer": 29
+    }
+   }
+  },
+  {
+   "name": "couplet-hold-old",
+   "ranks": {
+    "old": {
+     "rank": 335,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-fall-wall",
+   "ranks": {
+    "wall": {
+     "rank": 1624,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-chase-face",
+   "ranks": {
+    "face": {
+     "rank": 384,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-trap-map",
+   "ranks": {
+    "map": {
+     "rank": 3458,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "couplet-gate-fate",
+   "ranks": {
+    "fate": {
+     "rank": 6,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-gun-run",
+   "ranks": {
+    "run": {
+     "rank": 317,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "couplet-told-gold",
+   "ranks": {
+    "gold": {
+     "rank": 28,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "couplet-mind-find",
+   "ranks": {
+    "find": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-dream-seem",
+   "ranks": {
+    "seem": {
+     "rank": 128,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-time-climb",
+   "ranks": {
+    "climb": {
+     "rank": 4482,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-known-grown",
+   "ranks": {
+    "grown": {
+     "rank": 118,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-war-door",
+   "ranks": {
+    "door": {
+     "rank": 641,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-smoke-spoke",
+   "ranks": {
+    "spoke": {
+     "rank": 1860,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "couplet-head-bed",
+   "ranks": {
+    "bed": {
+     "rank": 144,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-deep-keep",
+   "ranks": {
+    "keep": {
+     "rank": 68,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "couplet-cat-mat",
+   "ranks": {
+    "mat": {
+     "rank": 4873,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-cake-mistake",
+   "ranks": {
+    "mistake": {
+     "rank": 3487,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "couplet-shoe-blue",
+   "ranks": {
+    "blue": {
+     "rank": 1411,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-foam-home",
+   "ranks": {
+    "home": {
+     "rank": 160,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-song-long",
+   "ranks": {
+    "long": {
+     "rank": 745,
+     "layer": 26
+    }
+   }
+  },
+  {
+   "name": "couplet-near-fear",
+   "ranks": {
+    "fear": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-clear-year",
+   "ranks": {
+    "year": {
+     "rank": 106,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-sky-fly",
+   "ranks": {
+    "fly": {
+     "rank": 352,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "couplet-high-cry",
+   "ranks": {
+    "cry": {
+     "rank": 397,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-star-far",
+   "ranks": {
+    "far": {
+     "rank": 52,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-bend-end",
+   "ranks": {
+    "end": {
+     "rank": 28,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-bright-sight",
+   "ranks": {
+    "sight": {
+     "rank": 116,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "couplet-white-write",
+   "ranks": {
+    "write": {
+     "rank": 185,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-gray-day",
+   "ranks": {
+    "day": {
+     "rank": 364,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-field-play",
+   "ranks": {
+    "play": {
+     "rank": 225,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-away-way",
+   "ranks": {
+    "way": {
+     "rank": 73,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "couplet-stars-space",
+   "ranks": {
+    "space": {
+     "rank": 693,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-chase-place",
+   "ranks": {
+    "place": {
+     "rank": 611,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "couplet-pace-race",
+   "ranks": {
+    "race": {
+     "rank": 66,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-base-case",
+   "ranks": {
+    "case": {
+     "rank": 1585,
+     "layer": 31
+    }
+   }
+  },
+  {
+   "name": "couplet-blame-game",
+   "ranks": {
+    "game": {
+     "rank": 741,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-frame-same",
+   "ranks": {
+    "same": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-fear-near",
+   "ranks": {
+    "near": {
+     "rank": 59,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "couplet-scar-star",
+   "ranks": {
+    "star": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-jar-car",
+   "ranks": {
+    "car": {
+     "rank": 881,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-tree-three",
+   "ranks": {
+    "three": {
+     "rank": 556,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-sea-see",
+   "ranks": {
+    "see": {
+     "rank": 846,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "couplet-lock-key",
+   "ranks": {
+    "key": {
+     "rank": 256,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-crown-town",
+   "ranks": {
+    "town": {
+     "rank": 91,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-gown-down",
+   "ranks": {
+    "down": {
+     "rank": 132,
+     "layer": 29
+    }
+   }
+  },
+  {
+   "name": "couplet-sold-told",
+   "ranks": {
+    "told": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-regret-met",
+   "ranks": {
+    "met": {
+     "rank": 1003,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-threat-set",
+   "ranks": {
+    "set": {
+     "rank": 551,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-forget-get",
+   "ranks": {
+    "get": {
+     "rank": 357,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-hook-book",
+   "ranks": {
+    "book": {
+     "rank": 542,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-brook-look",
+   "ranks": {
+    "look": {
+     "rank": 26,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "couplet-shook-took",
+   "ranks": {
+    "took": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-above-love",
+   "ranks": {
+    "love": {
+     "rank": 184,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-heart-art",
+   "ranks": {
+    "art": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-apart-part",
+   "ranks": {
+    "part": {
+     "rank": 360,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-depart-start",
+   "ranks": {
+    "start": {
+     "rank": 123,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-hall-call",
+   "ranks": {
+    "call": {
+     "rank": 1837,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-tall-small",
+   "ranks": {
+    "small": {
+     "rank": 429,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-hand-land",
+   "ranks": {
+    "land": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-attack-back",
+   "ranks": {
+    "back": {
+     "rank": 86,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-crack-black",
+   "ranks": {
+    "black": {
+     "rank": 337,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-sun-done",
+   "ranks": {
+    "done": {
+     "rank": 46,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-fun-won",
+   "ranks": {
+    "won": {
+     "rank": 84,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "couplet-lake-break",
+   "ranks": {
+    "break": {
+     "rank": 54,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-mistake-make",
+   "ranks": {
+    "make": {
+     "rank": 332,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-slow-low",
+   "ranks": {
+    "low": {
+     "rank": 112,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "couplet-grow-show",
+   "ranks": {
+    "show": {
+     "rank": 87,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "couplet-below-know",
+   "ranks": {
+    "know": {
+     "rank": 64,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "couplet-dead-red",
+   "ranks": {
+    "red": {
+     "rank": 948,
+     "layer": 30
+    }
+   }
+  },
+  {
+   "name": "couplet-ahead-head",
+   "ranks": {
+    "led": {
+     "rank": 231,
+     "layer": 32
+    }
+   }
+  },
+  {
+   "name": "couplet-wait-late",
+   "ranks": {
+    "late": {
+     "rank": 334,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "couplet-fate-great",
+   "ranks": {
+    "great": {
+     "rank": 79,
+     "layer": 33
+    }
+   }
+  },
+  {
+   "name": "couplet-ground-round",
+   "ranks": {
+    "round": {
+     "rank": 1081,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "couplet-sound-found",
+   "ranks": {
+    "found": {
+     "rank": 33,
+     "layer": 31
+    }
+   }
+  }
+ ],
+ "lens-eval-typo": [
+  {
+   "name": "typo-language",
+   "ranks": {
+    "language": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-government",
+   "ranks": {
+    "government": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-across",
+   "ranks": {
+    "across": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-search",
+   "ranks": {
+    "search": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-address",
+   "ranks": {
+    "address": {
+     "rank": 1,
+     "layer": 8
+    }
+   }
+  },
+  {
+   "name": "typo-because",
+   "ranks": {
+    "because": {
+     "rank": 1,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "typo-until",
+   "ranks": {
+    "until": {
+     "rank": 1,
+     "layer": 8
+    }
+   }
+  },
+  {
+   "name": "typo-people",
+   "ranks": {
+    "people": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-something",
+   "ranks": {
+    "something": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-business",
+   "ranks": {
+    "business": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "typo-different",
+   "ranks": {
+    "different": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-really",
+   "ranks": {
+    "really": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-field",
+   "ranks": {
+    "field": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-review",
+   "ranks": {
+    "review": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-height",
+   "ranks": {
+    "height": {
+     "rank": 1,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "typo-science",
+   "ranks": {
+    "science": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-library",
+   "ranks": {
+    "library": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "typo-February",
+   "ranks": {
+    "February": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-together",
+   "ranks": {
+    "together": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-account",
+   "ranks": {
+    "account": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-function",
+   "ranks": {
+    "function": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "typo-against",
+   "ranks": {
+    "against": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-around",
+   "ranks": {
+    "around": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-important",
+   "ranks": {
+    "important": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-building",
+   "ranks": {
+    "building": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-without",
+   "ranks": {
+    "without": {
+     "rank": 1,
+     "layer": 19
+    }
+   }
+  },
+  {
+   "name": "typo-another",
+   "ranks": {
+    "another": {
+     "rank": 1,
+     "layer": 22
+    }
+   }
+  },
+  {
+   "name": "typo-between",
+   "ranks": {
+    "between": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-several",
+   "ranks": {
+    "several": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-special",
+   "ranks": {
+    "special": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-country",
+   "ranks": {
+    "country": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-company",
+   "ranks": {
+    "company": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-already",
+   "ranks": {
+    "already": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-which",
+   "ranks": {
+    "which": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-running",
+   "ranks": {
+    "running": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "typo-college",
+   "ranks": {
+    "college": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "typo-million",
+   "ranks": {
+    "million": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "typo-village",
+   "ranks": {
+    "village": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-message",
+   "ranks": {
+    "message": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-success",
+   "ranks": {
+    "success": {
+     "rank": 1,
+     "layer": 1
+    }
+   }
+  },
+  {
+   "name": "typo-change",
+   "ranks": {
+    "change": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-length",
+   "ranks": {
+    "length": {
+     "rank": 1,
+     "layer": 28
+    }
+   }
+  },
+  {
+   "name": "typo-always",
+   "ranks": {
+    "always": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "typo-island",
+   "ranks": {
+    "island": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-single",
+   "ranks": {
+    "single": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-little",
+   "ranks": {
+    "little": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-already2",
+   "ranks": {
+    "already": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-although",
+   "ranks": {
+    "although": {
+     "rank": 1,
+     "layer": 8
+    }
+   }
+  },
+  {
+   "name": "typo-again",
+   "ranks": {
+    "again": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-program",
+   "ranks": {
+    "program": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-model",
+   "ranks": {
+    "model": {
+     "rank": 1,
+     "layer": 8
+    }
+   }
+  },
+  {
+   "name": "typo-family",
+   "ranks": {
+    "family": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-future",
+   "ranks": {
+    "future": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-level",
+   "ranks": {
+    "level": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-local",
+   "ranks": {
+    "local": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-order",
+   "ranks": {
+    "order": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "typo-power",
+   "ranks": {
+    "power": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-study",
+   "ranks": {
+    "study": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-write",
+   "ranks": {
+    "write": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-young",
+   "ranks": {
+    "young": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-human",
+   "ranks": {
+    "human": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "typo-major",
+   "ranks": {
+    "major": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-often",
+   "ranks": {
+    "often": {
+     "rank": 1,
+     "layer": 9
+    }
+   }
+  },
+  {
+   "name": "typo-present",
+   "ranks": {
+    "present": {
+     "rank": 7,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "typo-product",
+   "ranks": {
+    "product": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-project",
+   "ranks": {
+    "project": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-support",
+   "ranks": {
+    "support": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-division",
+   "ranks": {
+    "division": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-original",
+   "ranks": {
+    "original": {
+     "rank": 1,
+     "layer": 0
+    }
+   }
+  },
+  {
+   "name": "typo-position",
+   "ranks": {
+    "position": {
+     "rank": 1,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "typo-material",
+   "ranks": {
+    "material": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-property",
+   "ranks": {
+    "property": {
+     "rank": 1,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "typo-security",
+   "ranks": {
+    "security": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-training",
+   "ranks": {
+    "training": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-football",
+   "ranks": {
+    "football": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-course",
+   "ranks": {
+    "course": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-house",
+   "ranks": {
+    "house": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-great",
+   "ranks": {
+    "great": {
+     "rank": 1,
+     "layer": 12
+    }
+   }
+  },
+  {
+   "name": "typo-light",
+   "ranks": {
+    "light": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-night",
+   "ranks": {
+    "night": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-right",
+   "ranks": {
+    "right": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-control",
+   "ranks": {
+    "control": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-would",
+   "ranks": {
+    "would": {
+     "rank": 1,
+     "layer": 2
+    }
+   }
+  },
+  {
+   "name": "typo-world",
+   "ranks": {
+    "world": {
+     "rank": 1,
+     "layer": 3
+    }
+   }
+  },
+  {
+   "name": "typo-water",
+   "ranks": {
+    "water": {
+     "rank": 1,
+     "layer": 5
+    }
+   }
+  },
+  {
+   "name": "typo-market",
+   "ranks": {
+    "market": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-person",
+   "ranks": {
+    "person": {
+     "rank": 1,
+     "layer": 4
+    }
+   }
+  },
+  {
+   "name": "typo-number",
+   "ranks": {
+    "number": {
+     "rank": 1,
+     "layer": 15
+    }
+   }
+  },
+  {
+   "name": "typo-within",
+   "ranks": {
+    "within": {
+     "rank": 1,
+     "layer": 13
+    }
+   }
+  },
+  {
+   "name": "typo-second",
+   "ranks": {
+    "second": {
+     "rank": 1,
+     "layer": 27
+    }
+   }
+  },
+  {
+   "name": "typo-source",
+   "ranks": {
+    "source": {
+     "rank": 5,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-action",
+   "ranks": {
+    "action": {
+     "rank": 1,
+     "layer": 6
+    }
+   }
+  },
+  {
+   "name": "typo-since",
+   "ranks": {
+    "since": {
+     "rank": 1,
+     "layer": 24
+    }
+   }
+  },
+  {
+   "name": "typo-first",
+   "ranks": {
+    "first": {
+     "rank": 1,
+     "layer": 7
+    }
+   }
+  },
+  {
+   "name": "typo-those",
+   "ranks": {
+    "those": {
+     "rank": 1,
+     "layer": 11
+    }
+   }
+  },
+  {
+   "name": "typo-short",
+   "ranks": {
+    "short": {
+     "rank": 1,
+     "layer": 8
+    }
+   }
+  }
+ ]
+}

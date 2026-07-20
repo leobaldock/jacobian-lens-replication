@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  45%|████▌     | 882/1951 [00:00<00:00, 8782.09it/s]Loading weights:  90%|█████████ | 1761/1951 [00:00<00:00, 8219.66it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8478.04it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  citrus: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  planets: single c=True m=False | dual(cf) c=False m=False | dual(mf) c=False m=False
+  instruments: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  farm: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  months: single c=True m=False | dual(cf) c=False m=False | dual(mf) c=False m=False
+  days: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  chess: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  metals: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  gems: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  weather: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  body: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  vegetables: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  cards: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  ocean: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  trees: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  kitchen: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  emotions: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=True m=False
+  boats: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  insects: single c=True m=False | dual(cf) c=False m=False | dual(mf) c=False m=False
+  desserts: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  footwear: single c=True m=False | dual(cf) c=True m=False | dual(mf) c=False m=False
+  citrus+farm: singles a=True b=True | dual a=True b=True
+  planets+instruments: singles a=True b=True | dual a=True b=True
+  vegetables+ocean: singles a=True b=True | dual a=True b=True
+  days+body: singles a=True b=True | dual a=True b=True
+  weather+desserts: singles a=True b=True | dual a=True b=True
+  metals+insects: singles a=True b=True | dual a=True b=True
+  months+trees: singles a=True b=True | dual a=True b=True
+  chess+kitchen: singles a=True b=True | dual a=True b=True
+  gems+boats: singles a=True b=True | dual a=True b=True
+  cards+footwear: singles a=True b=True | dual a=True b=True
+
+=== DUAL-TASK (concept+math, n=21) ===
+  concept reach: single 100%  dual-cf 86%  dual-mf 5%
+  math reach:    single 0%  dual-cf 0%  dual-mf 0%
+=== DUAL-TASK (concept+concept, n=10) ===
+  A reach: alone 100%  dual-af 100%  dual-bf 100%
+  B reach: alone 100%  dual-af 100%  dual-bf 100%
+RESULTS SAVED

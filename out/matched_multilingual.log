@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 1066/1951 [00:00<00:00, 10633.52it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10136.90it/s]
+  L 0(0.0) 0.00 
+  L 2(0.06) 0.01 
+  L 4(0.12) 0.11 ####
+  L 6(0.18) 0.32 ############
+  L 8(0.24) 0.14 #####
+  L10(0.3) 0.20 ########
+  L12(0.36) 0.17 ######
+  L14(0.42) 0.02 
+  L16(0.48) 0.11 ####
+  L18(0.55) 0.30 ############
+  L20(0.61) 0.51 ####################
+  L22(0.67) 0.36 ##############
+  L24(0.73) 0.58 #######################
+  L26(0.79) 0.68 ###########################
+  L28(0.85) 0.93 #####################################
+  L30(0.91) 0.79 ###############################
+  L32(0.97) 0.72 ############################
+
+  MULTILINGUAL (n=107) peak L28(0.85); hold-mean 0.43 vs broadcast-mean 0.74
+  bridges (matched_subbands): hold 0.15 vs broadcast 0.43 (peak broadcast)
+  DISSOCIATION SURVIVES if multilingual hold>=broadcast (peaks hold); else RETRACTED
+RESULTS SAVED

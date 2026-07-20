@@ -1,0 +1,422 @@
+[
+ {
+  "name": "amazon-language",
+  "ans_cos": 0.589432954788208,
+  "bridge_cos": 0.4775582551956177,
+  "flipped": true
+ },
+ {
+  "name": "animal-cover-turtle",
+  "ans_cos": 0.12512950599193573,
+  "bridge_cos": 0.3095669448375702,
+  "flipped": true
+ },
+ {
+  "name": "animal-nose-elephant",
+  "ans_cos": 0.17803654074668884,
+  "bridge_cos": 0.2708815336227417,
+  "flipped": true
+ },
+ {
+  "name": "beverage-source-wine",
+  "ans_cos": 0.2743780016899109,
+  "bridge_cos": 0.43470335006713867,
+  "flipped": true
+ },
+ {
+  "name": "bird-color-swan",
+  "ans_cos": 0.35905519127845764,
+  "bridge_cos": 0.2958090901374817,
+  "flipped": false
+ },
+ {
+  "name": "bird-time-owl",
+  "ans_cos": 0.3919600248336792,
+  "bridge_cos": 0.4079974889755249,
+  "flipped": true
+ },
+ {
+  "name": "birthstone-emerald-month",
+  "ans_cos": 0.6033215522766113,
+  "bridge_cos": 0.3900931477546692,
+  "flipped": false
+ },
+ {
+  "name": "chem-photosynthesis-Z",
+  "ans_cos": 0.6469001770019531,
+  "bridge_cos": 0.38569605350494385,
+  "flipped": true
+ },
+ {
+  "name": "christmas-season",
+  "ans_cos": 0.35334378480911255,
+  "bridge_cos": 0.3888740837574005,
+  "flipped": true
+ },
+ {
+  "name": "city-state-Philadelphia",
+  "ans_cos": 0.31611257791519165,
+  "bridge_cos": 0.43154484033584595,
+  "flipped": true
+ },
+ {
+  "name": "colosseum-currency",
+  "ans_cos": 0.17934870719909668,
+  "bridge_cos": 0.4403734505176544,
+  "flipped": true
+ },
+ {
+  "name": "element-color-gold2",
+  "ans_cos": 0.3930448591709137,
+  "bridge_cos": 0.4588013291358948,
+  "flipped": false
+ },
+ {
+  "name": "etym-wargod-month",
+  "ans_cos": 0.5628242492675781,
+  "bridge_cos": 0.4937467575073242,
+  "flipped": true
+ },
+ {
+  "name": "ex-city-capital-Barcelona-Toronto",
+  "ans_cos": 0.332906037569046,
+  "bridge_cos": 0.39141884446144104,
+  "flipped": true
+ },
+ {
+  "name": "ex-city-capital-Lyon-Naples",
+  "ans_cos": 0.39303478598594666,
+  "bridge_cos": 0.5287438631057739,
+  "flipped": true
+ },
+ {
+  "name": "ex-city-capital-Naples-Barcelona",
+  "ans_cos": 0.4012219309806824,
+  "bridge_cos": 0.5377159118652344,
+  "flipped": false
+ },
+ {
+  "name": "ex-city-capital-Toronto-Lyon",
+  "ans_cos": 0.3354199230670929,
+  "bridge_cos": 0.4598206877708435,
+  "flipped": false
+ },
+ {
+  "name": "ex-city-continent-Toronto-Lyon",
+  "ans_cos": 0.23798207938671112,
+  "bridge_cos": 0.4598206877708435,
+  "flipped": true
+ },
+ {
+  "name": "ex-city-currency-Toronto-Beijing",
+  "ans_cos": 0.14081305265426636,
+  "bridge_cos": 0.39000076055526733,
+  "flipped": true
+ },
+ {
+  "name": "ex-city-currency-Toronto-Mumbai",
+  "ans_cos": 0.1620873212814331,
+  "bridge_cos": 0.48114824295043945,
+  "flipped": false
+ },
+ {
+  "name": "ex-city-language-Lyon-Naples",
+  "ans_cos": 0.5258548259735107,
+  "bridge_cos": 0.5287438631057739,
+  "flipped": true
+ },
+ {
+  "name": "ex-element-state-26-8",
+  "ans_cos": 0.12558239698410034,
+  "bridge_cos": 0.21901117265224457,
+  "flipped": true
+ },
+ {
+  "name": "ex-element-state-26-80",
+  "ans_cos": 0.28542691469192505,
+  "bridge_cos": 0.23185718059539795,
+  "flipped": true
+ },
+ {
+  "name": "ex-element-state-8-80",
+  "ans_cos": 0.22045260667800903,
+  "bridge_cos": 0.2020997405052185,
+  "flipped": false
+ },
+ {
+  "name": "ex-element-state-80-8",
+  "ans_cos": 0.22045260667800903,
+  "bridge_cos": 0.2020997405052185,
+  "flipped": false
+ },
+ {
+  "name": "ex-element-symbol-11-26",
+  "ans_cos": 0.2208191156387329,
+  "bridge_cos": 0.22336438298225403,
+  "flipped": true
+ },
+ {
+  "name": "ex-element-symbol-26-79",
+  "ans_cos": 0.22012841701507568,
+  "bridge_cos": 0.19989722967147827,
+  "flipped": true
+ },
+ {
+  "name": "ex2-city-capital-Munich",
+  "ans_cos": 0.4859098196029663,
+  "bridge_cos": 0.5062922835350037,
+  "flipped": false
+ },
+ {
+  "name": "ex2-city-capital-Osaka",
+  "ans_cos": 0.4859098196029663,
+  "bridge_cos": 0.5062922835350037,
+  "flipped": true
+ },
+ {
+  "name": "ex2-city-continent-Lima",
+  "ans_cos": 0.2275046408176422,
+  "bridge_cos": 0.347861647605896,
+  "flipped": false
+ },
+ {
+  "name": "ex2-city-continent-Sydney",
+  "ans_cos": 0.20658664405345917,
+  "bridge_cos": 0.35255253314971924,
+  "flipped": true
+ },
+ {
+  "name": "ex2-city-language-Cairo",
+  "ans_cos": 0.461201012134552,
+  "bridge_cos": 0.41322195529937744,
+  "flipped": true
+ },
+ {
+  "name": "ex2-city-language-Moscow",
+  "ans_cos": 0.461201012134552,
+  "bridge_cos": 0.41322195529937744,
+  "flipped": true
+ },
+ {
+  "name": "ex2-language-capital-Greek",
+  "ans_cos": 0.3227291405200958,
+  "bridge_cos": 0.452718049287796,
+  "flipped": true
+ },
+ {
+  "name": "ex2-language-capital-Hungarian",
+  "ans_cos": 0.38829511404037476,
+  "bridge_cos": 0.4973110854625702,
+  "flipped": true
+ },
+ {
+  "name": "ex2-language-capital-Polish",
+  "ans_cos": 0.3529786467552185,
+  "bridge_cos": 0.43904203176498413,
+  "flipped": true
+ },
+ {
+  "name": "ex2-language-capital-Swedish",
+  "ans_cos": 0.3859799802303314,
+  "bridge_cos": 0.4739980399608612,
+  "flipped": true
+ },
+ {
+  "name": "ex2-river-capital-Thames",
+  "ans_cos": 0.48106828331947327,
+  "bridge_cos": 0.44404107332229614,
+  "flipped": true
+ },
+ {
+  "name": "food-animal-butter",
+  "ans_cos": 0.21091687679290771,
+  "bridge_cos": 0.31214475631713867,
+  "flipped": true
+ },
+ {
+  "name": "food-animal-honey",
+  "ans_cos": 0.21091687679290771,
+  "bridge_cos": 0.31214475631713867,
+  "flipped": false
+ },
+ {
+  "name": "fruit-grows-grape",
+  "ans_cos": 0.2665020823478699,
+  "bridge_cos": 0.3342142701148987,
+  "flipped": true
+ },
+ {
+  "name": "func-pumps-chambers",
+  "ans_cos": 0.5780459642410278,
+  "bridge_cos": 0.24868379533290863,
+  "flipped": false
+ },
+ {
+  "name": "gem-source-pearl",
+  "ans_cos": 0.14015938341617584,
+  "bridge_cos": 0.389165461063385,
+  "flipped": false
+ },
+ {
+  "name": "greatwall-ocean",
+  "ans_cos": 0.4562167525291443,
+  "bridge_cos": 0.4145697057247162,
+  "flipped": true
+ },
+ {
+  "name": "holiday-month-christmas2",
+  "ans_cos": 0.492623895406723,
+  "bridge_cos": 0.3888740837574005,
+  "flipped": true
+ },
+ {
+  "name": "instr-body-trumpet",
+  "ans_cos": 0.2364393174648285,
+  "bridge_cos": 0.32558274269104004,
+  "flipped": true
+ },
+ {
+  "name": "instr-hit-drums",
+  "ans_cos": 0.15573090314865112,
+  "bridge_cos": 0.28658974170684814,
+  "flipped": true
+ },
+ {
+  "name": "mars-color",
+  "ans_cos": 0.4378974735736847,
+  "bridge_cos": 0.3365737199783325,
+  "flipped": true
+ },
+ {
+  "name": "month-3-godof",
+  "ans_cos": 0.14538100361824036,
+  "bridge_cos": 0.3955989181995392,
+  "flipped": true
+ },
+ {
+  "name": "organ-acid-stomach",
+  "ans_cos": 0.18108749389648438,
+  "bridge_cos": 0.29604724049568176,
+  "flipped": false
+ },
+ {
+  "name": "organ-location-heart",
+  "ans_cos": 0.21501031517982483,
+  "bridge_cos": 0.3130142390727997,
+  "flipped": true
+ },
+ {
+  "name": "paper-continent",
+  "ans_cos": 0.4555337429046631,
+  "bridge_cos": 0.43671995401382446,
+  "flipped": true
+ },
+ {
+  "name": "person-country-napoleon",
+  "ans_cos": 0.3740706145763397,
+  "bridge_cos": 0.2804662883281708,
+  "flipped": false
+ },
+ {
+  "name": "person-country-shakespeare",
+  "ans_cos": 0.44404107332229614,
+  "bridge_cos": 0.2764023244380951,
+  "flipped": false
+ },
+ {
+  "name": "person-firstname-darwin",
+  "ans_cos": 0.34251508116722107,
+  "bridge_cos": 0.2909916639328003,
+  "flipped": false
+ },
+ {
+  "name": "person-firstname-einstein",
+  "ans_cos": 0.3235795199871063,
+  "bridge_cos": 0.32312139868736267,
+  "flipped": true
+ },
+ {
+  "name": "person-firstname-mozart",
+  "ans_cos": 0.24714867770671844,
+  "bridge_cos": 0.25802814960479736,
+  "flipped": true
+ },
+ {
+  "name": "person-firstname-newton",
+  "ans_cos": 0.3051939606666565,
+  "bridge_cos": 0.2531505227088928,
+  "flipped": true
+ },
+ {
+  "name": "person-firstname-shakespeare",
+  "ans_cos": 0.2977246940135956,
+  "bridge_cos": 0.4235695004463196,
+  "flipped": false
+ },
+ {
+  "name": "planet-3-moons",
+  "ans_cos": 0.6313643455505371,
+  "bridge_cos": 0.3365737199783325,
+  "flipped": false
+ },
+ {
+  "name": "planet-rings-saturn2",
+  "ans_cos": 0.056561730802059174,
+  "bridge_cos": 0.48131221532821655,
+  "flipped": false
+ },
+ {
+  "name": "rhyme-chair-flag",
+  "ans_cos": 0.36500802636146545,
+  "bridge_cos": 0.1914505660533905,
+  "flipped": false
+ },
+ {
+  "name": "rhyme-spoon-orbit",
+  "ans_cos": 0.3331942558288574,
+  "bridge_cos": 0.15098805725574493,
+  "flipped": false
+ },
+ {
+  "name": "season-next-winter",
+  "ans_cos": 0.38028833270072937,
+  "bridge_cos": 0.5528992414474487,
+  "flipped": false
+ },
+ {
+  "name": "spaceneedle-border",
+  "ans_cos": 0.13727155327796936,
+  "bridge_cos": 0.43154484033584595,
+  "flipped": false
+ },
+ {
+  "name": "sport-equip-tennis",
+  "ans_cos": 0.19268356263637543,
+  "bridge_cos": 0.455161452293396,
+  "flipped": false
+ },
+ {
+  "name": "super-populous-capital",
+  "ans_cos": 0.4993489980697632,
+  "bridge_cos": 0.5170170068740845,
+  "flipped": true
+ },
+ {
+  "name": "tree-product-oak",
+  "ans_cos": 0.20956936478614807,
+  "bridge_cos": 0.39506012201309204,
+  "flipped": true
+ },
+ {
+  "name": "vehicle-power-bicycle",
+  "ans_cos": 0.118198461830616,
+  "bridge_cos": 0.20189253985881805,
+  "flipped": false
+ },
+ {
+  "name": "violin-strings",
+  "ans_cos": 0.5839157104492188,
+  "bridge_cos": 0.43921470642089844,
+  "flipped": false
+ }
+]

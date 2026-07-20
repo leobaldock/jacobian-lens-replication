@@ -1,0 +1,16 @@
+loading SAE from out/sae-l12/v7w761i5/24002560/
+/Users/leo/code/jacobian-lens/.venv/lib/python3.12/site-packages/sae_lens/saes/sae.py:253: UserWarning: 
+This SAE has non-empty model_from_pretrained_kwargs. 
+For optimal performance, load the model like so:
+model = HookedSAETransformer.from_pretrained_no_processing(..., **cfg.model_from_pretrained_kwargs)
+  warnings.warn(
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1132/1951 [00:00<00:00, 11234.49it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10546.52it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+FVU (frac variance unexplained) at L12 = 0.235  (explained 76.5%)
+
+feature-alignment to jlens concept dirs (n=90): median best|cos|=0.090
+  most-aligned concepts: [('Belgium', 0.118), ('liver', 0.117), ('oxygen', 0.115), ('oxygen', 0.115), ('oxygen', 0.115)]
+  least-aligned concepts: [('mercury', 0.061), ('Lincoln', 0.061), ('honey', 0.058), ('guitar', 0.057), ('Wisconsin', 0.047)]
+
+SAVED out/sae_analysis_results.json
+(steering test deferred to sae_steer.py if alignment is usable)

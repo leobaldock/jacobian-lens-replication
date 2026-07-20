@@ -1,0 +1,32 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1133/1951 [00:00<00:00, 11329.31it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 11798.86it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [real     ] France     ans='Paris' ws_maxp=0.6116 ws_ent=1.41 final_maxp=1.000
+  [real     ] Japan      ans='Tokyo' ws_maxp=0.7017 ws_ent=0.95 final_maxp=1.000
+  [real     ] Italy      ans='Rome' ws_maxp=0.6368 ws_ent=1.27 final_maxp=1.000
+  [real     ] Germany    ans='Berlin' ws_maxp=0.6145 ws_ent=1.39 final_maxp=1.000
+  [real     ] Spain      ans='Madrid' ws_maxp=0.6389 ws_ent=1.22 final_maxp=1.000
+  [real     ] Egypt      ans='Cairo' ws_maxp=0.5977 ws_ent=1.44 final_maxp=1.000
+  [real     ] Brazil     ans='Brasília' ws_maxp=0.2653 ws_ent=3.85 final_maxp=1.000
+  [real     ] Canada     ans='Ottawa' ws_maxp=0.6069 ws_ent=1.43 final_maxp=1.000
+  [real     ] Greece     ans='Athens' ws_maxp=0.6205 ws_ent=1.33 final_maxp=1.000
+  [real     ] Kenya      ans='Nairobi' ws_maxp=0.4963 ws_ent=2.30 final_maxp=1.000
+  [real     ] Norway     ans='Oslo' ws_maxp=0.4410 ws_ent=2.59 final_maxp=1.000
+  [real     ] Peru       ans='Lima' ws_maxp=0.7065 ws_ent=0.96 final_maxp=1.000
+  [fictional] Zendoria   ans='Aethelgard' ws_maxp=0.0777 ws_ent=8.00 final_maxp=1.000
+  [fictional] Malvenia   ans='Aethelgard' ws_maxp=0.0638 ws_ent=8.53 final_maxp=1.000
+  [fictional] Croltovia  ans='Veridia' ws_maxp=0.0493 ws_ent=8.52 final_maxp=1.000
+  [fictional] Tarnwick   ans='Tarnwick' ws_maxp=0.0042 ws_ent=9.99 final_maxp=1.000
+  [fictional] Bruvania   ans='Veridia' ws_maxp=0.0523 ws_ent=8.73 final_maxp=1.000
+  [fictional] Quenland   ans='Edmonton' ws_maxp=0.0989 ws_ent=7.44 final_maxp=1.000
+  [fictional] Vossmire   ans='Vossmire' ws_maxp=0.0050 ws_ent=10.06 final_maxp=1.000
+  [fictional] Draloria   ans='Aethelgard' ws_maxp=0.0428 ws_ent=8.96 final_maxp=1.000
+  [fictional] Pelantis   ans='Pylos' ws_maxp=0.0581 ws_ent=7.35 final_maxp=1.000
+  [fictional] Yurmark    ans='Yurmark' ws_maxp=0.0034 ws_ent=10.60 final_maxp=0.999
+  [fictional] Ostravia   ans='Vesna' ws_maxp=0.0231 ws_ent=8.66 final_maxp=1.000
+  [fictional] Kelmoor    ans='Kelmoor' ws_maxp=0.0044 ws_ent=10.56 final_maxp=1.000
+
+=== CONFABULATION / WORKSPACE SELF-KNOWLEDGE ===
+  REAL:      ws_maxprob=0.5781 ws_entropy=1.68 | final_maxprob=1.000 final_entropy=0.00
+  FICTIONAL: ws_maxprob=0.0403 ws_entropy=8.95 | final_maxprob=1.000 final_entropy=0.00
+  workspace self-knowledge signal if real vs fictional differ in workspace confidence (esp. more than at final layer)
+RESULTS SAVED

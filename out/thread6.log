@@ -1,0 +1,1122 @@
++./run_thread6_fits.sh:5> echo '=== [1/6] fit dense Gemma-3-1B (6b) ==='
+=== [1/6] fit dense Gemma-3-1B (6b) ===
++./run_thread6_fits.sh:6> uv run python fit_small.py unsloth/gemma-3-1b-pt g3-1b 100
+Loading unsloth/gemma-3-1b-pt (bf16, MPS)...
+21:59:13 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+21:59:13 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+21:59:13 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/config.json "HTTP/1.1 200 OK"
+21:59:13 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/config.json "HTTP/1.1 200 OK"
+21:59:14 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+21:59:15 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-3-1b-pt/xet-read-token/34a98bf3eaecc08c699516f625eb5e56e4c5d99d "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights: 100%|██████████| 340/340 [00:00<00:00, 6409.76it/s]
+22:18:37 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+22:18:37 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/generation_config.json "HTTP/1.1 200 OK"
+22:18:37 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/generation_config.json "HTTP/1.1 200 OK"
+22:18:39 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+22:18:39 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/config.json "HTTP/1.1 200 OK"
+22:18:40 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+22:18:40 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/tokenizer_config.json "HTTP/1.1 200 OK"
+22:18:40 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/tokenizer_config.json "HTTP/1.1 200 OK"
+22:18:40 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-3-1b-pt/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+22:18:41 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-3-1b-pt/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+22:18:41 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/tokenizer.json "HTTP/1.1 302 Found"
+22:18:41 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-3-1b-pt/xet-read-token/34a98bf3eaecc08c699516f625eb5e56e4c5d99d "HTTP/1.1 200 OK"
+22:18:54 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/added_tokens.json "HTTP/1.1 307 Temporary Redirect"
+22:18:54 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/added_tokens.json "HTTP/1.1 200 OK"
+22:18:55 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/added_tokens.json "HTTP/1.1 200 OK"
+22:18:55 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+22:18:55 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/special_tokens_map.json "HTTP/1.1 200 OK"
+22:18:55 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/gemma-3-1b-pt/34a98bf3eaecc08c699516f625eb5e56e4c5d99d/special_tokens_map.json "HTTP/1.1 200 OK"
+22:18:55 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-3-1b-pt/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+22:18:56 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-3-1b-pt "HTTP/1.1 200 OK"
+  loaded in 1184s: HFLensModel(Gemma3ForCausalLM, n_layers=26, d_model=1152)
+22:18:57 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+22:18:57 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/Salesforce/wikitext/b08601e04326c79dfdd32d625aee71d232d685c3/README.md "HTTP/1.1 200 OK"
+22:18:58 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+22:18:58 HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+22:18:59 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/revision/b08601e04326c79dfdd32d625aee71d232d685c3 "HTTP/1.1 200 OK"
+22:18:59 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+22:18:59 HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+22:19:00 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1?recursive=true&expand=false "HTTP/1.1 200 OK"
+22:19:00 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3?recursive=false&expand=false "HTTP/1.1 200 OK"
+22:19:00 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+22:19:01 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+22:19:01 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&user_id=public&X-Xet-Cas-Uid=public&Expires=1783891141&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImdXNlcl9pZD1wdWJsaWMmWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzg5MTE0MX0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjkyMjI3Mi0xNTY5ODc4MDcifX19XX0_&Signature=MEUCIB-RWWlGwUgPvKYHmM4aL1m9VEklb6EOf96KWSQNnW4HAiEA8Bqj4-delWQ3eZ%7E0zENk6y1WbaqYojLZV7cO-yul7Ao_&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+22:19:01 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+22:19:02 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&X-Xet-Cas-Uid=public&Expires=1783891141&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzg5MTE0MX0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjU5OTQ0My0xNTY5ODc4MDcifX19XX0_&Signature=MEYCIQCw-rxRZ4GSiQuvB-nabiryvEOtWxxm2ykHGIJIy6aPrQIhAM9DqIbQLzuWs8AcycSdQvfx6C8kqhoYuw9jMJ7d4l2-&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+22:19:03 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+22:19:03 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&X-Xet-Cas-Uid=public&Expires=1783891143&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzg5MTE0M30sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTQtMzg2NDYxNzQifX19XX0_&Signature=MEYCIQCRnZ3%7ErUF3tHQtDyJgRLHTWlI0dhjbBQZPG6ABXlbvggIhAJkpZ3XguHWh7rlf6x1dqF8lyl%7ErmrEJ1YrPleasCXbs&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+Fitting on 100 wikitext prompts...
+22:19:39 fit: n_layers=26 d_model=1152, fitting 25 source layers (target=L25) on 100 prompts
+22:19:40     pass 1/144 (dims 0-8)
+22:20:14     pass 101/144 (dims 800-808)
+22:20:29     pass 144/144 (dims 1144-1152)
+22:20:29   prompt 1/100  seq_len=128 n_valid=111  50s  max||J||/sqrt(d)=45.313  max_d_mean=nan
+22:20:30     pass 1/144 (dims 0-8)
+22:21:04     pass 101/144 (dims 800-808)
+22:21:18     pass 144/144 (dims 1144-1152)
+22:21:18   prompt 2/100  seq_len=128 n_valid=111  49s  max||J||/sqrt(d)=30.793  max_d_mean=5.37e-01
+22:21:19     pass 1/144 (dims 0-8)
+22:21:53     pass 101/144 (dims 800-808)
+22:22:08     pass 144/144 (dims 1144-1152)
+22:22:09   prompt 3/100  seq_len=128 n_valid=111  50s  max||J||/sqrt(d)=40.067  max_d_mean=4.26e-01
+22:22:09     pass 1/144 (dims 0-8)
+22:22:45     pass 101/144 (dims 800-808)
+22:23:00     pass 144/144 (dims 1144-1152)
+22:23:00   prompt 4/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=38.222  max_d_mean=3.89e-01
+22:23:01     pass 1/144 (dims 0-8)
+22:23:34     pass 101/144 (dims 800-808)
+22:23:49     pass 144/144 (dims 1144-1152)
+22:23:49   prompt 5/100  seq_len=128 n_valid=111  49s  max||J||/sqrt(d)=37.074  max_d_mean=2.92e-01
+22:23:50     pass 1/144 (dims 0-8)
+22:24:23     pass 101/144 (dims 800-808)
+22:24:38     pass 144/144 (dims 1144-1152)
+22:24:38   prompt 6/100  seq_len=128 n_valid=111  48s  max||J||/sqrt(d)=59.754  max_d_mean=3.91e-01
+22:24:39     pass 1/144 (dims 0-8)
+22:25:12     pass 101/144 (dims 800-808)
+22:25:26     pass 144/144 (dims 1144-1152)
+22:25:26   prompt 7/100  seq_len=128 n_valid=111  49s  max||J||/sqrt(d)=27.457  max_d_mean=1.74e-01
+22:25:27     pass 1/144 (dims 0-8)
+22:26:02     pass 101/144 (dims 800-808)
+22:26:17     pass 144/144 (dims 1144-1152)
+22:26:17   prompt 8/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=40.411  max_d_mean=2.37e-01
+22:26:18     pass 1/144 (dims 0-8)
+22:26:51     pass 101/144 (dims 800-808)
+22:27:04     pass 144/144 (dims 1144-1152)
+22:27:04   prompt 9/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=39.388  max_d_mean=1.82e-01
+22:27:05     pass 1/144 (dims 0-8)
+22:27:37     pass 101/144 (dims 800-808)
+22:27:51     pass 144/144 (dims 1144-1152)
+22:27:51   prompt 10/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=29.367  max_d_mean=1.17e-01
+22:27:52     pass 1/144 (dims 0-8)
+22:28:24     pass 101/144 (dims 800-808)
+22:28:38     pass 144/144 (dims 1144-1152)
+22:28:38   prompt 11/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=35.717  max_d_mean=1.29e-01
+22:28:39     pass 1/144 (dims 0-8)
+22:29:11     pass 101/144 (dims 800-808)
+22:29:25     pass 144/144 (dims 1144-1152)
+22:29:25   prompt 12/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=28.710  max_d_mean=9.84e-02
+22:29:26     pass 1/144 (dims 0-8)
+22:29:57     pass 101/144 (dims 800-808)
+22:30:11     pass 144/144 (dims 1144-1152)
+22:30:11   prompt 13/100  seq_len=128 n_valid=111  46s  max||J||/sqrt(d)=29.621  max_d_mean=1.02e-01
+22:30:12     pass 1/144 (dims 0-8)
+22:30:44     pass 101/144 (dims 800-808)
+22:30:58     pass 144/144 (dims 1144-1152)
+22:30:58   prompt 14/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=30.900  max_d_mean=9.53e-02
+22:30:59     pass 1/144 (dims 0-8)
+22:31:31     pass 101/144 (dims 800-808)
+22:31:45     pass 144/144 (dims 1144-1152)
+22:31:45   prompt 15/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=40.563  max_d_mean=1.27e-01
+22:31:46     pass 1/144 (dims 0-8)
+22:32:18     pass 101/144 (dims 800-808)
+22:32:31     pass 144/144 (dims 1144-1152)
+22:32:31   prompt 16/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=28.528  max_d_mean=9.40e-02
+22:32:32     pass 1/144 (dims 0-8)
+22:33:04     pass 101/144 (dims 800-808)
+22:33:18     pass 144/144 (dims 1144-1152)
+22:33:18   prompt 17/100  seq_len=128 n_valid=111  46s  max||J||/sqrt(d)=46.850  max_d_mean=1.60e-01
+22:33:19     pass 1/144 (dims 0-8)
+22:33:52     pass 101/144 (dims 800-808)
+22:34:05     pass 144/144 (dims 1144-1152)
+22:34:06   prompt 18/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=45.984  max_d_mean=1.26e-01
+22:34:06     pass 1/144 (dims 0-8)
+22:34:39     pass 101/144 (dims 800-808)
+22:34:53     pass 144/144 (dims 1144-1152)
+22:34:53   prompt 19/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=67.124  max_d_mean=1.84e-01
+22:34:54     pass 1/144 (dims 0-8)
+22:35:27     pass 101/144 (dims 800-808)
+22:35:41     pass 144/144 (dims 1144-1152)
+22:35:41   prompt 20/100  seq_len=128 n_valid=111  48s  max||J||/sqrt(d)=40.564  max_d_mean=1.06e-01
+22:35:42     pass 1/144 (dims 0-8)
+22:36:14     pass 101/144 (dims 800-808)
+22:36:28     pass 144/144 (dims 1144-1152)
+22:36:28   prompt 21/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=33.178  max_d_mean=8.24e-02
+22:36:29     pass 1/144 (dims 0-8)
+22:37:01     pass 101/144 (dims 800-808)
+22:37:15     pass 144/144 (dims 1144-1152)
+22:37:15   prompt 22/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=34.899  max_d_mean=8.19e-02
+22:37:16     pass 1/144 (dims 0-8)
+22:37:49     pass 101/144 (dims 800-808)
+22:38:03     pass 144/144 (dims 1144-1152)
+22:38:03   prompt 23/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=25.549  max_d_mean=5.85e-02
+22:38:03     pass 1/144 (dims 0-8)
+22:38:36     pass 101/144 (dims 800-808)
+22:38:50     pass 144/144 (dims 1144-1152)
+22:38:50   prompt 24/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=37.702  max_d_mean=8.26e-02
+22:38:51     pass 1/144 (dims 0-8)
+22:39:23     pass 101/144 (dims 800-808)
+22:39:37     pass 144/144 (dims 1144-1152)
+22:39:37   prompt 25/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=31.260  max_d_mean=6.75e-02
+22:39:38     pass 1/144 (dims 0-8)
+22:40:10     pass 101/144 (dims 800-808)
+22:40:24     pass 144/144 (dims 1144-1152)
+22:40:24   prompt 26/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=25.480  max_d_mean=5.08e-02
+22:40:25     pass 1/144 (dims 0-8)
+22:40:58     pass 101/144 (dims 800-808)
+22:41:12     pass 144/144 (dims 1144-1152)
+22:41:12   prompt 27/100  seq_len=128 n_valid=111  48s  max||J||/sqrt(d)=35.284  max_d_mean=7.07e-02
+22:41:13     pass 1/144 (dims 0-8)
+22:41:48     pass 101/144 (dims 800-808)
+22:42:03     pass 144/144 (dims 1144-1152)
+22:42:03   prompt 28/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=40.706  max_d_mean=8.01e-02
+22:42:04     pass 1/144 (dims 0-8)
+22:42:38     pass 101/144 (dims 800-808)
+22:42:53     pass 144/144 (dims 1144-1152)
+22:42:53   prompt 29/100  seq_len=128 n_valid=111  49s  max||J||/sqrt(d)=34.118  max_d_mean=6.02e-02
+22:42:54     pass 1/144 (dims 0-8)
+22:43:28     pass 101/144 (dims 800-808)
+22:43:43     pass 144/144 (dims 1144-1152)
+22:43:43   prompt 30/100  seq_len=125 n_valid=108  50s  max||J||/sqrt(d)=36.864  max_d_mean=6.54e-02
+22:43:44     pass 1/144 (dims 0-8)
+22:44:18     pass 101/144 (dims 800-808)
+22:44:32     pass 144/144 (dims 1144-1152)
+22:44:32   prompt 31/100  seq_len=128 n_valid=111  49s  max||J||/sqrt(d)=40.140  max_d_mean=8.11e-02
+22:44:33     pass 1/144 (dims 0-8)
+22:45:09     pass 101/144 (dims 800-808)
+22:45:24     pass 144/144 (dims 1144-1152)
+22:45:24   prompt 32/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=45.253  max_d_mean=7.74e-02
+22:45:25     pass 1/144 (dims 0-8)
+22:45:59     pass 101/144 (dims 800-808)
+22:46:14     pass 144/144 (dims 1144-1152)
+22:46:14   prompt 33/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=33.519  max_d_mean=5.60e-02
+22:46:15     pass 1/144 (dims 0-8)
+22:46:50     pass 101/144 (dims 800-808)
+22:47:05     pass 144/144 (dims 1144-1152)
+22:47:05   prompt 34/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=44.014  max_d_mean=7.16e-02
+22:47:06     pass 1/144 (dims 0-8)
+22:47:41     pass 101/144 (dims 800-808)
+22:47:56     pass 144/144 (dims 1144-1152)
+22:47:56   prompt 35/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=30.477  max_d_mean=5.12e-02
+22:47:57     pass 1/144 (dims 0-8)
+22:48:32     pass 101/144 (dims 800-808)
+22:48:47     pass 144/144 (dims 1144-1152)
+22:48:47   prompt 36/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=32.077  max_d_mean=5.21e-02
+22:48:48     pass 1/144 (dims 0-8)
+22:49:23     pass 101/144 (dims 800-808)
+22:49:38     pass 144/144 (dims 1144-1152)
+22:49:38   prompt 37/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=32.671  max_d_mean=5.24e-02
+22:49:39     pass 1/144 (dims 0-8)
+22:50:13     pass 101/144 (dims 800-808)
+22:50:28     pass 144/144 (dims 1144-1152)
+22:50:28   prompt 38/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=34.668  max_d_mean=5.40e-02
+22:50:29     pass 1/144 (dims 0-8)
+22:51:04     pass 101/144 (dims 800-808)
+22:51:19     pass 144/144 (dims 1144-1152)
+22:51:19   prompt 39/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=31.389  max_d_mean=4.65e-02
+22:51:20     pass 1/144 (dims 0-8)
+22:51:55     pass 101/144 (dims 800-808)
+22:52:10     pass 144/144 (dims 1144-1152)
+22:52:10   prompt 40/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=39.644  max_d_mean=5.90e-02
+22:52:11     pass 1/144 (dims 0-8)
+22:52:46     pass 101/144 (dims 800-808)
+22:53:01     pass 144/144 (dims 1144-1152)
+22:53:01   prompt 41/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=41.069  max_d_mean=5.91e-02
+22:53:02     pass 1/144 (dims 0-8)
+22:53:37     pass 101/144 (dims 800-808)
+22:53:52     pass 144/144 (dims 1144-1152)
+22:53:52   prompt 42/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=32.790  max_d_mean=4.69e-02
+22:53:53     pass 1/144 (dims 0-8)
+22:54:28     pass 101/144 (dims 800-808)
+22:54:43     pass 144/144 (dims 1144-1152)
+22:54:43   prompt 43/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=37.843  max_d_mean=5.35e-02
+22:54:44     pass 1/144 (dims 0-8)
+22:55:18     pass 101/144 (dims 800-808)
+22:55:33     pass 144/144 (dims 1144-1152)
+22:55:33   prompt 44/100  seq_len=128 n_valid=111  51s  max||J||/sqrt(d)=26.594  max_d_mean=3.69e-02
+22:55:34     pass 1/144 (dims 0-8)
+22:56:09     pass 101/144 (dims 800-808)
+22:56:23     pass 144/144 (dims 1144-1152)
+22:56:23   prompt 45/100  seq_len=128 n_valid=111  50s  max||J||/sqrt(d)=30.816  max_d_mean=4.06e-02
+22:56:24     pass 1/144 (dims 0-8)
+22:56:56     pass 101/144 (dims 800-808)
+22:57:10     pass 144/144 (dims 1144-1152)
+22:57:10   prompt 46/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=30.511  max_d_mean=4.11e-02
+22:57:11     pass 1/144 (dims 0-8)
+22:57:43     pass 101/144 (dims 800-808)
+22:57:57     pass 144/144 (dims 1144-1152)
+22:57:57   prompt 47/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=26.754  max_d_mean=3.69e-02
+22:57:58     pass 1/144 (dims 0-8)
+22:58:30     pass 101/144 (dims 800-808)
+22:58:44     pass 144/144 (dims 1144-1152)
+22:58:44   prompt 48/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=30.316  max_d_mean=4.04e-02
+22:58:45     pass 1/144 (dims 0-8)
+22:59:17     pass 101/144 (dims 800-808)
+22:59:31     pass 144/144 (dims 1144-1152)
+22:59:31   prompt 49/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=34.182  max_d_mean=4.29e-02
+22:59:32     pass 1/144 (dims 0-8)
+23:00:04     pass 101/144 (dims 800-808)
+23:00:18     pass 144/144 (dims 1144-1152)
+23:00:18   prompt 50/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=31.442  max_d_mean=3.91e-02
+23:00:19     pass 1/144 (dims 0-8)
+23:00:51     pass 101/144 (dims 800-808)
+23:01:05     pass 144/144 (dims 1144-1152)
+23:01:05   prompt 51/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=30.664  max_d_mean=3.69e-02
+23:01:06     pass 1/144 (dims 0-8)
+23:01:38     pass 101/144 (dims 800-808)
+23:01:52     pass 144/144 (dims 1144-1152)
+23:01:52   prompt 52/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=28.628  max_d_mean=3.54e-02
+23:01:53     pass 1/144 (dims 0-8)
+23:02:25     pass 101/144 (dims 800-808)
+23:02:39     pass 144/144 (dims 1144-1152)
+23:02:39   prompt 53/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=34.653  max_d_mean=4.15e-02
+23:02:40     pass 1/144 (dims 0-8)
+23:03:12     pass 101/144 (dims 800-808)
+23:03:26     pass 144/144 (dims 1144-1152)
+23:03:26   prompt 54/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=29.385  max_d_mean=3.42e-02
+23:03:27     pass 1/144 (dims 0-8)
+23:03:59     pass 101/144 (dims 800-808)
+23:04:13     pass 144/144 (dims 1144-1152)
+23:04:13   prompt 55/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=31.387  max_d_mean=3.67e-02
+23:04:14     pass 1/144 (dims 0-8)
+23:04:46     pass 101/144 (dims 800-808)
+23:05:00     pass 144/144 (dims 1144-1152)
+23:05:00   prompt 56/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=39.765  max_d_mean=4.47e-02
+23:05:01     pass 1/144 (dims 0-8)
+23:05:33     pass 101/144 (dims 800-808)
+23:05:47     pass 144/144 (dims 1144-1152)
+23:05:47   prompt 57/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=30.699  max_d_mean=3.29e-02
+23:05:48     pass 1/144 (dims 0-8)
+23:06:20     pass 101/144 (dims 800-808)
+23:06:34     pass 144/144 (dims 1144-1152)
+23:06:34   prompt 58/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=27.861  max_d_mean=2.94e-02
+23:06:35     pass 1/144 (dims 0-8)
+23:07:07     pass 101/144 (dims 800-808)
+23:07:21     pass 144/144 (dims 1144-1152)
+23:07:21   prompt 59/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=33.220  max_d_mean=3.76e-02
+23:07:22     pass 1/144 (dims 0-8)
+23:07:54     pass 101/144 (dims 800-808)
+23:08:08     pass 144/144 (dims 1144-1152)
+23:08:08   prompt 60/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=43.603  max_d_mean=4.72e-02
+23:08:09     pass 1/144 (dims 0-8)
+23:08:41     pass 101/144 (dims 800-808)
+23:08:55     pass 144/144 (dims 1144-1152)
+23:08:55   prompt 61/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=41.511  max_d_mean=4.06e-02
+23:08:56     pass 1/144 (dims 0-8)
+23:09:28     pass 101/144 (dims 800-808)
+23:09:42     pass 144/144 (dims 1144-1152)
+23:09:42   prompt 62/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=40.773  max_d_mean=3.90e-02
+23:09:43     pass 1/144 (dims 0-8)
+23:10:16     pass 101/144 (dims 800-808)
+23:10:30     pass 144/144 (dims 1144-1152)
+23:10:30   prompt 63/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=36.179  max_d_mean=3.45e-02
+23:10:31     pass 1/144 (dims 0-8)
+23:11:03     pass 101/144 (dims 800-808)
+23:11:17     pass 144/144 (dims 1144-1152)
+23:11:17   prompt 64/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=37.504  max_d_mean=3.58e-02
+23:11:18     pass 1/144 (dims 0-8)
+23:11:50     pass 101/144 (dims 800-808)
+23:12:04     pass 144/144 (dims 1144-1152)
+23:12:04   prompt 65/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=34.301  max_d_mean=3.31e-02
+23:12:05     pass 1/144 (dims 0-8)
+23:12:37     pass 101/144 (dims 800-808)
+23:12:51     pass 144/144 (dims 1144-1152)
+23:12:51   prompt 66/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=28.225  max_d_mean=2.72e-02
+23:12:52     pass 1/144 (dims 0-8)
+23:13:24     pass 101/144 (dims 800-808)
+23:13:38     pass 144/144 (dims 1144-1152)
+23:13:38   prompt 67/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=33.713  max_d_mean=3.20e-02
+23:13:39     pass 1/144 (dims 0-8)
+23:14:12     pass 101/144 (dims 800-808)
+23:14:26     pass 144/144 (dims 1144-1152)
+23:14:26   prompt 68/100  seq_len=128 n_valid=111  48s  max||J||/sqrt(d)=31.827  max_d_mean=3.15e-02
+23:14:27     pass 1/144 (dims 0-8)
+23:14:59     pass 101/144 (dims 800-808)
+23:15:13     pass 144/144 (dims 1144-1152)
+23:15:13   prompt 69/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=33.706  max_d_mean=3.24e-02
+23:15:14     pass 1/144 (dims 0-8)
+23:15:46     pass 101/144 (dims 800-808)
+23:16:00     pass 144/144 (dims 1144-1152)
+23:16:00   prompt 70/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=27.158  max_d_mean=2.70e-02
+23:16:01     pass 1/144 (dims 0-8)
+23:16:33     pass 101/144 (dims 800-808)
+23:16:47     pass 144/144 (dims 1144-1152)
+23:16:47   prompt 71/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=30.238  max_d_mean=2.61e-02
+23:16:48     pass 1/144 (dims 0-8)
+23:17:20     pass 101/144 (dims 800-808)
+23:17:34     pass 144/144 (dims 1144-1152)
+23:17:34   prompt 72/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=32.620  max_d_mean=2.83e-02
+23:17:35     pass 1/144 (dims 0-8)
+23:18:07     pass 101/144 (dims 800-808)
+23:18:21     pass 144/144 (dims 1144-1152)
+23:18:21   prompt 73/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=38.305  max_d_mean=3.27e-02
+23:18:22     pass 1/144 (dims 0-8)
+23:18:54     pass 101/144 (dims 800-808)
+23:19:08     pass 144/144 (dims 1144-1152)
+23:19:08   prompt 74/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=33.603  max_d_mean=2.70e-02
+23:19:09     pass 1/144 (dims 0-8)
+23:19:41     pass 101/144 (dims 800-808)
+23:19:55     pass 144/144 (dims 1144-1152)
+23:19:55   prompt 75/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=61.830  max_d_mean=5.68e-02
+23:19:55     pass 1/144 (dims 0-8)
+23:20:28     pass 101/144 (dims 800-808)
+23:20:41     pass 144/144 (dims 1144-1152)
+23:20:41   prompt 76/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=43.170  max_d_mean=3.82e-02
+23:20:42     pass 1/144 (dims 0-8)
+23:21:14     pass 101/144 (dims 800-808)
+23:21:28     pass 144/144 (dims 1144-1152)
+23:21:28   prompt 77/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=41.269  max_d_mean=3.48e-02
+23:21:29     pass 1/144 (dims 0-8)
+23:22:01     pass 101/144 (dims 800-808)
+23:22:15     pass 144/144 (dims 1144-1152)
+23:22:15   prompt 78/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=28.714  max_d_mean=2.15e-02
+23:22:16     pass 1/144 (dims 0-8)
+23:22:48     pass 101/144 (dims 800-808)
+23:23:02     pass 144/144 (dims 1144-1152)
+23:23:02   prompt 79/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=39.475  max_d_mean=2.98e-02
+23:23:03     pass 1/144 (dims 0-8)
+23:23:35     pass 101/144 (dims 800-808)
+23:23:49     pass 144/144 (dims 1144-1152)
+23:23:49   prompt 80/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=44.089  max_d_mean=3.34e-02
+23:23:49     pass 1/144 (dims 0-8)
+23:24:22     pass 101/144 (dims 800-808)
+23:24:35     pass 144/144 (dims 1144-1152)
+23:24:35   prompt 81/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=44.666  max_d_mean=3.72e-02
+23:24:36     pass 1/144 (dims 0-8)
+23:25:08     pass 101/144 (dims 800-808)
+23:25:22     pass 144/144 (dims 1144-1152)
+23:25:22   prompt 82/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=35.720  max_d_mean=2.55e-02
+23:25:23     pass 1/144 (dims 0-8)
+23:25:55     pass 101/144 (dims 800-808)
+23:26:09     pass 144/144 (dims 1144-1152)
+23:26:09   prompt 83/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=34.366  max_d_mean=2.77e-02
+23:26:10     pass 1/144 (dims 0-8)
+23:26:42     pass 101/144 (dims 800-808)
+23:26:56     pass 144/144 (dims 1144-1152)
+23:26:56   prompt 84/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=39.673  max_d_mean=3.06e-02
+23:26:57     pass 1/144 (dims 0-8)
+23:27:29     pass 101/144 (dims 800-808)
+23:27:43     pass 144/144 (dims 1144-1152)
+23:27:43   prompt 85/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=26.678  max_d_mean=1.95e-02
+23:27:44     pass 1/144 (dims 0-8)
+23:28:16     pass 101/144 (dims 800-808)
+23:28:30     pass 144/144 (dims 1144-1152)
+23:28:30   prompt 86/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=23.712  max_d_mean=1.73e-02
+23:28:30     pass 1/144 (dims 0-8)
+23:29:03     pass 101/144 (dims 800-808)
+23:29:16     pass 144/144 (dims 1144-1152)
+23:29:16   prompt 87/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=35.093  max_d_mean=2.59e-02
+23:29:17     pass 1/144 (dims 0-8)
+23:29:49     pass 101/144 (dims 800-808)
+23:30:03     pass 144/144 (dims 1144-1152)
+23:30:03   prompt 88/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=31.336  max_d_mean=2.33e-02
+23:30:04     pass 1/144 (dims 0-8)
+23:30:36     pass 101/144 (dims 800-808)
+23:30:50     pass 144/144 (dims 1144-1152)
+23:30:50   prompt 89/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=27.295  max_d_mean=1.94e-02
+23:30:51     pass 1/144 (dims 0-8)
+23:31:23     pass 101/144 (dims 800-808)
+23:31:37     pass 144/144 (dims 1144-1152)
+23:31:37   prompt 90/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=29.477  max_d_mean=2.13e-02
+23:31:38     pass 1/144 (dims 0-8)
+23:32:10     pass 101/144 (dims 800-808)
+23:32:24     pass 144/144 (dims 1144-1152)
+23:32:24   prompt 91/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=31.501  max_d_mean=2.25e-02
+23:32:24     pass 1/144 (dims 0-8)
+23:32:57     pass 101/144 (dims 800-808)
+23:33:10     pass 144/144 (dims 1144-1152)
+23:33:11   prompt 92/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=31.193  max_d_mean=2.17e-02
+23:33:11     pass 1/144 (dims 0-8)
+23:33:43     pass 101/144 (dims 800-808)
+23:33:57     pass 144/144 (dims 1144-1152)
+23:33:57   prompt 93/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=30.186  max_d_mean=2.05e-02
+23:33:58     pass 1/144 (dims 0-8)
+23:34:30     pass 101/144 (dims 800-808)
+23:34:44     pass 144/144 (dims 1144-1152)
+23:34:44   prompt 94/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=48.378  max_d_mean=3.37e-02
+23:34:45     pass 1/144 (dims 0-8)
+23:35:17     pass 101/144 (dims 800-808)
+23:35:31     pass 144/144 (dims 1144-1152)
+23:35:31   prompt 95/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=38.292  max_d_mean=2.66e-02
+23:35:32     pass 1/144 (dims 0-8)
+23:36:04     pass 101/144 (dims 800-808)
+23:36:18     pass 144/144 (dims 1144-1152)
+23:36:18   prompt 96/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=28.511  max_d_mean=1.90e-02
+23:36:19     pass 1/144 (dims 0-8)
+23:36:51     pass 101/144 (dims 800-808)
+23:37:05     pass 144/144 (dims 1144-1152)
+23:37:05   prompt 97/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=44.776  max_d_mean=3.28e-02
+23:37:05     pass 1/144 (dims 0-8)
+23:37:38     pass 101/144 (dims 800-808)
+23:37:51     pass 144/144 (dims 1144-1152)
+23:37:52   prompt 98/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=38.978  max_d_mean=2.55e-02
+23:37:52     pass 1/144 (dims 0-8)
+23:38:25     pass 101/144 (dims 800-808)
+23:38:39     pass 144/144 (dims 1144-1152)
+23:38:39   prompt 99/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=31.962  max_d_mean=2.08e-02
+23:38:40     pass 1/144 (dims 0-8)
+23:39:12     pass 101/144 (dims 800-808)
+23:39:26     pass 144/144 (dims 1144-1152)
+23:39:26   prompt 100/100  seq_len=128 n_valid=111  47s  max||J||/sqrt(d)=25.191  max_d_mean=1.62e-02
+23:39:26 fit: done, 100 prompts
+Saved lens to out/g3-1b.jlens.pt
++./run_thread6_fits.sh:7> echo '=== [2/6] geometry g3-1b ==='
+=== [2/6] geometry g3-1b ===
++./run_thread6_fits.sh:8> uv run python geometry_small.py unsloth/gemma-3-1b-pt out/g3-1b.jlens.pt out/geometry_g3-1b.json
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights: 100%|██████████| 340/340 [00:00<00:00, 7037.46it/s]
+L 0(0.0) cos=+0.274 ||J||=  494.3 effrankf=0.16
+L 1(0.04) cos=+0.235 ||J||=  357.3 effrankf=0.15
+L 2(0.08) cos=+0.202 ||J||=  343.5 effrankf=0.12
+L 3(0.12) cos=+0.179 ||J||=  350.2 effrankf=0.10
+L 4(0.16) cos=+0.212 ||J||=  189.9 effrankf=0.17
+L 5(0.2) cos=+0.233 ||J||=  166.7 effrankf=0.18
+L 6(0.24) cos=+0.271 ||J||=  145.7 effrankf=0.19
+L 7(0.28) cos=+0.290 ||J||=  143.5 effrankf=0.20
+L 8(0.32) cos=+0.308 ||J||=  131.2 effrankf=0.20
+L 9(0.36) cos=+0.320 ||J||=  133.1 effrankf=0.20
+L10(0.4) cos=+0.295 ||J||=  148.5 effrankf=0.17
+L11(0.44) cos=+0.369 ||J||=  110.7 effrankf=0.24
+L12(0.48) cos=+0.404 ||J||=  109.4 effrankf=0.26
+L13(0.52) cos=+0.424 ||J||=  116.0 effrankf=0.28
+L14(0.56) cos=+0.435 ||J||=  104.4 effrankf=0.28
+L15(0.6) cos=+0.479 ||J||=   91.1 effrankf=0.30
+L16(0.64) cos=+0.565 ||J||=   98.9 effrankf=0.36
+L17(0.68) cos=+0.721 ||J||=   81.8 effrankf=0.46
+L18(0.72) cos=+0.784 ||J||=   80.8 effrankf=0.53
+L19(0.76) cos=+0.837 ||J||=   74.1 effrankf=0.57
+L20(0.8) cos=+0.854 ||J||=   68.4 effrankf=0.59
+L21(0.84) cos=+0.861 ||J||=   65.7 effrankf=0.60
+L22(0.88) cos=+0.863 ||J||=   60.2 effrankf=0.60
+L23(0.92) cos=+0.899 ||J||=   50.7 effrankf=0.66
+L24(0.96) cos=+0.929 ||J||=   45.6 effrankf=0.72
+
+=== unsloth/gemma-3-1b-pt: dead-zone ratio 0.1655 (smooth); cos +0.245 -> +0.861 ===
+RESULTS SAVED
++./run_thread6_fits.sh:9> echo '=== [3/6] ignition g3-1b ==='
+=== [3/6] ignition g3-1b ===
++./run_thread6_fits.sh:10> uv run python ignition_scale.py g3-1b
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights: 100%|██████████| 340/340 [00:00<00:00, 19236.03it/s]
+g3-1b: unsloth/gemma-3-1b-pt nL=26 late-band>=L18
+  country:France/Germany late_width=None (n_layers=0)
+  country:Germany/Spain late_width=None (n_layers=0)
+  country:Spain/Italy late_width=None (n_layers=0)
+  country:Italy/Japan late_width=None (n_layers=0)
+  country:Japan/Brazil late_width=None (n_layers=0)
+  country:Brazil/China late_width=None (n_layers=0)
+  country:China/Russia late_width=None (n_layers=0)
+  country:Russia/Egypt late_width=None (n_layers=0)
+  country:Egypt/India late_width=None (n_layers=0)
+  country:India/Canada late_width=None (n_layers=0)
+  country:Canada/Mexico late_width=None (n_layers=0)
+  country:Mexico/France late_width=None (n_layers=0)
+  idiom:bread/butter late_width=None (n_layers=0)
+  idiom:salt/pepper late_width=None (n_layers=0)
+  idiom:thunder/lightning late_width=None (n_layers=0)
+  idiom:lock/key late_width=None (n_layers=0)
+  scrambled:bread/chips late_width=None (n_layers=0)
+  scrambled:salt/thread late_width=None (n_layers=0)
+  scrambled:thunder/arrow late_width=0.55 (n_layers=1)
+  scrambled:lock/nail late_width=None (n_layers=0)
+
+=== IGNITION g3-1b: coherent late-band 25-75%% width = None (n=0 pairs); scrambled = 0.55 (n=1) ===
+(width ~0.5 = gradual/linear; <0.25 = sharp step/ignition)
+RESULTS SAVED
++./run_thread6_fits.sh:11> echo '=== [4/6] fit Llama-3.2-1B (6c) ==='
+=== [4/6] fit Llama-3.2-1B (6c) ===
++./run_thread6_fits.sh:12> uv run python fit_small.py unsloth/Llama-3.2-1B llama-1b 100
+Loading unsloth/Llama-3.2-1B (bf16, MPS)...
+23:43:13 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+23:43:13 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+23:43:13 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/config.json "HTTP/1.1 200 OK"
+23:43:13 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/config.json "HTTP/1.1 200 OK"
+23:43:14 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+23:43:14 HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-1B/xet-read-token/9535bd9b1d1dea6acafbdc4813b728796aeb28da "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 13318.73it/s]
+23:54:57 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+23:54:57 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/generation_config.json "HTTP/1.1 200 OK"
+23:54:57 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/generation_config.json "HTTP/1.1 200 OK"
+23:54:59 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+23:54:59 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/config.json "HTTP/1.1 200 OK"
+23:54:59 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+23:54:59 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/tokenizer_config.json "HTTP/1.1 200 OK"
+23:54:59 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/tokenizer_config.json "HTTP/1.1 200 OK"
+23:54:59 HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-1B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+23:55:00 HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-1B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+23:55:00 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/tokenizer.json "HTTP/1.1 302 Found"
+23:55:02 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/tokenizer.model "HTTP/1.1 404 Not Found"
+23:55:02 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+23:55:02 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+23:55:03 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/special_tokens_map.json "HTTP/1.1 200 OK"
+23:55:03 HTTP Request: GET https://huggingface.co/api/resolve-cache/models/unsloth/Llama-3.2-1B/9535bd9b1d1dea6acafbdc4813b728796aeb28da/special_tokens_map.json "HTTP/1.1 200 OK"
+23:55:03 HTTP Request: HEAD https://huggingface.co/unsloth/Llama-3.2-1B/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+23:55:03 HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-1B "HTTP/1.1 200 OK"
+  loaded in 711s: HFLensModel(LlamaForCausalLM, n_layers=16, d_model=2048)
+23:55:04 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+23:55:04 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/Salesforce/wikitext/b08601e04326c79dfdd32d625aee71d232d685c3/README.md "HTTP/1.1 200 OK"
+23:55:04 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+23:55:05 HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+23:55:05 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/revision/b08601e04326c79dfdd32d625aee71d232d685c3 "HTTP/1.1 200 OK"
+23:55:05 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+23:55:06 HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+23:55:06 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1?recursive=true&expand=false "HTTP/1.1 200 OK"
+23:55:06 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3?recursive=false&expand=false "HTTP/1.1 200 OK"
+23:55:06 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+23:55:07 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+23:55:07 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&X-Xet-Cas-Uid=public&Expires=1783896907&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzg5NjkwN30sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjkyMjI3Mi0xNTY5ODc4MDcifX19XX0_&Signature=MEYCIQDrcIphAD1gQ1REnwK2h4N5b2fhxstjGFgxy4wPav1WtQIhAPjwBLciaREJRKwbum32iK1P-zfw3FlN1pxkMfidJ4U5&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+23:55:07 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+23:55:08 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&user_id=public&X-Xet-Cas-Uid=public&Expires=1783896907&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImdXNlcl9pZD1wdWJsaWMmWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzg5NjkwN30sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjU5OTQ0My0xNTY5ODc4MDcifX19XX0_&Signature=MEUCIQDShmReq7dqwAD4D%7EROOtjeY-cqzFEQMu227R5ZWMbQgQIgK339mvmXcjCkaT1oM4aKo-YuKgz9l4KdUkLnaUvsh6E_&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+23:55:08 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+23:55:09 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&user_id=public&Expires=1783896908&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzg5NjkwOH0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTQtMzg2NDYxNzQifX19XX0_&Signature=MEUCIFkZDUo6nR0LD9sCtIbYiyMkcpQ7gVwWZvYviLiFrrjKAiEAuj1cLJKDJJuDlm7EtTHFHrIcXXcZ9J5Tg5j%7EOKLYWfI_&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+Fitting on 100 wikitext prompts...
+23:55:30 fit: n_layers=16 d_model=2048, fitting 15 source layers (target=L15) on 100 prompts
+23:55:31     pass 1/256 (dims 0-8)
+23:56:05     pass 101/256 (dims 800-808)
+23:56:39     pass 201/256 (dims 1600-1608)
+23:56:58     pass 256/256 (dims 2040-2048)
+23:56:58   prompt 1/100  seq_len=128 n_valid=111  88s  max||J||/sqrt(d)=2.371  max_d_mean=nan
+23:56:59     pass 1/256 (dims 0-8)
+23:57:32     pass 101/256 (dims 800-808)
+23:58:06     pass 201/256 (dims 1600-1608)
+23:58:25     pass 256/256 (dims 2040-2048)
+23:58:25   prompt 2/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.349  max_d_mean=5.84e-01
+23:58:26     pass 1/256 (dims 0-8)
+23:59:00     pass 101/256 (dims 800-808)
+23:59:33     pass 201/256 (dims 1600-1608)
+23:59:52     pass 256/256 (dims 2040-2048)
+23:59:52   prompt 3/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.433  max_d_mean=3.95e-01
+23:59:53     pass 1/256 (dims 0-8)
+00:00:27     pass 101/256 (dims 800-808)
+00:01:00     pass 201/256 (dims 1600-1608)
+00:01:19     pass 256/256 (dims 2040-2048)
+00:01:19   prompt 4/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.719  max_d_mean=2.65e-01
+00:01:20     pass 1/256 (dims 0-8)
+00:01:54     pass 101/256 (dims 800-808)
+00:02:28     pass 201/256 (dims 1600-1608)
+00:02:46     pass 256/256 (dims 2040-2048)
+00:02:46   prompt 5/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.988  max_d_mean=2.50e-01
+00:02:47     pass 1/256 (dims 0-8)
+00:03:21     pass 101/256 (dims 800-808)
+00:03:55     pass 201/256 (dims 1600-1608)
+00:04:13     pass 256/256 (dims 2040-2048)
+00:04:14   prompt 6/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=3.224  max_d_mean=3.49e-01
+00:04:14     pass 1/256 (dims 0-8)
+00:04:48     pass 101/256 (dims 800-808)
+00:05:22     pass 201/256 (dims 1600-1608)
+00:05:41     pass 256/256 (dims 2040-2048)
+00:05:41   prompt 7/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.314  max_d_mean=2.10e-01
+00:05:42     pass 1/256 (dims 0-8)
+00:06:16     pass 101/256 (dims 800-808)
+00:06:49     pass 201/256 (dims 1600-1608)
+00:07:08     pass 256/256 (dims 2040-2048)
+00:07:08   prompt 8/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.388  max_d_mean=1.82e-01
+00:07:09     pass 1/256 (dims 0-8)
+00:07:43     pass 101/256 (dims 800-808)
+00:08:16     pass 201/256 (dims 1600-1608)
+00:08:35     pass 256/256 (dims 2040-2048)
+00:08:35   prompt 9/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.931  max_d_mean=1.21e-01
+00:08:36     pass 1/256 (dims 0-8)
+00:09:10     pass 101/256 (dims 800-808)
+00:09:44     pass 201/256 (dims 1600-1608)
+00:10:02     pass 256/256 (dims 2040-2048)
+00:10:02   prompt 10/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.999  max_d_mean=1.15e-01
+00:10:03     pass 1/256 (dims 0-8)
+00:10:37     pass 101/256 (dims 800-808)
+00:11:11     pass 201/256 (dims 1600-1608)
+00:11:29     pass 256/256 (dims 2040-2048)
+00:11:30   prompt 11/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.779  max_d_mean=9.12e-02
+00:11:30     pass 1/256 (dims 0-8)
+00:12:04     pass 101/256 (dims 800-808)
+00:12:38     pass 201/256 (dims 1600-1608)
+00:12:57     pass 256/256 (dims 2040-2048)
+00:12:57   prompt 12/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.033  max_d_mean=9.77e-02
+00:12:58     pass 1/256 (dims 0-8)
+00:13:31     pass 101/256 (dims 800-808)
+00:14:05     pass 201/256 (dims 1600-1608)
+00:14:24     pass 256/256 (dims 2040-2048)
+00:14:24   prompt 13/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.969  max_d_mean=1.06e-01
+00:14:25     pass 1/256 (dims 0-8)
+00:14:59     pass 101/256 (dims 800-808)
+00:15:32     pass 201/256 (dims 1600-1608)
+00:15:51     pass 256/256 (dims 2040-2048)
+00:15:51   prompt 14/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.461  max_d_mean=1.14e-01
+00:15:52     pass 1/256 (dims 0-8)
+00:16:26     pass 101/256 (dims 800-808)
+00:17:00     pass 201/256 (dims 1600-1608)
+00:17:18     pass 256/256 (dims 2040-2048)
+00:17:18   prompt 15/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.947  max_d_mean=9.45e-02
+00:17:19     pass 1/256 (dims 0-8)
+00:17:53     pass 101/256 (dims 800-808)
+00:18:27     pass 201/256 (dims 1600-1608)
+00:18:45     pass 256/256 (dims 2040-2048)
+00:18:45   prompt 16/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.995  max_d_mean=8.85e-02
+00:18:46     pass 1/256 (dims 0-8)
+00:19:20     pass 101/256 (dims 800-808)
+00:19:54     pass 201/256 (dims 1600-1608)
+00:20:13     pass 256/256 (dims 2040-2048)
+00:20:13   prompt 17/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.922  max_d_mean=8.38e-02
+00:20:14     pass 1/256 (dims 0-8)
+00:20:47     pass 101/256 (dims 800-808)
+00:21:21     pass 201/256 (dims 1600-1608)
+00:21:40     pass 256/256 (dims 2040-2048)
+00:21:40   prompt 18/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.051  max_d_mean=7.94e-02
+00:21:41     pass 1/256 (dims 0-8)
+00:22:15     pass 101/256 (dims 800-808)
+00:22:48     pass 201/256 (dims 1600-1608)
+00:23:07     pass 256/256 (dims 2040-2048)
+00:23:07   prompt 19/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.593  max_d_mean=1.05e-01
+00:23:08     pass 1/256 (dims 0-8)
+00:23:42     pass 101/256 (dims 800-808)
+00:24:16     pass 201/256 (dims 1600-1608)
+00:24:34     pass 256/256 (dims 2040-2048)
+00:24:34   prompt 20/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.335  max_d_mean=8.33e-02
+00:24:35     pass 1/256 (dims 0-8)
+00:25:09     pass 101/256 (dims 800-808)
+00:25:43     pass 201/256 (dims 1600-1608)
+00:26:01     pass 256/256 (dims 2040-2048)
+00:26:01   prompt 21/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.248  max_d_mean=8.18e-02
+00:26:02     pass 1/256 (dims 0-8)
+00:26:36     pass 101/256 (dims 800-808)
+00:27:10     pass 201/256 (dims 1600-1608)
+00:27:29     pass 256/256 (dims 2040-2048)
+00:27:29   prompt 22/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.411  max_d_mean=8.21e-02
+00:27:30     pass 1/256 (dims 0-8)
+00:28:03     pass 101/256 (dims 800-808)
+00:28:37     pass 201/256 (dims 1600-1608)
+00:28:56     pass 256/256 (dims 2040-2048)
+00:28:56   prompt 23/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.860  max_d_mean=6.01e-02
+00:28:57     pass 1/256 (dims 0-8)
+00:29:31     pass 101/256 (dims 800-808)
+00:30:04     pass 201/256 (dims 1600-1608)
+00:30:23     pass 256/256 (dims 2040-2048)
+00:30:23   prompt 24/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.421  max_d_mean=7.50e-02
+00:30:24     pass 1/256 (dims 0-8)
+00:30:58     pass 101/256 (dims 800-808)
+00:31:32     pass 201/256 (dims 1600-1608)
+00:31:50     pass 256/256 (dims 2040-2048)
+00:31:50   prompt 25/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.646  max_d_mean=7.73e-02
+00:31:51     pass 1/256 (dims 0-8)
+00:32:25     pass 101/256 (dims 800-808)
+00:32:59     pass 201/256 (dims 1600-1608)
+00:33:17     pass 256/256 (dims 2040-2048)
+00:33:17   prompt 26/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.781  max_d_mean=4.34e-02
+00:33:18     pass 1/256 (dims 0-8)
+00:33:52     pass 101/256 (dims 800-808)
+00:34:26     pass 201/256 (dims 1600-1608)
+00:34:45     pass 256/256 (dims 2040-2048)
+00:34:45   prompt 27/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.034  max_d_mean=5.31e-02
+00:34:46     pass 1/256 (dims 0-8)
+00:35:19     pass 101/256 (dims 800-808)
+00:35:53     pass 201/256 (dims 1600-1608)
+00:36:12     pass 256/256 (dims 2040-2048)
+00:36:12   prompt 28/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.337  max_d_mean=5.68e-02
+00:36:13     pass 1/256 (dims 0-8)
+00:36:47     pass 101/256 (dims 800-808)
+00:37:20     pass 201/256 (dims 1600-1608)
+00:37:39     pass 256/256 (dims 2040-2048)
+00:37:39   prompt 29/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.060  max_d_mean=4.95e-02
+00:37:40     pass 1/256 (dims 0-8)
+00:38:14     pass 101/256 (dims 800-808)
+00:38:47     pass 201/256 (dims 1600-1608)
+00:39:06     pass 256/256 (dims 2040-2048)
+00:39:06   prompt 30/100  seq_len=124 n_valid=107  86s  max||J||/sqrt(d)=1.991  max_d_mean=4.68e-02
+00:39:07     pass 1/256 (dims 0-8)
+00:39:40     pass 101/256 (dims 800-808)
+00:40:14     pass 201/256 (dims 1600-1608)
+00:40:33     pass 256/256 (dims 2040-2048)
+00:40:33   prompt 31/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.999  max_d_mean=4.53e-02
+00:40:34     pass 1/256 (dims 0-8)
+00:41:08     pass 101/256 (dims 800-808)
+00:41:41     pass 201/256 (dims 1600-1608)
+00:42:00     pass 256/256 (dims 2040-2048)
+00:42:00   prompt 32/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.304  max_d_mean=5.23e-02
+00:42:01     pass 1/256 (dims 0-8)
+00:42:35     pass 101/256 (dims 800-808)
+00:43:09     pass 201/256 (dims 1600-1608)
+00:43:27     pass 256/256 (dims 2040-2048)
+00:43:27   prompt 33/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.922  max_d_mean=4.23e-02
+00:43:28     pass 1/256 (dims 0-8)
+00:44:02     pass 101/256 (dims 800-808)
+00:44:36     pass 201/256 (dims 1600-1608)
+00:44:55     pass 256/256 (dims 2040-2048)
+00:44:55   prompt 34/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.931  max_d_mean=3.96e-02
+00:44:56     pass 1/256 (dims 0-8)
+00:45:29     pass 101/256 (dims 800-808)
+00:46:03     pass 201/256 (dims 1600-1608)
+00:46:22     pass 256/256 (dims 2040-2048)
+00:46:22   prompt 35/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.752  max_d_mean=3.84e-02
+00:46:23     pass 1/256 (dims 0-8)
+00:46:57     pass 101/256 (dims 800-808)
+00:47:30     pass 201/256 (dims 1600-1608)
+00:47:49     pass 256/256 (dims 2040-2048)
+00:47:49   prompt 36/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.806  max_d_mean=3.67e-02
+00:47:50     pass 1/256 (dims 0-8)
+00:48:24     pass 101/256 (dims 800-808)
+00:48:58     pass 201/256 (dims 1600-1608)
+00:49:16     pass 256/256 (dims 2040-2048)
+00:49:16   prompt 37/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.954  max_d_mean=3.88e-02
+00:49:17     pass 1/256 (dims 0-8)
+00:49:51     pass 101/256 (dims 800-808)
+00:50:25     pass 201/256 (dims 1600-1608)
+00:50:43     pass 256/256 (dims 2040-2048)
+00:50:43   prompt 38/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.694  max_d_mean=5.67e-02
+00:50:44     pass 1/256 (dims 0-8)
+00:51:18     pass 101/256 (dims 800-808)
+00:51:52     pass 201/256 (dims 1600-1608)
+00:52:10     pass 256/256 (dims 2040-2048)
+00:52:11   prompt 39/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.000  max_d_mean=4.05e-02
+00:52:11     pass 1/256 (dims 0-8)
+00:52:45     pass 101/256 (dims 800-808)
+00:53:19     pass 201/256 (dims 1600-1608)
+00:53:38     pass 256/256 (dims 2040-2048)
+00:53:38   prompt 40/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.064  max_d_mean=3.91e-02
+00:53:39     pass 1/256 (dims 0-8)
+00:54:12     pass 101/256 (dims 800-808)
+00:54:46     pass 201/256 (dims 1600-1608)
+00:55:05     pass 256/256 (dims 2040-2048)
+00:55:05   prompt 41/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.996  max_d_mean=4.06e-02
+00:55:06     pass 1/256 (dims 0-8)
+00:55:40     pass 101/256 (dims 800-808)
+00:56:13     pass 201/256 (dims 1600-1608)
+00:56:32     pass 256/256 (dims 2040-2048)
+00:56:32   prompt 42/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.746  max_d_mean=5.14e-02
+00:56:33     pass 1/256 (dims 0-8)
+00:57:07     pass 101/256 (dims 800-808)
+00:57:41     pass 201/256 (dims 1600-1608)
+00:57:59     pass 256/256 (dims 2040-2048)
+00:57:59   prompt 43/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.344  max_d_mean=4.43e-02
+00:58:00     pass 1/256 (dims 0-8)
+00:58:34     pass 101/256 (dims 800-808)
+00:59:08     pass 201/256 (dims 1600-1608)
+00:59:26     pass 256/256 (dims 2040-2048)
+00:59:26   prompt 44/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.541  max_d_mean=2.77e-02
+00:59:27     pass 1/256 (dims 0-8)
+01:00:01     pass 101/256 (dims 800-808)
+01:00:35     pass 201/256 (dims 1600-1608)
+01:00:54     pass 256/256 (dims 2040-2048)
+01:00:54   prompt 45/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.312  max_d_mean=3.63e-02
+01:00:55     pass 1/256 (dims 0-8)
+01:01:28     pass 101/256 (dims 800-808)
+01:02:02     pass 201/256 (dims 1600-1608)
+01:02:21     pass 256/256 (dims 2040-2048)
+01:02:21   prompt 46/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.831  max_d_mean=2.97e-02
+01:02:22     pass 1/256 (dims 0-8)
+01:02:56     pass 101/256 (dims 800-808)
+01:03:30     pass 201/256 (dims 1600-1608)
+01:03:48     pass 256/256 (dims 2040-2048)
+01:03:48   prompt 47/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.708  max_d_mean=2.70e-02
+01:03:49     pass 1/256 (dims 0-8)
+01:04:23     pass 101/256 (dims 800-808)
+01:04:57     pass 201/256 (dims 1600-1608)
+01:05:15     pass 256/256 (dims 2040-2048)
+01:05:15   prompt 48/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.912  max_d_mean=3.09e-02
+01:05:16     pass 1/256 (dims 0-8)
+01:05:50     pass 101/256 (dims 800-808)
+01:06:24     pass 201/256 (dims 1600-1608)
+01:06:42     pass 256/256 (dims 2040-2048)
+01:06:43   prompt 49/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.788  max_d_mean=2.83e-02
+01:06:43     pass 1/256 (dims 0-8)
+01:07:17     pass 101/256 (dims 800-808)
+01:07:51     pass 201/256 (dims 1600-1608)
+01:08:10     pass 256/256 (dims 2040-2048)
+01:08:10   prompt 50/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.190  max_d_mean=3.49e-02
+01:08:11     pass 1/256 (dims 0-8)
+01:08:45     pass 101/256 (dims 800-808)
+01:09:18     pass 201/256 (dims 1600-1608)
+01:09:37     pass 256/256 (dims 2040-2048)
+01:09:37   prompt 51/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.838  max_d_mean=2.67e-02
+01:09:38     pass 1/256 (dims 0-8)
+01:10:12     pass 101/256 (dims 800-808)
+01:10:46     pass 201/256 (dims 1600-1608)
+01:11:04     pass 256/256 (dims 2040-2048)
+01:11:04   prompt 52/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.702  max_d_mean=2.43e-02
+01:11:05     pass 1/256 (dims 0-8)
+01:11:39     pass 101/256 (dims 800-808)
+01:12:13     pass 201/256 (dims 1600-1608)
+01:12:31     pass 256/256 (dims 2040-2048)
+01:12:31   prompt 53/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.861  max_d_mean=2.77e-02
+01:12:32     pass 1/256 (dims 0-8)
+01:13:06     pass 101/256 (dims 800-808)
+01:13:40     pass 201/256 (dims 1600-1608)
+01:13:59     pass 256/256 (dims 2040-2048)
+01:13:59   prompt 54/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.704  max_d_mean=2.32e-02
+01:14:00     pass 1/256 (dims 0-8)
+01:14:33     pass 101/256 (dims 800-808)
+01:15:07     pass 201/256 (dims 1600-1608)
+01:15:26     pass 256/256 (dims 2040-2048)
+01:15:26   prompt 55/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.021  max_d_mean=2.86e-02
+01:15:27     pass 1/256 (dims 0-8)
+01:16:00     pass 101/256 (dims 800-808)
+01:16:34     pass 201/256 (dims 1600-1608)
+01:16:53     pass 256/256 (dims 2040-2048)
+01:16:53   prompt 56/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.671  max_d_mean=2.20e-02
+01:16:54     pass 1/256 (dims 0-8)
+01:17:28     pass 101/256 (dims 800-808)
+01:18:01     pass 201/256 (dims 1600-1608)
+01:18:20     pass 256/256 (dims 2040-2048)
+01:18:20   prompt 57/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.771  max_d_mean=2.18e-02
+01:18:21     pass 1/256 (dims 0-8)
+01:18:55     pass 101/256 (dims 800-808)
+01:19:29     pass 201/256 (dims 1600-1608)
+01:19:47     pass 256/256 (dims 2040-2048)
+01:19:47   prompt 58/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.730  max_d_mean=2.36e-02
+01:19:48     pass 1/256 (dims 0-8)
+01:20:22     pass 101/256 (dims 800-808)
+01:20:56     pass 201/256 (dims 1600-1608)
+01:21:14     pass 256/256 (dims 2040-2048)
+01:21:14   prompt 59/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.588  max_d_mean=2.74e-02
+01:21:15     pass 1/256 (dims 0-8)
+01:21:49     pass 101/256 (dims 800-808)
+01:22:23     pass 201/256 (dims 1600-1608)
+01:22:42     pass 256/256 (dims 2040-2048)
+01:22:42   prompt 60/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.855  max_d_mean=2.61e-02
+01:22:43     pass 1/256 (dims 0-8)
+01:23:16     pass 101/256 (dims 800-808)
+01:23:50     pass 201/256 (dims 1600-1608)
+01:24:09     pass 256/256 (dims 2040-2048)
+01:24:09   prompt 61/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=3.004  max_d_mean=4.16e-02
+01:24:10     pass 1/256 (dims 0-8)
+01:24:44     pass 101/256 (dims 800-808)
+01:25:17     pass 201/256 (dims 1600-1608)
+01:25:36     pass 256/256 (dims 2040-2048)
+01:25:36   prompt 62/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.498  max_d_mean=3.18e-02
+01:25:37     pass 1/256 (dims 0-8)
+01:26:11     pass 101/256 (dims 800-808)
+01:26:45     pass 201/256 (dims 1600-1608)
+01:27:03     pass 256/256 (dims 2040-2048)
+01:27:03   prompt 63/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.985  max_d_mean=2.64e-02
+01:27:04     pass 1/256 (dims 0-8)
+01:27:38     pass 101/256 (dims 800-808)
+01:28:12     pass 201/256 (dims 1600-1608)
+01:28:30     pass 256/256 (dims 2040-2048)
+01:28:30   prompt 64/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.457  max_d_mean=3.01e-02
+01:28:31     pass 1/256 (dims 0-8)
+01:29:05     pass 101/256 (dims 800-808)
+01:29:39     pass 201/256 (dims 1600-1608)
+01:29:58     pass 256/256 (dims 2040-2048)
+01:29:58   prompt 65/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.223  max_d_mean=2.64e-02
+01:29:59     pass 1/256 (dims 0-8)
+01:30:32     pass 101/256 (dims 800-808)
+01:31:06     pass 201/256 (dims 1600-1608)
+01:31:25     pass 256/256 (dims 2040-2048)
+01:31:25   prompt 66/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.092  max_d_mean=2.53e-02
+01:31:26     pass 1/256 (dims 0-8)
+01:32:00     pass 101/256 (dims 800-808)
+01:32:33     pass 201/256 (dims 1600-1608)
+01:32:52     pass 256/256 (dims 2040-2048)
+01:32:52   prompt 67/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.881  max_d_mean=2.25e-02
+01:32:53     pass 1/256 (dims 0-8)
+01:33:27     pass 101/256 (dims 800-808)
+01:34:01     pass 201/256 (dims 1600-1608)
+01:34:19     pass 256/256 (dims 2040-2048)
+01:34:19   prompt 68/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.991  max_d_mean=2.33e-02
+01:34:20     pass 1/256 (dims 0-8)
+01:34:54     pass 101/256 (dims 800-808)
+01:35:28     pass 201/256 (dims 1600-1608)
+01:35:46     pass 256/256 (dims 2040-2048)
+01:35:46   prompt 69/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.464  max_d_mean=2.81e-02
+01:35:47     pass 1/256 (dims 0-8)
+01:36:21     pass 101/256 (dims 800-808)
+01:36:55     pass 201/256 (dims 1600-1608)
+01:37:14     pass 256/256 (dims 2040-2048)
+01:37:14   prompt 70/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.812  max_d_mean=1.95e-02
+01:37:15     pass 1/256 (dims 0-8)
+01:37:48     pass 101/256 (dims 800-808)
+01:38:22     pass 201/256 (dims 1600-1608)
+01:38:41     pass 256/256 (dims 2040-2048)
+01:38:41   prompt 71/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.067  max_d_mean=2.20e-02
+01:38:42     pass 1/256 (dims 0-8)
+01:39:16     pass 101/256 (dims 800-808)
+01:39:49     pass 201/256 (dims 1600-1608)
+01:40:08     pass 256/256 (dims 2040-2048)
+01:40:08   prompt 72/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.175  max_d_mean=2.46e-02
+01:40:09     pass 1/256 (dims 0-8)
+01:40:43     pass 101/256 (dims 800-808)
+01:41:17     pass 201/256 (dims 1600-1608)
+01:41:35     pass 256/256 (dims 2040-2048)
+01:41:35   prompt 73/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.795  max_d_mean=2.11e-02
+01:41:36     pass 1/256 (dims 0-8)
+01:42:10     pass 101/256 (dims 800-808)
+01:42:44     pass 201/256 (dims 1600-1608)
+01:43:03     pass 256/256 (dims 2040-2048)
+01:43:03   prompt 74/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.003  max_d_mean=2.10e-02
+01:43:04     pass 1/256 (dims 0-8)
+01:43:37     pass 101/256 (dims 800-808)
+01:44:11     pass 201/256 (dims 1600-1608)
+01:44:30     pass 256/256 (dims 2040-2048)
+01:44:30   prompt 75/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.275  max_d_mean=2.36e-02
+01:44:31     pass 1/256 (dims 0-8)
+01:45:05     pass 101/256 (dims 800-808)
+01:45:38     pass 201/256 (dims 1600-1608)
+01:45:57     pass 256/256 (dims 2040-2048)
+01:45:57   prompt 76/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.142  max_d_mean=2.21e-02
+01:45:58     pass 1/256 (dims 0-8)
+01:46:32     pass 101/256 (dims 800-808)
+01:47:06     pass 201/256 (dims 1600-1608)
+01:47:24     pass 256/256 (dims 2040-2048)
+01:47:24   prompt 77/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.251  max_d_mean=2.30e-02
+01:47:25     pass 1/256 (dims 0-8)
+01:47:59     pass 101/256 (dims 800-808)
+01:48:33     pass 201/256 (dims 1600-1608)
+01:48:51     pass 256/256 (dims 2040-2048)
+01:48:52   prompt 78/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.160  max_d_mean=2.09e-02
+01:48:52     pass 1/256 (dims 0-8)
+01:49:26     pass 101/256 (dims 800-808)
+01:50:00     pass 201/256 (dims 1600-1608)
+01:50:19     pass 256/256 (dims 2040-2048)
+01:50:19   prompt 79/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.771  max_d_mean=2.75e-02
+01:50:20     pass 1/256 (dims 0-8)
+01:50:53     pass 101/256 (dims 800-808)
+01:51:27     pass 201/256 (dims 1600-1608)
+01:51:46     pass 256/256 (dims 2040-2048)
+01:51:46   prompt 80/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.181  max_d_mean=2.15e-02
+01:51:47     pass 1/256 (dims 0-8)
+01:52:21     pass 101/256 (dims 800-808)
+01:52:54     pass 201/256 (dims 1600-1608)
+01:53:13     pass 256/256 (dims 2040-2048)
+01:53:13   prompt 81/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.280  max_d_mean=2.17e-02
+01:53:14     pass 1/256 (dims 0-8)
+01:53:48     pass 101/256 (dims 800-808)
+01:54:22     pass 201/256 (dims 1600-1608)
+01:54:40     pass 256/256 (dims 2040-2048)
+01:54:40   prompt 82/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.980  max_d_mean=1.82e-02
+01:54:41     pass 1/256 (dims 0-8)
+01:55:15     pass 101/256 (dims 800-808)
+01:55:49     pass 201/256 (dims 1600-1608)
+01:56:07     pass 256/256 (dims 2040-2048)
+01:56:08   prompt 83/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.062  max_d_mean=1.90e-02
+01:56:09     pass 1/256 (dims 0-8)
+01:56:42     pass 101/256 (dims 800-808)
+01:57:16     pass 201/256 (dims 1600-1608)
+01:57:35     pass 256/256 (dims 2040-2048)
+01:57:35   prompt 84/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.743  max_d_mean=1.72e-02
+01:57:36     pass 1/256 (dims 0-8)
+01:58:10     pass 101/256 (dims 800-808)
+01:58:43     pass 201/256 (dims 1600-1608)
+01:59:02     pass 256/256 (dims 2040-2048)
+01:59:02   prompt 85/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.323  max_d_mean=2.13e-02
+01:59:03     pass 1/256 (dims 0-8)
+01:59:37     pass 101/256 (dims 800-808)
+02:00:11     pass 201/256 (dims 1600-1608)
+02:00:29     pass 256/256 (dims 2040-2048)
+02:00:29   prompt 86/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.751  max_d_mean=1.50e-02
+02:00:30     pass 1/256 (dims 0-8)
+02:01:04     pass 101/256 (dims 800-808)
+02:01:38     pass 201/256 (dims 1600-1608)
+02:01:56     pass 256/256 (dims 2040-2048)
+02:01:56   prompt 87/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.647  max_d_mean=1.61e-02
+02:01:57     pass 1/256 (dims 0-8)
+02:02:31     pass 101/256 (dims 800-808)
+02:03:05     pass 201/256 (dims 1600-1608)
+02:03:24     pass 256/256 (dims 2040-2048)
+02:03:24   prompt 88/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.641  max_d_mean=1.57e-02
+02:03:25     pass 1/256 (dims 0-8)
+02:03:58     pass 101/256 (dims 800-808)
+02:04:32     pass 201/256 (dims 1600-1608)
+02:04:51     pass 256/256 (dims 2040-2048)
+02:04:51   prompt 89/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.663  max_d_mean=1.41e-02
+02:04:52     pass 1/256 (dims 0-8)
+02:05:26     pass 101/256 (dims 800-808)
+02:06:00     pass 201/256 (dims 1600-1608)
+02:06:18     pass 256/256 (dims 2040-2048)
+02:06:18   prompt 90/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.696  max_d_mean=1.54e-02
+02:06:19     pass 1/256 (dims 0-8)
+02:06:53     pass 101/256 (dims 800-808)
+02:07:27     pass 201/256 (dims 1600-1608)
+02:07:45     pass 256/256 (dims 2040-2048)
+02:07:46   prompt 91/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.044  max_d_mean=1.78e-02
+02:07:47     pass 1/256 (dims 0-8)
+02:08:20     pass 101/256 (dims 800-808)
+02:08:54     pass 201/256 (dims 1600-1608)
+02:09:13     pass 256/256 (dims 2040-2048)
+02:09:13   prompt 92/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.968  max_d_mean=1.76e-02
+02:09:14     pass 1/256 (dims 0-8)
+02:09:48     pass 101/256 (dims 800-808)
+02:10:21     pass 201/256 (dims 1600-1608)
+02:10:40     pass 256/256 (dims 2040-2048)
+02:10:40   prompt 93/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.028  max_d_mean=1.67e-02
+02:10:41     pass 1/256 (dims 0-8)
+02:11:15     pass 101/256 (dims 800-808)
+02:11:49     pass 201/256 (dims 1600-1608)
+02:12:07     pass 256/256 (dims 2040-2048)
+02:12:08   prompt 94/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=2.462  max_d_mean=2.19e-02
+02:12:09     pass 1/256 (dims 0-8)
+02:12:42     pass 101/256 (dims 800-808)
+02:13:16     pass 201/256 (dims 1600-1608)
+02:13:35     pass 256/256 (dims 2040-2048)
+02:13:35   prompt 95/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.696  max_d_mean=1.34e-02
+02:13:36     pass 1/256 (dims 0-8)
+02:14:10     pass 101/256 (dims 800-808)
+02:14:43     pass 201/256 (dims 1600-1608)
+02:15:02     pass 256/256 (dims 2040-2048)
+02:15:02   prompt 96/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.850  max_d_mean=1.47e-02
+02:15:03     pass 1/256 (dims 0-8)
+02:15:37     pass 101/256 (dims 800-808)
+02:16:11     pass 201/256 (dims 1600-1608)
+02:16:29     pass 256/256 (dims 2040-2048)
+02:16:29   prompt 97/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.911  max_d_mean=1.58e-02
+02:16:30     pass 1/256 (dims 0-8)
+02:17:04     pass 101/256 (dims 800-808)
+02:17:38     pass 201/256 (dims 1600-1608)
+02:17:56     pass 256/256 (dims 2040-2048)
+02:17:56   prompt 98/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.671  max_d_mean=1.51e-02
+02:17:57     pass 1/256 (dims 0-8)
+02:18:31     pass 101/256 (dims 800-808)
+02:19:05     pass 201/256 (dims 1600-1608)
+02:19:24     pass 256/256 (dims 2040-2048)
+02:19:24   prompt 99/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.555  max_d_mean=1.14e-02
+02:19:25     pass 1/256 (dims 0-8)
+02:19:59     pass 101/256 (dims 800-808)
+02:20:32     pass 201/256 (dims 1600-1608)
+02:20:51     pass 256/256 (dims 2040-2048)
+02:20:51   prompt 100/100  seq_len=128 n_valid=111  87s  max||J||/sqrt(d)=1.650  max_d_mean=1.14e-02
+02:20:51 fit: done, 100 prompts
+Saved lens to out/llama-1b.jlens.pt
++./run_thread6_fits.sh:13> echo '=== [5/6] geometry llama-1b ==='
+=== [5/6] geometry llama-1b ===
++./run_thread6_fits.sh:14> uv run python geometry_small.py unsloth/Llama-3.2-1B out/llama-1b.jlens.pt out/geometry_llama-1b.json
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 7157.60it/s]
+L 0(0.0) cos=+0.116 ||J||=   48.3 effrankf=0.09
+L 1(0.067) cos=+0.117 ||J||=   42.3 effrankf=0.10
+L 2(0.133) cos=+0.133 ||J||=   38.6 effrankf=0.11
+L 3(0.2) cos=+0.142 ||J||=   34.6 effrankf=0.12
+L 4(0.267) cos=+0.163 ||J||=   34.2 effrankf=0.15
+L 5(0.333) cos=+0.166 ||J||=   35.7 effrankf=0.17
+L 6(0.4) cos=+0.180 ||J||=   38.7 effrankf=0.19
+L 7(0.467) cos=+0.192 ||J||=   39.8 effrankf=0.24
+L 8(0.533) cos=+0.237 ||J||=   45.2 effrankf=0.31
+L 9(0.6) cos=+0.360 ||J||=   49.2 effrankf=0.45
+L10(0.667) cos=+0.487 ||J||=   61.5 effrankf=0.56
+L11(0.733) cos=+0.589 ||J||=   69.8 effrankf=0.66
+L12(0.8) cos=+0.646 ||J||=   70.0 effrankf=0.71
+L13(0.867) cos=+0.681 ||J||=   66.0 effrankf=0.76
+L14(0.933) cos=+0.698 ||J||=   58.4 effrankf=0.83
+
+=== unsloth/Llama-3.2-1B: dead-zone ratio 0.5529 (smooth); cos +0.139 -> +0.653 ===
+RESULTS SAVED
++./run_thread6_fits.sh:15> echo '=== [6/6] ignition llama-1b ==='
+=== [6/6] ignition llama-1b ===
++./run_thread6_fits.sh:16> uv run python ignition_scale.py llama-1b
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 33196.10it/s]
+llama-1b: unsloth/Llama-3.2-1B nL=16 late-band>=L10
+  country:France/Germany late_width=0.06666666666666665 (n_layers=5)
+  country:Germany/Spain late_width=0.04999999999999993 (n_layers=5)
+  country:Spain/Italy late_width=0.05714285714285705 (n_layers=5)
+  country:Italy/Japan late_width=0.057142857142857106 (n_layers=5)
+  country:Japan/Brazil late_width=0.06666666666666665 (n_layers=5)
+  country:Brazil/China late_width=0.04999999999999993 (n_layers=5)
+  country:China/Russia late_width=0.05714285714285716 (n_layers=5)
+  country:Russia/Egypt late_width=0.04999999999999993 (n_layers=5)
+  country:Egypt/India late_width=0.06666666666666665 (n_layers=5)
+  country:India/Canada late_width=0.05714285714285716 (n_layers=5)
+  country:Canada/Mexico late_width=0.06666666666666665 (n_layers=5)
+  country:Mexico/France late_width=0.05714285714285716 (n_layers=5)
+  idiom:bread/butter late_width=0.09333333333333332 (n_layers=5)
+  idiom:salt/pepper late_width=0.07999999999999996 (n_layers=4)
+  idiom:thunder/lightning late_width=0.175 (n_layers=4)
+  idiom:lock/key late_width=0.07999999999999999 (n_layers=4)
+  scrambled:bread/chips late_width=0.08000000000000002 (n_layers=5)
+  scrambled:salt/thread late_width=0.04999999999999993 (n_layers=5)
+  scrambled:thunder/arrow late_width=0.09333333333333332 (n_layers=5)
+  scrambled:lock/nail late_width=0.06666666666666665 (n_layers=5)
+
+=== IGNITION llama-1b: coherent late-band 25-75%% width = 0.071 (n=16 pairs); scrambled = 0.072 (n=4) ===
+(width ~0.5 = gradual/linear; <0.25 = sharp step/ignition)
+RESULTS SAVED
++./run_thread6_fits.sh:17> echo '=== THREAD6 FITS ALL DONE ==='
+=== THREAD6 FITS ALL DONE ===

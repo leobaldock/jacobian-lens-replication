@@ -1,0 +1,79 @@
+[
+ {
+  "tag": "gettysburg",
+  "true_count": 34,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "bridge",
+  "true_count": 20,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "garden",
+  "true_count": 28,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "library",
+  "true_count": 28,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "bakery",
+  "true_count": 38,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "harbor",
+  "true_count": 41,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "trail",
+  "true_count": 43,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "workshop",
+  "true_count": 48,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "concert",
+  "true_count": 47,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "ferry",
+  "true_count": 53,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ },
+ {
+  "tag": "observatory",
+  "true_count": 60,
+  "continue": false,
+  "direct": false,
+  "letter": false
+ }
+]

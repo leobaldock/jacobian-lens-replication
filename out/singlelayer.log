@@ -1,0 +1,20 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 25164.41it/s]
+progress 10/90
+progress 30/90
+progress 40/90
+progress 50/90
+progress 60/90
+progress 70/90
+progress 90/90
+
+=== SINGLE-LAYER SWAPS (n=70; band refs: J-lens 61.4%, unembed 44.3%)
+  jlens_L20@s4: pref_flip 0/70 (0.0%)
+  jlens_L20@s8: pref_flip 4/70 (5.7%)
+  unembed_L20@s4: pref_flip 2/70 (2.9%)
+  unembed_L20@s8: pref_flip 2/70 (2.9%)
+  jlens_L24@s4: pref_flip 16/70 (22.9%)
+  jlens_L24@s8: pref_flip 28/70 (40.0%)
+  unembed_L24@s4: pref_flip 24/70 (34.3%)
+  unembed_L24@s8: pref_flip 43/70 (61.4%)
+RESULTS SAVED

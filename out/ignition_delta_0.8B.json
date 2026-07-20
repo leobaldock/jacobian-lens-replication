@@ -1,0 +1,148 @@
+{
+ "key": "0.8B",
+ "coherent_width": 0.279,
+ "coherent_n": 16,
+ "scrambled_width": 0.268,
+ "per_pair": [
+  {
+   "kind": "country",
+   "a": "France",
+   "b": "Germany",
+   "width": 0.3227283323231852,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Germany",
+   "b": "Spain",
+   "width": 0.32842323651452277,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Spain",
+   "b": "Italy",
+   "width": 0.23386792452830185,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Italy",
+   "b": "Japan",
+   "width": 0.1866578971037956,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Japan",
+   "b": "Brazil",
+   "width": 0.2070002360293125,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Brazil",
+   "b": "China",
+   "width": 0.2346002779179689,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "China",
+   "b": "Russia",
+   "width": 0.29082995951417,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Russia",
+   "b": "Egypt",
+   "width": 0.3125454927211646,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Egypt",
+   "b": "India",
+   "width": 0.2549777874536975,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "India",
+   "b": "Canada",
+   "width": 0.18163069337058607,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Canada",
+   "b": "Mexico",
+   "width": 0.27608949392055526,
+   "n_layers": 7
+  },
+  {
+   "kind": "country",
+   "a": "Mexico",
+   "b": "France",
+   "width": 0.2726407973293228,
+   "n_layers": 7
+  },
+  {
+   "kind": "idiom",
+   "a": "bread",
+   "b": "butter",
+   "width": 0.3049542682926829,
+   "n_layers": 7
+  },
+  {
+   "kind": "idiom",
+   "a": "salt",
+   "b": "pepper",
+   "width": 0.3306960846136207,
+   "n_layers": 5
+  },
+  {
+   "kind": "idiom",
+   "a": "thunder",
+   "b": "lightning",
+   "width": 0.4667483108108109,
+   "n_layers": 5
+  },
+  {
+   "kind": "idiom",
+   "a": "lock",
+   "b": "key",
+   "width": 0.2532344369284334,
+   "n_layers": 5
+  },
+  {
+   "kind": "scrambled",
+   "a": "bread",
+   "b": "chips",
+   "width": 0.40683092948717947,
+   "n_layers": 7
+  },
+  {
+   "kind": "scrambled",
+   "a": "salt",
+   "b": "thread",
+   "width": 0.15114037297901922,
+   "n_layers": 7
+  },
+  {
+   "kind": "scrambled",
+   "a": "thunder",
+   "b": "arrow",
+   "width": 0.26449255929483656,
+   "n_layers": 7
+  },
+  {
+   "kind": "scrambled",
+   "a": "lock",
+   "b": "nail",
+   "width": 0.24828200785279847,
+   "n_layers": 7
+  }
+ ]
+}

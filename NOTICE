@@ -1,0 +1,12 @@
+This repository is an independent replication study. It vendors, unmodified, the
+jlens library and experiment datasets from:
+
+  anthropics/jacobian-lens (commit 581d398)
+  https://github.com/anthropics/jacobian-lens
+  Copyright Anthropic, Apache License 2.0 (see LICENSE)
+
+published alongside the paper "Verbalizable Representations Form a Global
+Workspace in Language Models" (transformer-circuits.pub, July 2026).
+All experiment scripts at the repository root, all results under out/, all
+figures under figs/, and all research documents (RESEARCH_LOG.md, FINDINGS.md,
+RESEARCH_TRAJECTORY.md) are original to this replication.

@@ -1,0 +1,43 @@
+{
+ "rows": [
+  {
+   "layer": 8,
+   "probe_summed_fro": 351.53,
+   "probe_perpos_fro": 241.9,
+   "fitted_fro": 61.86
+  },
+  {
+   "layer": 12,
+   "probe_summed_fro": 1213.99,
+   "probe_perpos_fro": 691.0,
+   "fitted_fro": 272.52
+  },
+  {
+   "layer": 16,
+   "probe_summed_fro": 4.23,
+   "probe_perpos_fro": 20.49,
+   "fitted_fro": 0.95
+  },
+  {
+   "layer": 20,
+   "probe_summed_fro": 17.0,
+   "probe_perpos_fro": 39.95,
+   "fitted_fro": 4.53
+  },
+  {
+   "layer": 24,
+   "probe_summed_fro": 10.49,
+   "probe_perpos_fro": 21.13,
+   "fitted_fro": 2.27
+  },
+  {
+   "layer": 28,
+   "probe_summed_fro": 16.83,
+   "probe_perpos_fro": 20.33,
+   "fitted_fro": 3.99
+  }
+ ],
+ "dead_ratio_summed": 0.003484377960279739,
+ "dead_ratio_perpos": 0.029652677279305352,
+ "verdict": "DEAD ZONE STANDS (per-position also collapses mid-band)"
+}

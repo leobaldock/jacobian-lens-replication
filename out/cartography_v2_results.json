@@ -1,0 +1,47 @@
+{
+ "sentiment": {
+  "layer": 1,
+  "acc": 1.0,
+  "jspace_overlap": 0.006,
+  "depth_frac": 0.03,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.015
+ },
+ "grammatical_number": {
+  "layer": 2,
+  "acc": 1.0,
+  "jspace_overlap": 0.004,
+  "depth_frac": 0.06,
+  "ws_layer": 20,
+  "ws_sep": 0.9,
+  "ws_overlap": 0.015
+ },
+ "factuality": {
+  "layer": 8,
+  "acc": 1.0,
+  "jspace_overlap": 0.001,
+  "depth_frac": 0.24,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.015
+ },
+ "language_en_fr": {
+  "layer": 0,
+  "acc": 1.0,
+  "jspace_overlap": 0.011,
+  "depth_frac": 0.0,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.023
+ },
+ "formality": {
+  "layer": 0,
+  "acc": 1.0,
+  "jspace_overlap": 0.038,
+  "depth_frac": 0.0,
+  "ws_layer": 20,
+  "ws_sep": 1.0,
+  "ws_overlap": 0.046
+ }
+}

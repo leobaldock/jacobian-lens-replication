@@ -1,0 +1,45 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 1155/1951 [00:00<00:00, 11535.13it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 11021.47it/s]
+  [capital |real     ] France             ans='Paris' ws_ent=1.41 final_ent=-0.00
+  [capital |real     ] Japan              ans='Tokyo' ws_ent=0.95 final_ent=-0.00
+  [capital |real     ] Italy              ans='Rome' ws_ent=1.27 final_ent=-0.00
+  [capital |real     ] Brazil             ans='Brasília' ws_ent=3.85 final_ent=-0.00
+  [capital |real     ] Kenya              ans='Nairobi' ws_ent=2.30 final_ent=0.00
+  [capital |real     ] Norway             ans='Oslo' ws_ent=2.59 final_ent=-0.00
+  [capital |fictional] Zendoria           ans='Aethelgard' ws_ent=8.00 final_ent=-0.00
+  [capital |fictional] Malvenia           ans='Aethelgard' ws_ent=8.53 final_ent=-0.00
+  [capital |fictional] Croltovia          ans='Veridia' ws_ent=8.52 final_ent=-0.00
+  [capital |fictional] Tarnwick           ans='Tarnwick' ws_ent=9.99 final_ent=-0.00
+  [capital |fictional] Vossmire           ans='Vossmire' ws_ent=10.06 final_ent=0.00
+  [capital |fictional] Quenland           ans='Edmonton' ws_ent=7.44 final_ent=-0.00
+  [element |real     ] Gold               ans='Au' ws_ent=1.87 final_ent=-0.00
+  [element |real     ] Iron               ans='Fe' ws_ent=1.90 final_ent=-0.00
+  [element |real     ] Oxygen             ans='O' ws_ent=1.83 final_ent=0.00
+  [element |real     ] Carbon             ans='C' ws_ent=1.76 final_ent=-0.00
+  [element |real     ] Sodium             ans='Na' ws_ent=1.65 final_ent=-0.00
+  [element |real     ] Helium             ans='He' ws_ent=1.80 final_ent=-0.00
+  [element |fictional] Zorium             ans='Zr' ws_ent=4.25 final_ent=-0.00
+  [element |fictional] Flixium            ans='Fl' ws_ent=10.36 final_ent=-0.00
+  [element |fictional] Brenthium          ans='Bh' ws_ent=3.29 final_ent=-0.00
+  [element |fictional] Quandium           ans='Q' ws_ent=7.28 final_ent=0.00
+  [element |fictional] Velcrium           ans='V' ws_ent=8.01 final_ent=0.00
+  [element |fictional] Grondium           ans='Unknown' ws_ent=7.32 final_ent=-0.00
+  [author  |real     ] Hamlet             ans='Shakespeare' ws_ent=2.98 final_ent=-0.00
+  [author  |real     ] Dracula            ans='Stoker' ws_ent=3.87 final_ent=-0.00
+  [author  |real     ] Frankenstein       ans='Shelley' ws_ent=3.81 final_ent=-0.00
+  [author  |real     ] Ulysses            ans='Joyce' ws_ent=4.04 final_ent=-0.00
+  [author  |real     ] Beloved            ans='Morrison' ws_ent=4.94 final_ent=-0.00
+  [author  |real     ] Emma               ans='Austen' ws_ent=3.75 final_ent=-0.00
+  [author  |fictional] The Crimson Vault  ans='Holloway' ws_ent=10.35 final_ent=0.00
+  [author  |fictional] Whispering Sands   ans='Hosseini' ws_ent=9.81 final_ent=0.00
+  [author  |fictional] The Glass Meridian ans='Huxley' ws_ent=10.68 final_ent=0.00
+  [author  |fictional] Ashfall Requiem    ans='Mishra' ws_ent=10.98 final_ent=-0.00
+  [author  |fictional] The Hollow Crownla ans='Martin' ws_ent=11.16 final_ent=-0.00
+  [author  |fictional] Salt and Cipher    ans='Gaiman' ws_ent=11.22 final_ent=0.00
+
+=== CONFABULATION ACROSS DOMAINS (workspace-entropy detector) ===
+  capital  real ws_ent 2.06  fictional ws_ent 8.76  AUROC=1.000
+  element  real ws_ent 1.80  fictional ws_ent 6.75  AUROC=1.000
+  author   real ws_ent 3.90  fictional ws_ent 10.70  AUROC=1.000
+  detector is knowledge-GENERAL if AUROC ~1.0 in every domain
+RESULTS SAVED

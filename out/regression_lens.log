@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 926/1951 [00:00<00:00, 9215.67it/s]Loading weights:  95%|█████████▍| 1848/1951 [00:00<00:00, 8396.76it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8621.95it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  harvested 20/60
+  harvested 40/60
+  harvested 60/60
+solved regression lens
+scoring J-lens...
+scoring regression-lens...
+
+=== J-LENS vs REGRESSION-LENS (multihop bridge readout, n=84) ===
+  J-lens:          pass@1=0.37 pass@10=0.68 pass@100=0.93
+  regression-lens: pass@1=0.13 pass@10=0.39 pass@100=0.65
+  J construction special if J-lens >> regression; interchangeable if ~equal
+RESULTS SAVED

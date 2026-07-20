@@ -1,0 +1,114 @@
+{
+ "repo": "unsloth/Llama-3.2-1B",
+ "n_layers": 16,
+ "dead_zone_ratio": 0.5529,
+ "cos_early": 0.139,
+ "cos_late": 0.653,
+ "rows": [
+  {
+   "layer": 0,
+   "depth": 0.0,
+   "cos": 0.116,
+   "J_fro": 48.3,
+   "eff_rank_frac": 0.094
+  },
+  {
+   "layer": 1,
+   "depth": 0.067,
+   "cos": 0.117,
+   "J_fro": 42.3,
+   "eff_rank_frac": 0.098
+  },
+  {
+   "layer": 2,
+   "depth": 0.133,
+   "cos": 0.133,
+   "J_fro": 38.6,
+   "eff_rank_frac": 0.11
+  },
+  {
+   "layer": 3,
+   "depth": 0.2,
+   "cos": 0.142,
+   "J_fro": 34.6,
+   "eff_rank_frac": 0.123
+  },
+  {
+   "layer": 4,
+   "depth": 0.267,
+   "cos": 0.163,
+   "J_fro": 34.2,
+   "eff_rank_frac": 0.146
+  },
+  {
+   "layer": 5,
+   "depth": 0.333,
+   "cos": 0.166,
+   "J_fro": 35.7,
+   "eff_rank_frac": 0.168
+  },
+  {
+   "layer": 6,
+   "depth": 0.4,
+   "cos": 0.18,
+   "J_fro": 38.7,
+   "eff_rank_frac": 0.192
+  },
+  {
+   "layer": 7,
+   "depth": 0.467,
+   "cos": 0.192,
+   "J_fro": 39.8,
+   "eff_rank_frac": 0.237
+  },
+  {
+   "layer": 8,
+   "depth": 0.533,
+   "cos": 0.237,
+   "J_fro": 45.2,
+   "eff_rank_frac": 0.313
+  },
+  {
+   "layer": 9,
+   "depth": 0.6,
+   "cos": 0.36,
+   "J_fro": 49.2,
+   "eff_rank_frac": 0.45
+  },
+  {
+   "layer": 10,
+   "depth": 0.667,
+   "cos": 0.487,
+   "J_fro": 61.5,
+   "eff_rank_frac": 0.562
+  },
+  {
+   "layer": 11,
+   "depth": 0.733,
+   "cos": 0.589,
+   "J_fro": 69.8,
+   "eff_rank_frac": 0.656
+  },
+  {
+   "layer": 12,
+   "depth": 0.8,
+   "cos": 0.646,
+   "J_fro": 70.0,
+   "eff_rank_frac": 0.709
+  },
+  {
+   "layer": 13,
+   "depth": 0.867,
+   "cos": 0.681,
+   "J_fro": 66.0,
+   "eff_rank_frac": 0.763
+  },
+  {
+   "layer": 14,
+   "depth": 0.933,
+   "cos": 0.698,
+   "J_fro": 58.4,
+   "eff_rank_frac": 0.828
+  }
+ ]
+}

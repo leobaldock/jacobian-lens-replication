@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  50%|████▉     | 968/1951 [00:00<00:00, 9616.23it/s]Loading weights:  99%|█████████▉| 1930/1951 [00:00<00:00, 8961.36it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9115.00it/s]
+progress 10/95
+progress 20/95
+progress 30/95
+progress 40/95
+progress 50/95
+progress 60/95
+progress 70/95
+progress 80/95
+progress 90/95
+
+=== rhyme-foil swap (n=74):
+  line changed:        33/74
+  ends with foil:      25/74
+  foil appears in line: 31/74
+  still ends original: 44/74
+
+=== nonrhyme-foil swap (n=95):
+  line changed:        40/95
+  ends with foil:      8/95
+  foil appears in line: 39/95
+  still ends original: 60/95
+RESULTS SAVED

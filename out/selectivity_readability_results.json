@@ -1,0 +1,50 @@
+[
+ {
+  "key": "fr1",
+  "category": "French",
+  "explicit_q": 1,
+  "automatic_q": 1
+ },
+ {
+  "key": "fr2",
+  "category": "French",
+  "explicit_q": 1,
+  "automatic_q": 1
+ },
+ {
+  "key": "de1",
+  "category": "German",
+  "explicit_q": 1,
+  "automatic_q": 1
+ },
+ {
+  "key": "de2",
+  "category": "German",
+  "explicit_q": 1,
+  "automatic_q": 1
+ },
+ {
+  "key": "es1",
+  "category": "Spanish",
+  "explicit_q": 1,
+  "automatic_q": 1
+ },
+ {
+  "key": "es2",
+  "category": "Spanish",
+  "explicit_q": 1,
+  "automatic_q": 1
+ },
+ {
+  "key": "it1",
+  "category": "Italian",
+  "explicit_q": 1,
+  "automatic_q": 1
+ },
+ {
+  "key": "it2",
+  "category": "Italian",
+  "explicit_q": 1,
+  "automatic_q": 1
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "capability": "sentiment",
+  "sep_noablate": 1.0,
+  "sep_ablated": 1.0,
+  "drop": 0.0
+ },
+ {
+  "capability": "grammatical_number",
+  "sep_noablate": 0.917,
+  "sep_ablated": 1.0,
+  "drop": -0.083
+ },
+ {
+  "capability": "formality",
+  "sep_noablate": 1.0,
+  "sep_ablated": 1.0,
+  "drop": 0.0
+ },
+ {
+  "control_bridge_readable_noablate": 0.767,
+  "control_bridge_readable_ablated": 0.3
+ }
+]

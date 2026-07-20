@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 818/1951 [00:00<00:00, 8168.07it/s]Loading weights:  84%|████████▍ | 1635/1951 [00:00<00:00, 6502.11it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 7066.54it/s]
+progress 40/90
+progress 60/90
+
+=== RANDOM-DIRECTION CONTROL (workspace band, s=2): pref_flip 3/70 (4.3%)
+RESULTS SAVED

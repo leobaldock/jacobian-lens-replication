@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  51%|█████▏    | 1002/1951 [00:00<00:00, 10017.10it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9593.60it/s] 
+  grief    target readable(rank<=10) 5/5  off-target median rank 282
+  joy      target readable(rank<=10) 5/5  off-target median rank 1474
+  fear     target readable(rank<=10) 5/5  off-target median rank 558
+  anger    target readable(rank<=10) 4/5  off-target median rank 46
+  love     target readable(rank<=10) 3/5  off-target median rank 338
+  disgust  target readable(rank<=10) 5/5  off-target median rank 439
+  pride    target readable(rank<=10) 2/5  off-target median rank 417
+  shame    target readable(rank<=10) 5/5  off-target median rank 501
+
+=== PARAPHRASE C5 (emotion word NOT in prompt) ===
+  target emotion readable (rank<=10): 34/40 (85%)
+  off-target emotions median rank: 439 (high = specific)
+  genuine conceptual loading if target enters despite paraphrase AND off-targets stay out
+RESULTS SAVED

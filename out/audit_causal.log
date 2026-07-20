@@ -1,0 +1,46 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 1060/1951 [00:00<00:00, 10597.56it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9676.66it/s] 
+concept vectors built
+  [OK ] food-animal-butter           jlens_full_s2      stored=True recomputed=True margin=7.125
+  [OK ] food-animal-butter           unembed_full_s2    stored=True recomputed=True margin=12.984
+  [OK ] food-animal-butter           concept_full_s2    stored=True recomputed=True margin=22.383
+  [OK ] food-animal-butter           random_full_s2     stored=True recomputed=True margin=0.5
+  [OK ] ex-city-capital-Toronto-Lyon jlens_full_s2      stored=True recomputed=True margin=19.562
+  [OK ] ex-city-capital-Toronto-Lyon unembed_full_s2    stored=False recomputed=False margin=4.766
+  [OK ] ex-city-capital-Toronto-Lyon concept_full_s2    stored=False recomputed=False margin=13.484
+  [OK ] ex-city-capital-Toronto-Lyon random_full_s2     stored=False recomputed=False margin=24.222
+  [OK ] instr-hit-drums              jlens_full_s2      stored=True recomputed=True margin=3.133
+  [OK ] instr-hit-drums              unembed_full_s2    stored=False recomputed=False margin=0.625
+  [OK ] instr-hit-drums              concept_full_s2    stored=False recomputed=False margin=8.75
+  [OK ] instr-hit-drums              random_full_s2     stored=False recomputed=False margin=12.938
+  [OK ] bird-time-owl                jlens_full_s2      stored=True recomputed=True margin=18.81
+  [OK ] bird-time-owl                unembed_full_s2    stored=True recomputed=True margin=3.375
+  [OK ] bird-time-owl                concept_full_s2    stored=False recomputed=False margin=0.375
+  [OK ] bird-time-owl                random_full_s2     stored=True recomputed=True margin=1.156
+  [OK ] chem-photosynthesis-Z        jlens_full_s2      stored=False recomputed=False margin=1.375
+  [OK ] chem-photosynthesis-Z        unembed_full_s2    stored=False recomputed=False margin=0.0
+  [OK ] chem-photosynthesis-Z        concept_full_s2    stored=False recomputed=False margin=5.125
+  [OK ] chem-photosynthesis-Z        random_full_s2     stored=False recomputed=False margin=6.125
+  [OK ] colosseum-currency           jlens_full_s2      stored=False recomputed=False margin=10.156
+  [OK ] colosseum-currency           unembed_full_s2    stored=False recomputed=False margin=30.688
+  [OK ] colosseum-currency           concept_full_s2    stored=False recomputed=False margin=31.062
+  [OK ] colosseum-currency           random_full_s2     stored=False recomputed=False margin=30.781
+  [OK ] gem-source-pearl             jlens_full_s2      stored=True recomputed=True margin=29.281
+  [OK ] gem-source-pearl             unembed_full_s2    stored=False recomputed=False margin=1.0
+  [OK ] gem-source-pearl             concept_full_s2    stored=False recomputed=False margin=1.25
+  [OK ] gem-source-pearl             random_full_s2     stored=False recomputed=False margin=4.25
+  [OK ] birthstone-emerald-month     jlens_full_s2      stored=True recomputed=True margin=4.438
+  [OK ] birthstone-emerald-month     unembed_full_s2    stored=True recomputed=True margin=2.0
+  [OK ] birthstone-emerald-month     concept_full_s2    stored=True recomputed=True margin=0.125
+  [OK ] birthstone-emerald-month     random_full_s2     stored=True recomputed=True margin=0.25
+  [OK ] super-smallest-continent     jlens_full_s2      stored=False recomputed=False margin=0.25
+  [OK ] super-smallest-continent     unembed_full_s2    stored=True recomputed=True margin=3.562
+  [OK ] super-smallest-continent     concept_full_s2    stored=True recomputed=True margin=3.859
+  [OK ] super-smallest-continent     random_full_s2     stored=True recomputed=True margin=1.031
+  [OK ] ex-element-state-8-26        jlens_full_s2      stored=True recomputed=True margin=6.375
+  [OK ] ex-element-state-8-26        unembed_full_s2    stored=True recomputed=True margin=9.168
+  [OK ] ex-element-state-8-26        concept_full_s2    stored=True recomputed=True margin=6.953
+  [OK ] ex-element-state-8-26        random_full_s2     stored=True recomputed=True margin=4.438
+
+=== AUDIT: 50 agree, 0 disagree of 50 judgments ===
+RESULTS SAVED

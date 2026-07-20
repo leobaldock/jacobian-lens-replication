@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 1039/1951 [00:00<00:00, 10379.00it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9708.83it/s] 
+  k=1: readable 100% of held (1.0/1 concepts, 6 trials)
+  k=2: readable 67% of held (1.3/2 concepts, 6 trials)
+  k=3: readable 40% of held (1.2/3 concepts, 5 trials)
+  k=4: readable 44% of held (1.8/4 concepts, 4 trials)
+  k=5: readable 20% of held (1.0/5 concepts, 3 trials)
+  k=6: readable 17% of held (1.0/6 concepts, 2 trials)
+
+  capacity = where #readable saturates / frac drops
+RESULTS SAVED

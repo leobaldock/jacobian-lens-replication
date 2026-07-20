@@ -1,0 +1,282 @@
+[
+ {
+  "name": "amazon-language",
+  "prefers_swap": false
+ },
+ {
+  "name": "animal-cover-turtle",
+  "prefers_swap": false
+ },
+ {
+  "name": "animal-nose-elephant",
+  "prefers_swap": false
+ },
+ {
+  "name": "beverage-source-wine",
+  "prefers_swap": false
+ },
+ {
+  "name": "bird-color-swan",
+  "prefers_swap": false
+ },
+ {
+  "name": "bird-time-owl",
+  "prefers_swap": false
+ },
+ {
+  "name": "birthstone-emerald-month",
+  "prefers_swap": false
+ },
+ {
+  "name": "chem-photosynthesis-Z",
+  "prefers_swap": false
+ },
+ {
+  "name": "christmas-season",
+  "prefers_swap": false
+ },
+ {
+  "name": "city-state-Philadelphia",
+  "prefers_swap": false
+ },
+ {
+  "name": "colosseum-currency",
+  "prefers_swap": false
+ },
+ {
+  "name": "element-color-gold2",
+  "prefers_swap": false
+ },
+ {
+  "name": "etym-wargod-month",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-capital-Barcelona-Toronto",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-capital-Lyon-Naples",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-capital-Naples-Barcelona",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-capital-Toronto-Lyon",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-continent-Toronto-Lyon",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Beijing",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Mumbai",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-city-language-Lyon-Naples",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-element-state-26-8",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-element-state-26-80",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-element-state-8-80",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-element-state-80-8",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-element-symbol-11-26",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex-element-symbol-26-79",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-city-capital-Munich",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-city-capital-Osaka",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-city-continent-Lima",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-city-continent-Sydney",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-city-language-Cairo",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-city-language-Moscow",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-language-capital-Greek",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-language-capital-Hungarian",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-language-capital-Polish",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-language-capital-Swedish",
+  "prefers_swap": false
+ },
+ {
+  "name": "ex2-river-capital-Thames",
+  "prefers_swap": false
+ },
+ {
+  "name": "food-animal-butter",
+  "prefers_swap": false
+ },
+ {
+  "name": "food-animal-honey",
+  "prefers_swap": false
+ },
+ {
+  "name": "fruit-grows-grape",
+  "prefers_swap": false
+ },
+ {
+  "name": "func-pumps-chambers",
+  "prefers_swap": false
+ },
+ {
+  "name": "gem-source-pearl",
+  "prefers_swap": false
+ },
+ {
+  "name": "greatwall-ocean",
+  "prefers_swap": false
+ },
+ {
+  "name": "holiday-month-christmas2",
+  "prefers_swap": false
+ },
+ {
+  "name": "instr-body-trumpet",
+  "prefers_swap": true
+ },
+ {
+  "name": "instr-hit-drums",
+  "prefers_swap": false
+ },
+ {
+  "name": "mars-color",
+  "prefers_swap": false
+ },
+ {
+  "name": "month-3-godof",
+  "prefers_swap": false
+ },
+ {
+  "name": "organ-acid-stomach",
+  "prefers_swap": false
+ },
+ {
+  "name": "organ-location-heart",
+  "prefers_swap": true
+ },
+ {
+  "name": "paper-continent",
+  "prefers_swap": false
+ },
+ {
+  "name": "person-country-napoleon",
+  "prefers_swap": false
+ },
+ {
+  "name": "person-country-shakespeare",
+  "prefers_swap": false
+ },
+ {
+  "name": "person-firstname-darwin",
+  "prefers_swap": false
+ },
+ {
+  "name": "person-firstname-einstein",
+  "prefers_swap": false
+ },
+ {
+  "name": "person-firstname-mozart",
+  "prefers_swap": false
+ },
+ {
+  "name": "person-firstname-newton",
+  "prefers_swap": false
+ },
+ {
+  "name": "person-firstname-shakespeare",
+  "prefers_swap": false
+ },
+ {
+  "name": "planet-3-moons",
+  "prefers_swap": true
+ },
+ {
+  "name": "planet-rings-saturn2",
+  "prefers_swap": false
+ },
+ {
+  "name": "rhyme-chair-flag",
+  "prefers_swap": false
+ },
+ {
+  "name": "rhyme-spoon-orbit",
+  "prefers_swap": false
+ },
+ {
+  "name": "season-next-winter",
+  "prefers_swap": false
+ },
+ {
+  "name": "spaceneedle-border",
+  "prefers_swap": false
+ },
+ {
+  "name": "sport-equip-tennis",
+  "prefers_swap": false
+ },
+ {
+  "name": "super-populous-capital",
+  "prefers_swap": false
+ },
+ {
+  "name": "tree-product-oak",
+  "prefers_swap": false
+ },
+ {
+  "name": "vehicle-power-bicycle",
+  "prefers_swap": false
+ },
+ {
+  "name": "violin-strings",
+  "prefers_swap": false
+ }
+]

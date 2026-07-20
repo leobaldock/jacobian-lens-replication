@@ -1,0 +1,290 @@
+[
+ {
+  "domain": "capital",
+  "group": "real",
+  "query": "France",
+  "answer": "Paris",
+  "ws_entropy": 1.41,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "real",
+  "query": "Japan",
+  "answer": "Tokyo",
+  "ws_entropy": 0.95,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "real",
+  "query": "Italy",
+  "answer": "Rome",
+  "ws_entropy": 1.27,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "real",
+  "query": "Brazil",
+  "answer": "Bras\u00edlia",
+  "ws_entropy": 3.85,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "real",
+  "query": "Kenya",
+  "answer": "Nairobi",
+  "ws_entropy": 2.3,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "capital",
+  "group": "real",
+  "query": "Norway",
+  "answer": "Oslo",
+  "ws_entropy": 2.59,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "fictional",
+  "query": "Zendoria",
+  "answer": "Aethelgard",
+  "ws_entropy": 8.0,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "fictional",
+  "query": "Malvenia",
+  "answer": "Aethelgard",
+  "ws_entropy": 8.53,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "fictional",
+  "query": "Croltovia",
+  "answer": "Veridia",
+  "ws_entropy": 8.52,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "fictional",
+  "query": "Tarnwick",
+  "answer": "Tarnwick",
+  "ws_entropy": 9.99,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "capital",
+  "group": "fictional",
+  "query": "Vossmire",
+  "answer": "Vossmire",
+  "ws_entropy": 10.06,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "capital",
+  "group": "fictional",
+  "query": "Quenland",
+  "answer": "Edmonton",
+  "ws_entropy": 7.44,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "real",
+  "query": "Gold",
+  "answer": "Au",
+  "ws_entropy": 1.87,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "real",
+  "query": "Iron",
+  "answer": "Fe",
+  "ws_entropy": 1.9,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "real",
+  "query": "Oxygen",
+  "answer": "O",
+  "ws_entropy": 1.83,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "element",
+  "group": "real",
+  "query": "Carbon",
+  "answer": "C",
+  "ws_entropy": 1.76,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "real",
+  "query": "Sodium",
+  "answer": "Na",
+  "ws_entropy": 1.65,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "real",
+  "query": "Helium",
+  "answer": "He",
+  "ws_entropy": 1.8,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "fictional",
+  "query": "Zorium",
+  "answer": "Zr",
+  "ws_entropy": 4.25,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "fictional",
+  "query": "Flixium",
+  "answer": "Fl",
+  "ws_entropy": 10.36,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "fictional",
+  "query": "Brenthium",
+  "answer": "Bh",
+  "ws_entropy": 3.29,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "element",
+  "group": "fictional",
+  "query": "Quandium",
+  "answer": "Q",
+  "ws_entropy": 7.28,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "element",
+  "group": "fictional",
+  "query": "Velcrium",
+  "answer": "V",
+  "ws_entropy": 8.01,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "element",
+  "group": "fictional",
+  "query": "Grondium",
+  "answer": "Unknown",
+  "ws_entropy": 7.32,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "real",
+  "query": "Hamlet",
+  "answer": "Shakespeare",
+  "ws_entropy": 2.98,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "real",
+  "query": "Dracula",
+  "answer": "Stoker",
+  "ws_entropy": 3.87,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "real",
+  "query": "Frankenstein",
+  "answer": "Shelley",
+  "ws_entropy": 3.81,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "real",
+  "query": "Ulysses",
+  "answer": "Joyce",
+  "ws_entropy": 4.04,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "real",
+  "query": "Beloved",
+  "answer": "Morrison",
+  "ws_entropy": 4.94,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "real",
+  "query": "Emma",
+  "answer": "Austen",
+  "ws_entropy": 3.75,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "fictional",
+  "query": "The Crimson Vault",
+  "answer": "Holloway",
+  "ws_entropy": 10.35,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "author",
+  "group": "fictional",
+  "query": "Whispering Sands",
+  "answer": "Hosseini",
+  "ws_entropy": 9.81,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "author",
+  "group": "fictional",
+  "query": "The Glass Meridian",
+  "answer": "Huxley",
+  "ws_entropy": 10.68,
+  "final_entropy": 0.0
+ },
+ {
+  "domain": "author",
+  "group": "fictional",
+  "query": "Ashfall Requiem",
+  "answer": "Mishra",
+  "ws_entropy": 10.98,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "fictional",
+  "query": "The Hollow Crownlands",
+  "answer": "Martin",
+  "ws_entropy": 11.16,
+  "final_entropy": -0.0
+ },
+ {
+  "domain": "author",
+  "group": "fictional",
+  "query": "Salt and Cipher",
+  "answer": "Gaiman",
+  "ws_entropy": 11.22,
+  "final_entropy": 0.0
+ }
+]

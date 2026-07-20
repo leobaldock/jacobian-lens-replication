@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 952/1951 [00:00<00:00, 9444.26it/s]Loading weights:  97%|█████████▋| 1897/1951 [00:00<00:00, 8808.24it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8965.50it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+62 content-noun tokens
+=== ABLATION v2 (concept vs principal vs random) ===
+  baseline                   multihop logP=-8.816  clean NLL=5.716
+  concept L18-28 k=16        multihop logP=-12.668  clean NLL=9.001
+  principal L18-28 k=16      multihop logP=-11.517  clean NLL=9.515
+  random L18-28 k=16         multihop logP=-8.921  clean NLL=6.729
+  concept L18-28 k=48        multihop logP=-12.735  clean NLL=10.573
+  principal L18-28 k=48      multihop logP=-14.289  clean NLL=11.328
+  random L18-28 k=48         multihop logP=-11.988  clean NLL=12.153
+
+  damage ratios (Δmultihop / Δfluency; higher=more reasoning-selective):
+    concept L18-28 k=16        Δmh=+3.85 Δflu=+3.28 ratio=1.17
+    principal L18-28 k=16      Δmh=+2.70 Δflu=+3.80 ratio=0.71
+    random L18-28 k=16         Δmh=+0.10 Δflu=+1.01 ratio=0.10
+    concept L18-28 k=48        Δmh=+3.92 Δflu=+4.86 ratio=0.81
+    principal L18-28 k=48      Δmh=+5.47 Δflu=+5.61 ratio=0.98
+    random L18-28 k=48         Δmh=+3.17 Δflu=+6.44 ratio=0.49
+RESULTS SAVED

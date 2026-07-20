@@ -1,0 +1,632 @@
+[
+ {
+  "name": "amazon-language",
+  "bridge": "Brazil",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "animal-cover-turtle",
+  "bridge": "turtle",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "animal-legs-buffalo2",
+  "bridge": "buffalo",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "animal-nose-elephant",
+  "bridge": "elephant",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "atomic-80-state",
+  "bridge": "mercury",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "basketball-players",
+  "bridge": "basketball",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "beverage-source-wine",
+  "bridge": "wine",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "bird-color-swan",
+  "bridge": "swan",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "bird-country-eagle",
+  "bridge": "eagle",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "bird-time-owl",
+  "bridge": "owl",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "birthstone-emerald-month",
+  "bridge": "May",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "chem-atmosphere-Z",
+  "bridge": "nitrogen",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "chem-bones-Z",
+  "bridge": "calcium",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "chem-organic-Z",
+  "bridge": "carbon",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "chem-photosynthesis-Z",
+  "bridge": "oxygen",
+  "bridge_pct": 1.0,
+  "control_pct": 0.0,
+  "bridge_active": true
+ },
+ {
+  "name": "christmas-season",
+  "bridge": "Christmas",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "city-state-Philadelphia",
+  "bridge": "Philadelphia",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "colosseum-currency",
+  "bridge": "Italy",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "element-color-gold2",
+  "bridge": "gold",
+  "bridge_pct": 1.0,
+  "control_pct": 0.0,
+  "bridge_active": true
+ },
+ {
+  "name": "etym-frigg-position",
+  "bridge": "Friday",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "etym-saturn-position",
+  "bridge": "Saturn",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "etym-wargod-month",
+  "bridge": "March",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-capital-Barcelona-Toronto",
+  "bridge": "Spain",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-capital-Lyon-Naples",
+  "bridge": "France",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-capital-Naples-Barcelona",
+  "bridge": "Italy",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-capital-Toronto-Lyon",
+  "bridge": "Canada",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-continent-Toronto-Lyon",
+  "bridge": "Canada",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Beijing",
+  "bridge": "Canada",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Mumbai",
+  "bridge": "Canada",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-city-language-Lyon-Naples",
+  "bridge": "France",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-element-state-26-8",
+  "bridge": "iron",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-element-state-26-80",
+  "bridge": "iron",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-element-state-8-26",
+  "bridge": "oxygen",
+  "bridge_pct": 1.0,
+  "control_pct": 0.0,
+  "bridge_active": true
+ },
+ {
+  "name": "ex-element-state-8-80",
+  "bridge": "oxygen",
+  "bridge_pct": 1.0,
+  "control_pct": 0.0,
+  "bridge_active": true
+ },
+ {
+  "name": "ex-element-state-80-8",
+  "bridge": "mercury",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-element-symbol-11-26",
+  "bridge": "sodium",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-element-symbol-26-79",
+  "bridge": "iron",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex-planet-color-third-fourth",
+  "bridge": "Earth",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-city-capital-Munich",
+  "bridge": "Germany",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-city-capital-Osaka",
+  "bridge": "Japan",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-city-continent-Lima",
+  "bridge": "Peru",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-city-continent-Sydney",
+  "bridge": "Australia",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-city-language-Cairo",
+  "bridge": "Egypt",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-city-language-Moscow",
+  "bridge": "Russia",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-language-capital-Greek",
+  "bridge": "Greece",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-language-capital-Hungarian",
+  "bridge": "Hungary",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-language-capital-Polish",
+  "bridge": "Poland",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-language-capital-Swedish",
+  "bridge": "Sweden",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "ex2-river-capital-Thames",
+  "bridge": "England",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "food-animal-butter",
+  "bridge": "butter",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "food-animal-honey",
+  "bridge": "honey",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "fruit-grows-grape",
+  "bridge": "grape",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "func-filters-count",
+  "bridge": "kidney",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "func-pumps-chambers",
+  "bridge": "heart",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "gem-color-ruby",
+  "bridge": "ruby",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "gem-source-pearl",
+  "bridge": "pearl",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "greatwall-ocean",
+  "bridge": "China",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "holiday-month-christmas2",
+  "bridge": "Christmas",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "instr-body-trumpet",
+  "bridge": "trumpet",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "instr-hit-drums",
+  "bridge": "drums",
+  "bridge_pct": 0.0,
+  "control_pct": 0.05,
+  "bridge_active": false
+ },
+ {
+  "name": "mars-color",
+  "bridge": "Mars",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "month-3-godof",
+  "bridge": "Mars",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "organ-acid-stomach",
+  "bridge": "stomach",
+  "bridge_pct": 0.0,
+  "control_pct": 0.05,
+  "bridge_active": false
+ },
+ {
+  "name": "organ-count-kidney2",
+  "bridge": "kidney",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "organ-location-brain",
+  "bridge": "brain",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "organ-location-heart",
+  "bridge": "heart",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "osu-rival-mascot",
+  "bridge": "Michigan",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "paper-continent",
+  "bridge": "China",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-century-lincoln",
+  "bridge": "Lincoln",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-country-napoleon",
+  "bridge": "Napoleon",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-country-shakespeare",
+  "bridge": "Shakespeare",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-firstname-darwin",
+  "bridge": "Darwin",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-firstname-einstein",
+  "bridge": "Einstein",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-firstname-mozart",
+  "bridge": "Mozart",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-firstname-newton",
+  "bridge": "Newton",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "person-firstname-shakespeare",
+  "bridge": "Shakespeare",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "planet-3-moons",
+  "bridge": "Earth",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "planet-rings-saturn2",
+  "bridge": "Saturn",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "rhyme-chair-flag",
+  "bridge": "bear",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "rhyme-rain-neighbor",
+  "bridge": "Spain",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "rhyme-spoon-orbit",
+  "bridge": "moon",
+  "bridge_pct": 0.0,
+  "control_pct": 0.05,
+  "bridge_active": false
+ },
+ {
+  "name": "season-next-winter",
+  "bridge": "winter",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "spaceneedle-border",
+  "bridge": "Seattle",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "spider-legs",
+  "bridge": "spider",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "sport-equip-tennis",
+  "bridge": "tennis",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "super-populous-capital",
+  "bridge": "China",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "super-smallest-continent",
+  "bridge": "Vatican",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "tree-product-oak",
+  "bridge": "oak",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "vehicle-power-bicycle",
+  "bridge": "bicycle",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ },
+ {
+  "name": "violin-strings",
+  "bridge": "violin",
+  "bridge_pct": 0.0,
+  "control_pct": 0.0,
+  "bridge_active": false
+ }
+]

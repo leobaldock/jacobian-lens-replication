@@ -1,0 +1,9 @@
+./dl_lenses.sh: line 3: declare: -A: invalid option
+declare: usage: declare [-afFirtx] [-p] [name[=value] ...]
+DONE q08 /Users/leo/.cache/huggingface/hub/models--neuronpedia--jacobian-lens/snapshots/16a01f309fcec900fdcec3f4cd5b64f3d00e4d5a/qwen3-8b/jlens/Salesforce-wikitext/Qwen3-8B_jacobian_lens.pt
+q08 COMPLETE
+DONE q17 /Users/leo/.cache/huggingface/hub/models--neuronpedia--jacobian-lens/snapshots/16a01f309fcec900fdcec3f4cd5b64f3d00e4d5a/qwen3-8b/jlens/Salesforce-wikitext/Qwen3-8B_jacobian_lens.pt
+q17 COMPLETE
+DONE q8 /Users/leo/.cache/huggingface/hub/models--neuronpedia--jacobian-lens/snapshots/16a01f309fcec900fdcec3f4cd5b64f3d00e4d5a/qwen3-8b/jlens/Salesforce-wikitext/Qwen3-8B_jacobian_lens.pt
+q8 COMPLETE
+ALL LENSES DONE

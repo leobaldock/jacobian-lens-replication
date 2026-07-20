@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  51%|█████▏    | 1003/1951 [00:00<00:00, 9979.78it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9565.78it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+baseline multihop logP=-8.77; total band activation variance=17141
+  concept  Δmultihop=+4.10  var_removed=204 (1.2%)  damage/1000var=20.101
+  actPC    Δmultihop=+3.71  var_removed=6391 (37.3%)  damage/1000var=0.581
+  random   Δmultihop=-0.00  var_removed=175 (1.0%)  damage/1000var=-0.009
+
+  concept-specific if concept has highest damage/var (esp. vs actPC which removes MOST var)
+RESULTS SAVED

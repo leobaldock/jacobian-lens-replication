@@ -1,0 +1,7 @@
+waiting for 5c to finish...
+=== 5c done; rerunning full Qwen-8B ignition ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 6239.15it/s]
+8B: Qwen/Qwen3-8B nL=36 late-band>=L25
+/Users/leo/.pyenv/versions/3.12.10/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

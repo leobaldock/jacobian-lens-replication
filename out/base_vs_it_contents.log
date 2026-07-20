@@ -1,0 +1,14 @@
+=== BASE Gemma ===
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 1007/1951 [00:00<00:00, 10068.81it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9731.08it/s] 
+  [base] paraphrase-modulate readable: 3/40 (8%)  control: 0/8  off-target median rank: 1215
+  [base] steering: jlens 25/30 (83%)  random null 9/30 (30%)
+=== IT Gemma ===
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  50%|█████     | 978/1951 [00:00<00:00, 9739.19it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10006.26it/s]
+  [it] paraphrase-modulate readable: 20/40 (50%)  control: 0/8  off-target median rank: 771
+  [it] steering: jlens 25/30 (83%)  random null 3/30 (10%)
+
+=== BASE vs IT CONTENTS (matched plain-text format) ===
+  base  emotion-load 3/40 (ctrl 0/8, off-med 1215)  steer 25/30 (null 9/30)
+  it    emotion-load 20/40 (ctrl 0/8, off-med 771)  steer 25/30 (null 3/30)
+  [reference: IT-with-chat-template: emotion 85% (E32), steering 84% (E14)]
+RESULTS SAVED

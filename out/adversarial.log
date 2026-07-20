@@ -1,0 +1,90 @@
+### F1: logit-lens baseline
+[lens-eval-association] 20/102
+[lens-eval-association] 40/102
+[lens-eval-association] 60/102
+[lens-eval-association] 80/102
+[lens-eval-association] 100/102
+[lens-eval-association] pass@1 = 0.000
+[lens-eval-association] pass@10 = 0.000
+[lens-eval-association] pass@100 = 0.078
+[lens-eval-multihop] 20/93
+[lens-eval-multihop] 40/93
+[lens-eval-multihop] 60/93
+[lens-eval-multihop] 80/93
+[lens-eval-multihop] pass@1 = 0.405
+[lens-eval-multihop] pass@10 = 0.601
+[lens-eval-multihop] pass@100 = 0.851
+[lens-eval-multilingual] 20/107
+[lens-eval-multilingual] 40/107
+[lens-eval-multilingual] 60/107
+[lens-eval-multilingual] 80/107
+[lens-eval-multilingual] 100/107
+[lens-eval-multilingual] pass@1 = 0.269
+[lens-eval-multilingual] pass@10 = 0.371
+[lens-eval-multilingual] pass@100 = 0.554
+[lens-eval-order-ops] 20/55
+[lens-eval-order-ops] 40/55
+[lens-eval-order-ops] pass@1 = 0.209
+[lens-eval-order-ops] pass@10 = 0.427
+[lens-eval-order-ops] pass@100 = 0.600
+[lens-eval-poetry] 20/98
+[lens-eval-poetry] 40/98
+[lens-eval-poetry] 60/98
+[lens-eval-poetry] 80/98
+[lens-eval-poetry] pass@1 = 0.041
+[lens-eval-poetry] pass@10 = 0.112
+[lens-eval-poetry] pass@100 = 0.224
+[lens-eval-typo] 20/96
+[lens-eval-typo] 40/96
+[lens-eval-typo] 60/96
+[lens-eval-typo] 80/96
+[lens-eval-typo] pass@1 = 0.052
+[lens-eval-typo] pass@10 = 0.292
+[lens-eval-typo] pass@100 = 0.719
+RESULTS SAVED to out/lens_eval_results_logitlens.json
+### F1 EXIT: 0
+### F3: error dissociation
+[A multihop-eval] 10/93
+[A multihop-eval] 20/93
+[A multihop-eval] 30/93
+[A multihop-eval] 40/93
+[A multihop-eval] 50/93
+[A multihop-eval] 60/93
+[A multihop-eval] 70/93
+[A multihop-eval] 80/93
+[A multihop-eval] 90/93
+[B probe-swap] 20/90
+[B probe-swap] 40/90
+[B probe-swap] 60/90
+[B probe-swap] 80/90
+
+=== A. multihop eval (greedy-correct grading):
+  model correct: 12/93
+  bridge readable (rank<=10, any layer) | correct: 12/12 (100%)
+  bridge readable (rank<=10, any layer) | wrong:   65/72 (90%)
+  on wrong items, band rank bridge < wrong-output: 35/72
+
+=== B. probe-swap set (preference grading):
+  model prefers answer: 73/87
+  bridge readable | prefers:      66/73 (90%)
+  bridge readable | dispreferred: 13/14 (93%)
+RESULTS SAVED
+### F3 EXIT: 0
+### F2: alternative steering directions
+computing concept vectors for 68 words...
+  concept vectors 30/68
+  concept vectors 60/68
+progress 10/90
+progress 30/90
+progress 40/90
+progress 50/90
+progress 60/90
+progress 70/90
+progress 90/90
+
+=== ALT-DIRECTION SWAPS (band L18-28, s=2, n=70; refs: J-lens 61.4%, random 4.3%)
+  unembed: pref_flip 31/70 (44.3%)
+  concept: pref_flip 10/70 (14.3%)
+RESULTS SAVED
+### F2 EXIT: 0
+### ALL DONE

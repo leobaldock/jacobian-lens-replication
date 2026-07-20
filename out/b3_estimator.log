@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 1031/1951 [00:00<00:00, 10271.07it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10588.24it/s]
+  prompt 1/5 done (seq=128)
+  prompt 2/5 done (seq=128)
+  prompt 3/5 done (seq=128)
+  prompt 4/5 done (seq=128)
+  prompt 5/5 done (seq=128)
+
+=== B3 ESTIMATOR CHECK ===
+layer  fitted||J||  probe-summed  probe-perpos
+    8        61.86        351.53         241.9
+   12       272.52       1213.99         691.0
+   16         0.95          4.23         20.49
+   20         4.53          17.0         39.95
+   24         2.27         10.49         21.13
+   28         3.99         16.83         20.33
+  mid/max ratio: summed=0.0035 per-position=0.0297
+  verdict: DEAD ZONE STANDS (per-position also collapses mid-band)
+RESULTS SAVED

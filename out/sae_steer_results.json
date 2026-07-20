@@ -1,0 +1,422 @@
+[
+ {
+  "name": "amazon-language",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "animal-cover-turtle",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "animal-nose-elephant",
+  "sae_flip": true,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "beverage-source-wine",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "bird-color-swan",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "bird-time-owl",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "birthstone-emerald-month",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "chem-photosynthesis-Z",
+  "sae_flip": true,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "christmas-season",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "city-state-Philadelphia",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "colosseum-currency",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "element-color-gold2",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "etym-wargod-month",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "ex-city-capital-Barcelona-Toronto",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex-city-capital-Lyon-Naples",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "ex-city-capital-Naples-Barcelona",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "ex-city-capital-Toronto-Lyon",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "ex-city-continent-Toronto-Lyon",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Beijing",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Mumbai",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "ex-city-language-Lyon-Naples",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "ex-element-state-26-8",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "ex-element-state-26-80",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "ex-element-state-8-80",
+  "sae_flip": true,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "ex-element-state-80-8",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "ex-element-symbol-11-26",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "ex-element-symbol-26-79",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "ex2-city-capital-Munich",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "ex2-city-capital-Osaka",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-city-continent-Lima",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-city-continent-Sydney",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-city-language-Cairo",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-city-language-Moscow",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-language-capital-Greek",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-language-capital-Hungarian",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-language-capital-Polish",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-language-capital-Swedish",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "ex2-river-capital-Thames",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "food-animal-butter",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "food-animal-honey",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "fruit-grows-grape",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "func-pumps-chambers",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "gem-source-pearl",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "greatwall-ocean",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "holiday-month-christmas2",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "instr-body-trumpet",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "instr-hit-drums",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "mars-color",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "month-3-godof",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "organ-acid-stomach",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "organ-location-heart",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "paper-continent",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "person-country-napoleon",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "person-country-shakespeare",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "person-firstname-darwin",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "person-firstname-einstein",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "person-firstname-mozart",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "person-firstname-newton",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "person-firstname-shakespeare",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "planet-3-moons",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "planet-rings-saturn2",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "rhyme-chair-flag",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "rhyme-spoon-orbit",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "season-next-winter",
+  "sae_flip": true,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "spaceneedle-border",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "sport-equip-tennis",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": true
+ },
+ {
+  "name": "super-populous-capital",
+  "sae_flip": true,
+  "jl_flip": true,
+  "un_flip": true
+ },
+ {
+  "name": "tree-product-oak",
+  "sae_flip": false,
+  "jl_flip": true,
+  "un_flip": false
+ },
+ {
+  "name": "vehicle-power-bicycle",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ },
+ {
+  "name": "violin-strings",
+  "sae_flip": false,
+  "jl_flip": false,
+  "un_flip": false
+ }
+]

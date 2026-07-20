@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  51%|█████     | 993/1951 [00:00<00:00, 9912.47it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9285.35it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+=== WHITE-BEAR (n=50 emotion x carrier) emotion rank-1 in band ===
+  concentrate-on   26/50 (52%)
+  do-NOT-think     0/50 (0%)
+  plain-copy       0/50 (0%)
+  ironic-process predicted: neg between ctl and pos.
+RESULTS SAVED

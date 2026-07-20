@@ -1,0 +1,274 @@
+[
+ {
+  "layer": 0,
+  "depth": 0.0,
+  "A_jlens_concept": 0.994,
+  "B_held_emotion": 0.012,
+  "C_sentiment": 0.01,
+  "D_random": 0.081
+ },
+ {
+  "layer": 1,
+  "depth": 0.03,
+  "A_jlens_concept": 0.993,
+  "B_held_emotion": 0.007,
+  "C_sentiment": 0.006,
+  "D_random": 0.081
+ },
+ {
+  "layer": 2,
+  "depth": 0.06,
+  "A_jlens_concept": 0.993,
+  "B_held_emotion": 0.003,
+  "C_sentiment": 0.003,
+  "D_random": 0.083
+ },
+ {
+  "layer": 3,
+  "depth": 0.09,
+  "A_jlens_concept": 0.98,
+  "B_held_emotion": 0.004,
+  "C_sentiment": 0.005,
+  "D_random": 0.081
+ },
+ {
+  "layer": 4,
+  "depth": 0.12,
+  "A_jlens_concept": 0.963,
+  "B_held_emotion": 0.003,
+  "C_sentiment": 0.006,
+  "D_random": 0.076
+ },
+ {
+  "layer": 5,
+  "depth": 0.15,
+  "A_jlens_concept": 0.961,
+  "B_held_emotion": 0.001,
+  "C_sentiment": 0.004,
+  "D_random": 0.075
+ },
+ {
+  "layer": 6,
+  "depth": 0.18,
+  "A_jlens_concept": 0.97,
+  "B_held_emotion": 0.001,
+  "C_sentiment": 0.002,
+  "D_random": 0.076
+ },
+ {
+  "layer": 7,
+  "depth": 0.21,
+  "A_jlens_concept": 0.971,
+  "B_held_emotion": 0.002,
+  "C_sentiment": 0.002,
+  "D_random": 0.072
+ },
+ {
+  "layer": 8,
+  "depth": 0.24,
+  "A_jlens_concept": 0.97,
+  "B_held_emotion": 0.001,
+  "C_sentiment": 0.001,
+  "D_random": 0.074
+ },
+ {
+  "layer": 9,
+  "depth": 0.27,
+  "A_jlens_concept": 0.983,
+  "B_held_emotion": 0.0,
+  "C_sentiment": 0.001,
+  "D_random": 0.076
+ },
+ {
+  "layer": 10,
+  "depth": 0.3,
+  "A_jlens_concept": 0.979,
+  "B_held_emotion": 0.0,
+  "C_sentiment": 0.001,
+  "D_random": 0.074
+ },
+ {
+  "layer": 11,
+  "depth": 0.33,
+  "A_jlens_concept": 0.975,
+  "B_held_emotion": 0.0,
+  "C_sentiment": 0.002,
+  "D_random": 0.076
+ },
+ {
+  "layer": 12,
+  "depth": 0.36,
+  "A_jlens_concept": 0.985,
+  "B_held_emotion": 0.001,
+  "C_sentiment": 0.001,
+  "D_random": 0.076
+ },
+ {
+  "layer": 13,
+  "depth": 0.39,
+  "A_jlens_concept": 0.967,
+  "B_held_emotion": 0.055,
+  "C_sentiment": 0.043,
+  "D_random": 0.077
+ },
+ {
+  "layer": 14,
+  "depth": 0.42,
+  "A_jlens_concept": 0.998,
+  "B_held_emotion": 0.09,
+  "C_sentiment": 0.063,
+  "D_random": 0.071
+ },
+ {
+  "layer": 15,
+  "depth": 0.45,
+  "A_jlens_concept": 0.996,
+  "B_held_emotion": 0.112,
+  "C_sentiment": 0.086,
+  "D_random": 0.077
+ },
+ {
+  "layer": 16,
+  "depth": 0.48,
+  "A_jlens_concept": 0.993,
+  "B_held_emotion": 0.107,
+  "C_sentiment": 0.087,
+  "D_random": 0.079
+ },
+ {
+  "layer": 17,
+  "depth": 0.52,
+  "A_jlens_concept": 0.995,
+  "B_held_emotion": 0.077,
+  "C_sentiment": 0.063,
+  "D_random": 0.079
+ },
+ {
+  "layer": 18,
+  "depth": 0.55,
+  "A_jlens_concept": 0.995,
+  "B_held_emotion": 0.061,
+  "C_sentiment": 0.048,
+  "D_random": 0.079
+ },
+ {
+  "layer": 19,
+  "depth": 0.58,
+  "A_jlens_concept": 0.996,
+  "B_held_emotion": 0.042,
+  "C_sentiment": 0.032,
+  "D_random": 0.078
+ },
+ {
+  "layer": 20,
+  "depth": 0.61,
+  "A_jlens_concept": 0.996,
+  "B_held_emotion": 0.03,
+  "C_sentiment": 0.019,
+  "D_random": 0.075
+ },
+ {
+  "layer": 21,
+  "depth": 0.64,
+  "A_jlens_concept": 0.996,
+  "B_held_emotion": 0.025,
+  "C_sentiment": 0.017,
+  "D_random": 0.076
+ },
+ {
+  "layer": 22,
+  "depth": 0.67,
+  "A_jlens_concept": 0.996,
+  "B_held_emotion": 0.021,
+  "C_sentiment": 0.017,
+  "D_random": 0.076
+ },
+ {
+  "layer": 23,
+  "depth": 0.7,
+  "A_jlens_concept": 0.98,
+  "B_held_emotion": 0.038,
+  "C_sentiment": 0.032,
+  "D_random": 0.081
+ },
+ {
+  "layer": 24,
+  "depth": 0.73,
+  "A_jlens_concept": 0.937,
+  "B_held_emotion": 0.223,
+  "C_sentiment": 0.107,
+  "D_random": 0.078
+ },
+ {
+  "layer": 25,
+  "depth": 0.76,
+  "A_jlens_concept": 0.901,
+  "B_held_emotion": 0.266,
+  "C_sentiment": 0.123,
+  "D_random": 0.076
+ },
+ {
+  "layer": 26,
+  "depth": 0.79,
+  "A_jlens_concept": 0.871,
+  "B_held_emotion": 0.251,
+  "C_sentiment": 0.114,
+  "D_random": 0.076
+ },
+ {
+  "layer": 27,
+  "depth": 0.82,
+  "A_jlens_concept": 0.873,
+  "B_held_emotion": 0.187,
+  "C_sentiment": 0.093,
+  "D_random": 0.077
+ },
+ {
+  "layer": 28,
+  "depth": 0.85,
+  "A_jlens_concept": 0.843,
+  "B_held_emotion": 0.148,
+  "C_sentiment": 0.093,
+  "D_random": 0.079
+ },
+ {
+  "layer": 29,
+  "depth": 0.88,
+  "A_jlens_concept": 0.818,
+  "B_held_emotion": 0.153,
+  "C_sentiment": 0.09,
+  "D_random": 0.08
+ },
+ {
+  "layer": 30,
+  "depth": 0.91,
+  "A_jlens_concept": 0.805,
+  "B_held_emotion": 0.128,
+  "C_sentiment": 0.087,
+  "D_random": 0.08
+ },
+ {
+  "layer": 31,
+  "depth": 0.94,
+  "A_jlens_concept": 0.799,
+  "B_held_emotion": 0.118,
+  "C_sentiment": 0.087,
+  "D_random": 0.079
+ },
+ {
+  "layer": 32,
+  "depth": 0.97,
+  "A_jlens_concept": 0.795,
+  "B_held_emotion": 0.103,
+  "C_sentiment": 0.077,
+  "D_random": 0.076
+ },
+ {
+  "layer": 33,
+  "depth": 1.0,
+  "A_jlens_concept": 0.77,
+  "B_held_emotion": 0.1,
+  "C_sentiment": 0.074,
+  "D_random": 0.078
+ }
+]

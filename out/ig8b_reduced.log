@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 4953.01it/s]
+8B: Qwen/Qwen3-8B nL=36 late-band>=L25
+REDUCED mode: 8 pairs x 4 carriers
+  country:France/Germany late_width=0.10000000000000003 (n_layers=10)
+  country:Germany/Spain late_width=0.04999999999999993 (n_layers=10)
+  country:Spain/Italy late_width=0.09999999999999987 (n_layers=10)
+  country:Italy/Japan late_width=0.10000000000000003 (n_layers=10)
+  idiom:bread/butter late_width=0.06666666666666665 (n_layers=9)
+  idiom:salt/pepper late_width=0.04999999999999993 (n_layers=9)
+  scrambled:bread/chips late_width=0.04999999999999993 (n_layers=10)
+  scrambled:salt/thread late_width=0.06666666666666665 (n_layers=9)
+
+=== IGNITION 8B: coherent late-band 25-75%% width = 0.078 (n=6 pairs); scrambled = 0.058 (n=2) ===
+(width ~0.5 = gradual/linear; <0.25 = sharp step/ignition)
+RESULTS SAVED

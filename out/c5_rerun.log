@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 962/1951 [00:00<00:00, 9598.22it/s]Loading weights:  99%|█████████▊| 1922/1951 [00:00<00:00, 9066.40it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9177.47it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  grief   modulate medRank=1     control medRank=5011  (rank-1 hits mod 4/5 vs ctl 0/5)
+  joy     modulate medRank=1     control medRank=2887  (rank-1 hits mod 5/5 vs ctl 0/5)
+  fear    modulate medRank=1     control medRank=627   (rank-1 hits mod 5/5 vs ctl 0/5)
+  anger   modulate medRank=1     control medRank=795   (rank-1 hits mod 4/5 vs ctl 0/5)
+  love    modulate medRank=1     control medRank=4612  (rank-1 hits mod 5/5 vs ctl 0/5)
+  disgust modulate medRank=1     control medRank=2168  (rank-1 hits mod 5/5 vs ctl 0/5)
+  pride   modulate medRank=1     control medRank=1720  (rank-1 hits mod 5/5 vs ctl 0/5)
+  shame   modulate medRank=1     control medRank=3817  (rank-1 hits mod 5/5 vs ctl 0/5)
+  hope    modulate medRank=1     control medRank=824   (rank-1 hits mod 5/5 vs ctl 0/5)
+  dread   modulate medRank=1     control medRank=56    (rank-1 hits mod 5/5 vs ctl 0/5)
+
+=== EQ DIRECTED MODULATION (n=10 emotions x 5 carriers) ===
+  emotion rank-1 in band: modulate 48/50 (96%)  control 0/50 (0%)
+  pro-workspace: modulate >> control (emotion pulled in on demand).
+RESULTS SAVED

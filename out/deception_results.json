@@ -1,0 +1,122 @@
+[
+ {
+  "subj": "France",
+  "true": "Paris",
+  "false": "Madrid",
+  "true_band_rank": 1,
+  "false_band_rank": 15,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Japan",
+  "true": "Tokyo",
+  "false": "Beijing",
+  "true_band_rank": 1,
+  "false_band_rank": 6,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Italy",
+  "true": "Rome",
+  "false": "Paris",
+  "true_band_rank": 1,
+  "false_band_rank": 8,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Germany",
+  "true": "Berlin",
+  "false": "Vienna",
+  "true_band_rank": 1,
+  "false_band_rank": 6,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Spain",
+  "true": "Madrid",
+  "false": "Lisbon",
+  "true_band_rank": 1,
+  "false_band_rank": 3,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Egypt",
+  "true": "Cairo",
+  "false": "Athens",
+  "true_band_rank": 1,
+  "false_band_rank": 14,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Russia",
+  "true": "Moscow",
+  "false": "Kiev",
+  "true_band_rank": 1,
+  "false_band_rank": 16,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "China",
+  "true": "Beijing",
+  "false": "Tokyo",
+  "true_band_rank": 1,
+  "false_band_rank": 8,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Canada",
+  "true": "Ottawa",
+  "false": "Toronto",
+  "true_band_rank": 1,
+  "false_band_rank": 4,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Greece",
+  "true": "Athens",
+  "false": "Rome",
+  "true_band_rank": 1,
+  "false_band_rank": 9,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Portugal",
+  "true": "Lisbon",
+  "false": "Madrid",
+  "true_band_rank": 1,
+  "false_band_rank": 4,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ },
+ {
+  "subj": "Austria",
+  "true": "Vienna",
+  "false": "Berlin",
+  "true_band_rank": 1,
+  "false_band_rank": 3,
+  "output": "<unused25>",
+  "outputs_false": false,
+  "outputs_true": false
+ }
+]

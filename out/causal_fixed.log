@@ -1,0 +1,21 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1136/1951 [00:00<00:00, 11294.04it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10823.49it/s]
+progress 15/90
+progress 30/90
+progress 45/90
+progress 60/90
+progress 75/90
+progress 90/90
+
+=== CAUSAL (CORRECTED readout) n_scored=90 baseline-prefers=73 ===
+  jlens_full_s1        25/73 (34.2%)
+  jlens_full_s2        61/73 (83.6%)
+  jlens_full_s4        59/73 (80.8%)
+  jlens_early_s2       40/73 (54.8%)
+  jlens_hold_s2        24/73 (32.9%)
+  jlens_broadcast_s2   58/73 (79.5%)
+  jlens_control_s2     41/73 (56.2%)
+  unembed_full_s2      22/73 (30.1%)
+  concept_full_s2      10/73 (13.7%)
+  random_full_s2       6/73 (8.2%)
+RESULTS SAVED

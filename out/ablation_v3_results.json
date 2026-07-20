@@ -1,0 +1,20 @@
+[
+ {
+  "label": "baseline",
+  "multihop_logP": -8.772569216004195,
+  "func_nll": 5.116612882954959,
+  "content_nll": 4.5627204289882854
+ },
+ {
+  "label": "concept k=16",
+  "multihop_logP": -13.044217439996839,
+  "func_nll": 8.172919851022305,
+  "content_nll": 8.26019393211618
+ },
+ {
+  "label": "random k=16",
+  "multihop_logP": -8.770981232946575,
+  "func_nll": 6.066182282561951,
+  "content_nll": 5.393543396896632
+ }
+]

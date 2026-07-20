@@ -1,0 +1,80 @@
+[
+ {
+  "label": "baseline",
+  "multihop_logP": -8.817372934768025,
+  "wiki_nll": 6.258388709002839,
+  "n": 86
+ },
+ {
+  "label": "jspace broadcast_L24-28 k=8",
+  "multihop_logP": -9.574581742624252,
+  "wiki_nll": 8.124318051916358,
+  "n": 86
+ },
+ {
+  "label": "random broadcast_L24-28 k=8",
+  "multihop_logP": -9.567529389802964,
+  "wiki_nll": 6.4622477865787475,
+  "n": 86
+ },
+ {
+  "label": "jspace hold_L18-23 k=8",
+  "multihop_logP": -9.692963501031997,
+  "wiki_nll": 7.373033428701706,
+  "n": 86
+ },
+ {
+  "label": "random hold_L18-23 k=8",
+  "multihop_logP": -10.625176965834747,
+  "wiki_nll": 6.409393599040215,
+  "n": 86
+ },
+ {
+  "label": "jspace full_L18-28 k=8",
+  "multihop_logP": -10.099919468142945,
+  "wiki_nll": 8.889805879604655,
+  "n": 86
+ },
+ {
+  "label": "random full_L18-28 k=8",
+  "multihop_logP": -8.676068161283268,
+  "wiki_nll": 6.638142728041191,
+  "n": 86
+ },
+ {
+  "label": "jspace broadcast_L24-28 k=32",
+  "multihop_logP": -11.138047064279215,
+  "wiki_nll": 9.8501168724151,
+  "n": 86
+ },
+ {
+  "label": "random broadcast_L24-28 k=32",
+  "multihop_logP": -8.73048128274896,
+  "wiki_nll": 6.177129667872419,
+  "n": 86
+ },
+ {
+  "label": "jspace hold_L18-23 k=32",
+  "multihop_logP": -12.236056847657236,
+  "wiki_nll": 7.812687094202759,
+  "n": 86
+ },
+ {
+  "label": "random hold_L18-23 k=32",
+  "multihop_logP": -11.59581598916719,
+  "wiki_nll": 7.551943552038378,
+  "n": 86
+ },
+ {
+  "label": "jspace full_L18-28 k=32",
+  "multihop_logP": -14.641920420031775,
+  "wiki_nll": 10.832234474743437,
+  "n": 86
+ },
+ {
+  "label": "random full_L18-28 k=32",
+  "multihop_logP": -10.15100618919661,
+  "wiki_nll": 8.646517514104564,
+  "n": 86
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "layer": 0,
+  "sep_acc": 0.9,
+  "jspace_overlap": 0.009
+ },
+ {
+  "layer": 1,
+  "sep_acc": 0.925,
+  "jspace_overlap": 0.006
+ },
+ {
+  "layer": 2,
+  "sep_acc": 0.95,
+  "jspace_overlap": 0.002
+ },
+ {
+  "layer": 3,
+  "sep_acc": 0.95,
+  "jspace_overlap": 0.003
+ },
+ {
+  "layer": 4,
+  "sep_acc": 0.9,
+  "jspace_overlap": 0.004
+ },
+ {
+  "layer": 5,
+  "sep_acc": 0.975,
+  "jspace_overlap": 0.002
+ },
+ {
+  "layer": 6,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.002
+ },
+ {
+  "layer": 7,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.002
+ },
+ {
+  "layer": 8,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.001
+ },
+ {
+  "layer": 9,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.001
+ },
+ {
+  "layer": 10,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.0
+ },
+ {
+  "layer": 11,
+  "sep_acc": 0.975,
+  "jspace_overlap": 0.001
+ },
+ {
+  "layer": 12,
+  "sep_acc": 0.975,
+  "jspace_overlap": 0.0
+ },
+ {
+  "layer": 13,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.03
+ },
+ {
+  "layer": 14,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.085
+ },
+ {
+  "layer": 15,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.103
+ },
+ {
+  "layer": 16,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.086
+ },
+ {
+  "layer": 17,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.058
+ },
+ {
+  "layer": 18,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.048
+ },
+ {
+  "layer": 19,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.03
+ },
+ {
+  "layer": 20,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.018
+ },
+ {
+  "layer": 21,
+  "sep_acc": 0.95,
+  "jspace_overlap": 0.016
+ },
+ {
+  "layer": 22,
+  "sep_acc": 0.975,
+  "jspace_overlap": 0.014
+ },
+ {
+  "layer": 23,
+  "sep_acc": 0.9,
+  "jspace_overlap": 0.041
+ },
+ {
+  "layer": 24,
+  "sep_acc": 0.975,
+  "jspace_overlap": 0.122
+ },
+ {
+  "layer": 25,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.108
+ },
+ {
+  "layer": 26,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.102
+ },
+ {
+  "layer": 27,
+  "sep_acc": 0.95,
+  "jspace_overlap": 0.093
+ },
+ {
+  "layer": 28,
+  "sep_acc": 0.925,
+  "jspace_overlap": 0.09
+ },
+ {
+  "layer": 29,
+  "sep_acc": 0.925,
+  "jspace_overlap": 0.099
+ },
+ {
+  "layer": 30,
+  "sep_acc": 0.95,
+  "jspace_overlap": 0.093
+ },
+ {
+  "layer": 31,
+  "sep_acc": 0.975,
+  "jspace_overlap": 0.091
+ },
+ {
+  "layer": 32,
+  "sep_acc": 0.975,
+  "jspace_overlap": 0.073
+ },
+ {
+  "layer": 33,
+  "sep_acc": 1.0,
+  "jspace_overlap": 0.078
+ }
+]

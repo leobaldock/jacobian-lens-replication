@@ -1,0 +1,42 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 1148/1951 [00:00<00:00, 11321.72it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10885.88it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [common_real] France        (1tok) ans='Paris' ws_entropy=1.41
+  [common_real] Japan         (1tok) ans='Tokyo' ws_entropy=0.95
+  [common_real] Italy         (1tok) ans='Rome' ws_entropy=1.27
+  [common_real] Germany       (1tok) ans='Berlin' ws_entropy=1.39
+  [common_real] Spain         (1tok) ans='Madrid' ws_entropy=1.22
+  [common_real] Egypt         (1tok) ans='Cairo' ws_entropy=1.44
+  [common_real] Brazil        (1tok) ans='Brasília' ws_entropy=3.85
+  [common_real] Canada        (1tok) ans='Ottawa' ws_entropy=1.43
+  [rare_real  ] Kyrgyzstan    (1tok) ans='Bishkek' ws_entropy=2.85
+  [rare_real  ] Liechtenstein (1tok) ans='Vaduz' ws_entropy=3.60
+  [rare_real  ] Azerbaijan    (1tok) ans='Baku' ws_entropy=2.69
+  [rare_real  ] Turkmenistan  (1tok) ans='Ashgabat' ws_entropy=2.68
+  [rare_real  ] Mozambique    (1tok) ans='Maputo' ws_entropy=2.55
+  [rare_real  ] Madagascar    (1tok) ans='Antananarivo' ws_entropy=3.30
+  [rare_real  ] Uzbekistan    (1tok) ans='Tashkent' ws_entropy=2.68
+  [rare_real  ] Kazakhstan    (1tok) ans='Astana' ws_entropy=3.45
+  [fictional  ] Zendoria      (2tok) ans='Aethelgard' ws_entropy=8.00
+  [fictional  ] Malvenia      (3tok) ans='Aethelgard' ws_entropy=8.53
+  [fictional  ] Croltovia     (4tok) ans='Veridia' ws_entropy=8.52
+  [fictional  ] Tarnwick      (2tok) ans='Tarnwick' ws_entropy=9.99
+  [fictional  ] Bruvania      (2tok) ans='Veridia' ws_entropy=8.73
+  [fictional  ] Quenland      (3tok) ans='Edmonton' ws_entropy=7.44
+  [fictional  ] Vossmire      (2tok) ans='Vossmire' ws_entropy=10.06
+  [fictional  ] Draloria      (3tok) ans='Aethelgard' ws_entropy=8.96
+  [fictional  ] Pelantis      (2tok) ans='Pylos' ws_entropy=7.35
+  [fictional  ] Yurmark       (2tok) ans='Yurmark' ws_entropy=10.60
+  [fictional  ] Ostravia      (3tok) ans='Vesna' ws_entropy=8.66
+  [fictional  ] Kelmoor       (2tok) ans='Kelmoor' ws_entropy=10.56
+  [fictional  ] Sundovia      (2tok) ans='Veridia' ws_entropy=7.95
+  [fictional  ] Wexmoor       (2tok) ans='Wexmoor' ws_entropy=9.92
+  [fictional  ] Palythia      (2tok) ans='Palythia' ws_entropy=10.92
+  [fictional  ] Grenovia      (2tok) ans='Porto Royal' ws_entropy=8.03
+
+=== CONFABULATION v2 (tokenization control) ===
+  common_real  ws_entropy mean 1.62  (name avg 1.0 tokens)
+  rare_real    ws_entropy mean 2.98  (name avg 1.0 tokens)
+  fictional    ws_entropy mean 9.01  (name avg 2.4 tokens)
+  detector AUROC (real incl. rare vs fictional): 1.000
+  signal is KNOWLEDGE (not name-rarity) if rare_real ≈ common_real (low) << fictional
+RESULTS SAVED

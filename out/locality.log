@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1127/1951 [00:00<00:00, 11239.41it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10512.07it/s]
+
+=== INTERVENTION LOCALITY (n=73) ===
+  all positions: 61/73 (84%)
+  last position only: 61/73 (84%)
+  surgical if last-only ~ all-pos; blunt if last-only << all-pos
+RESULTS SAVED

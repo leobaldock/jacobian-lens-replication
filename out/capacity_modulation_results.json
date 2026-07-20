@@ -1,0 +1,38 @@
+[
+ {
+  "k": 1,
+  "mean_readable_frac": 1.0,
+  "mean_num_readable": 1.0,
+  "trials": 6
+ },
+ {
+  "k": 2,
+  "mean_readable_frac": 0.67,
+  "mean_num_readable": 1.33,
+  "trials": 6
+ },
+ {
+  "k": 3,
+  "mean_readable_frac": 0.4,
+  "mean_num_readable": 1.2,
+  "trials": 5
+ },
+ {
+  "k": 4,
+  "mean_readable_frac": 0.44,
+  "mean_num_readable": 1.75,
+  "trials": 4
+ },
+ {
+  "k": 5,
+  "mean_readable_frac": 0.2,
+  "mean_num_readable": 1.0,
+  "trials": 3
+ },
+ {
+  "k": 6,
+  "mean_readable_frac": 0.17,
+  "mean_num_readable": 1.0,
+  "trials": 2
+ }
+]

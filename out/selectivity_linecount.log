@@ -1,0 +1,22 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 960/1951 [00:00<00:00, 9576.92it/s]Loading weights:  98%|█████████▊| 1918/1951 [00:00<00:00, 8945.80it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9088.29it/s]
+tracking 38 single-token number targets
+    gettysburg (count=34): continue=False direct=False letter=False
+        bridge (count=20): continue=False direct=False letter=False
+        garden (count=28): continue=False direct=False letter=False
+       library (count=28): continue=False direct=False letter=False
+        bakery (count=38): continue=False direct=False letter=False
+        harbor (count=41): continue=False direct=False letter=False
+         trail (count=43): continue=False direct=False letter=False
+      workshop (count=48): continue=False direct=False letter=False
+       concert (count=47): continue=False direct=False letter=False
+         ferry (count=53): continue=False direct=False letter=False
+   observatory (count=60): continue=False direct=False letter=False
+
+=== SELECTIVITY-LINECOUNT (n=11, band L18-28) ===
+   continue: number-readable 0/11 (0%)
+     direct: number-readable 0/11 (0%)
+     letter: number-readable 0/11 (0%)
+  explicit(direct|letter) 0%  vs  continue 0%  (delta +0%)
+  pro-workspace: explicit >> continue; null: equal.
+RESULTS SAVED

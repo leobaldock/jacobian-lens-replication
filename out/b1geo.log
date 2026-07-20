@@ -1,0 +1,19 @@
+### waiting for shard 1 symlink (=complete)...
+### shard 1 complete 20:23
+embed key: model.language_model.embed_tokens.weight
+Qwen3.5-4B: d=2560, lens layers=31, vocab=248320
+  L 0(0.0) cos=+0.088 ||J||=  108.1 effrank=  191.7
+  L 3(0.1) cos=+0.117 ||J||=   61.7 effrank=  244.9
+  L 6(0.2) cos=+0.149 ||J||=   39.3 effrank=  343.1
+  L 9(0.3) cos=+0.191 ||J||=   46.2 effrank=  438.5
+  L12(0.4) cos=+0.239 ||J||=   54.4 effrank=  568.0
+  L15(0.5) cos=+0.287 ||J||=   59.8 effrank=  737.1
+  L18(0.6) cos=+0.407 ||J||=   58.1 effrank= 1158.9
+  L21(0.7) cos=+0.568 ||J||=   60.9 effrank= 1677.4
+  L24(0.8) cos=+0.669 ||J||=   68.6 effrank= 1938.4
+  L27(0.9) cos=+0.723 ||J||=   72.2 effrank= 2048.7
+  L30(1.0) cos=+0.768 ||J||=   56.5 effrank= 2269.3
+
+  early cos mean=+0.139  late cos mean=+0.699  (Gemma: early~0, late~0.5 => three-regime if late>>early)
+RESULTS SAVED
+### B1GEO EXIT 0

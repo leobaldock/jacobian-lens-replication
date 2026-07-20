@@ -1,0 +1,9 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 813/1951 [00:00<00:00, 8121.55it/s]Loading weights:  83%|████████▎ | 1626/1951 [00:00<00:00, 6677.20it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 7196.90it/s]
+  sentiment          sep no-ablate=1.00 -> ablated=1.00  drop=+0.00
+  grammatical_number sep no-ablate=0.92 -> ablated=1.00  drop=-0.08
+  formality          sep no-ablate=1.00 -> ablated=1.00  drop=+0.00
+
+  CONTROL multihop-bridge readable(rank<=10): no-ablate=77% -> ablated=30% drop=+47%
+  automatic if capability sep PRESERVED under ablation while bridge readability DROPS
+RESULTS SAVED

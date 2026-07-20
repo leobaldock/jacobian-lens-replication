@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 10591.68it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights: 100%|██████████| 426/426 [00:00<00:00, 6870.54it/s]
+Qwen3.5-4B n_layers=32 band=22-30
+  ['oceans', 'tigers', 'planets']: per-position=1.07/3 distinct=3/3
+  ['mountains', 'guitars', 'castles']: per-position=0.67/3 distinct=2/3
+  ['rivers', 'diamonds', 'comets']: per-position=0.73/3 distinct=3/3
+  ['forests', 'engines', 'temples']: per-position=0.67/3 distinct=2/3
+  ['harbors', 'violins', 'glaciers']: per-position=0.53/3 distinct=2/3
+  ['deserts', 'eagles', 'cathedrals']: per-position=0.87/3 distinct=2/3
+
+=== QWEN3.5-4B PER-POSITION CAPACITY (k=3, n=6) ===
+  mean per-position parallel count: 0.76/3
+  mean distinct-across-positions:   2.33/3
+  verdict: SERIAL (rotates)   [Gemma-2.3B was per-pos 0.19 / distinct 1.33]
+RESULTS SAVED

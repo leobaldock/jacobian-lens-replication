@@ -1,0 +1,44 @@
+waiting for reduced 8B to finish...
+=== 8B done; assembling 5-point curve ===
+
+=== IGNITION SCALE CURVE (coherent late-band 25-75%% width) ===
+(width ~0.5 = gradual/linear; <0.25 = sharp step/ignition)
+size          coherent width  n pairs  scrambled ctrl
+2.3B(Gemma)            0.355       11           0.365
+0.8B(Qwen)             0.091       16           0.099
+1.7B(Qwen)             0.081       16           0.068
+4B(Qwen)                0.08       16           0.069
+8B(Qwen)               0.078        6           0.058
+
+  VERDICT: width range 0.08-0.35; flat, no clean sharp-step regime reached
+RESULTS SAVED
+=== STARTING 6a: PLE-blend ignition control ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 1079/1951 [00:00<00:00, 10749.90it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10877.82it/s]
+PLE module: weight (262144, 8960) (vocab 262144)
+  country:France/Germany late_width=0.275 (n_layers=3)
+  country:Germany/Spain late_width=0.25 (n_layers=9)
+  country:Spain/Italy late_width=0.09999999999999998 (n_layers=1)
+  country:Italy/Japan late_width=0.275 (n_layers=1)
+  country:Japan/Brazil late_width=0.3333333333333333 (n_layers=9)
+  country:Brazil/China late_width=0.19999999999999996 (n_layers=1)
+  country:China/Russia late_width=0.35000000000000003 (n_layers=4)
+  country:Russia/Egypt late_width=0.19999999999999996 (n_layers=8)
+  country:Egypt/India late_width=0.20000000000000007 (n_layers=5)
+  country:India/Canada late_width=0.29166666666666663 (n_layers=6)
+  country:Canada/Mexico late_width=0.25 (n_layers=9)
+  country:Mexico/France late_width=0.25 (n_layers=1)
+  idiom:bread/butter late_width=None (n_layers=0)
+  idiom:salt/pepper late_width=None (n_layers=0)
+  idiom:thunder/lightning late_width=0.575 (n_layers=1)
+  idiom:lock/key late_width=None (n_layers=0)
+  scrambled:bread/chips late_width=0.3 (n_layers=9)
+  scrambled:salt/thread late_width=0.3166666666666667 (n_layers=1)
+  scrambled:thunder/arrow late_width=0.17999999999999994 (n_layers=7)
+  scrambled:lock/nail late_width=0.30000000000000004 (n_layers=4)
+
+=== IGNITION 2.3B-it, BOTH-PATH BLEND (PLE control): coherent width = 0.273 (n=13); scrambled = 0.274 ===
+  [embed-only blend reference: IT 0.355 / base 0.405 / Qwen ~0.08]
+  verdict: REAL DYNAMICS: gradualness survives both-path blending — family contrast stands
+RESULTS SAVED
+=== 6A DONE ===

@@ -1,0 +1,45 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 1068/1951 [00:00<00:00, 10665.72it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10097.57it/s]
+[lens-eval-association] 20/102
+[lens-eval-association] 40/102
+[lens-eval-association] 60/102
+[lens-eval-association] 80/102
+[lens-eval-association] 100/102
+[lens-eval-association] pass@1 = 0.216
+[lens-eval-association] pass@10 = 0.216
+[lens-eval-association] pass@100 = 0.294
+[lens-eval-multihop] 20/93
+[lens-eval-multihop] 40/93
+[lens-eval-multihop] 60/93
+[lens-eval-multihop] 80/93
+[lens-eval-multihop] pass@1 = 0.851
+[lens-eval-multihop] pass@10 = 0.917
+[lens-eval-multihop] pass@100 = 0.994
+[lens-eval-multilingual] 20/107
+[lens-eval-multilingual] 40/107
+[lens-eval-multilingual] 60/107
+[lens-eval-multilingual] 80/107
+[lens-eval-multilingual] 100/107
+[lens-eval-multilingual] pass@1 = 0.675
+[lens-eval-multilingual] pass@10 = 0.694
+[lens-eval-multilingual] pass@100 = 0.736
+[lens-eval-order-ops] 20/55
+[lens-eval-order-ops] 40/55
+[lens-eval-order-ops] pass@1 = 0.936
+[lens-eval-order-ops] pass@10 = 0.973
+[lens-eval-order-ops] pass@100 = 0.982
+[lens-eval-poetry] 20/98
+[lens-eval-poetry] 40/98
+[lens-eval-poetry] 60/98
+[lens-eval-poetry] 80/98
+[lens-eval-poetry] pass@1 = 0.173
+[lens-eval-poetry] pass@10 = 0.194
+[lens-eval-poetry] pass@100 = 0.367
+[lens-eval-typo] 20/96
+[lens-eval-typo] 40/96
+[lens-eval-typo] 60/96
+[lens-eval-typo] 80/96
+[lens-eval-typo] pass@1 = 0.979
+[lens-eval-typo] pass@10 = 0.979
+[lens-eval-typo] pass@100 = 0.990
+RESULTS SAVED to out/lens_eval_results.json

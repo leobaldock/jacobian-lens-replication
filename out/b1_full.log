@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 34663.67it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights: 100%|██████████| 426/426 [00:00<00:00, 9271.39it/s]
+Qwen3.5-4B: n_layers=32 d_model=2560; lens layers=31
+  sanity ['The capital of France is'] model top3=[' Paris', ' located', ' a'] | lens@L23 top3=['____', '___', ' ___']
+  sanity ['Fact: The currency of Japan is the'] model top3=[' yen', ' Yen', ' Japanese'] | lens@L23 top3=[' Japanese', '日元', ' dollar']
+  L 0(0.0) cos=+0.085 ||J||= 108.1 effrank= 191.7
+  L 4(0.13) cos=+0.109 ||J||=  59.0 effrank= 247.0
+  L 8(0.26) cos=+0.159 ||J||=  43.5 effrank= 411.0
+  L12(0.39) cos=+0.201 ||J||=  54.4 effrank= 568.0
+  L16(0.52) cos=+0.266 ||J||=  59.6 effrank= 841.8
+  L20(0.65) cos=+0.493 ||J||=  58.8 effrank=1563.9
+  L24(0.77) cos=+0.654 ||J||=  68.6 effrank=1938.4
+  L28(0.9) cos=+0.740 ||J||=  66.9 effrank=2116.5
+  L30(0.97) cos=+0.788 ||J||=  56.5 effrank=2269.3
+  aligned/broadcast band -> L23-30
+  causal 40/90
+  causal 60/90
+
+=== QWEN3.5-4B CAUSAL (band L23-30, n=70, baseline-prefers=70)
+  jlens swap flip: 56/70 (80%)   random null: 19/70 (27%)
+RESULTS SAVED

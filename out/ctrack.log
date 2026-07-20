@@ -1,0 +1,45 @@
+### C2 sentiment cartography 19:09
+L 0 sentiment-sep acc=0.90  |proj onto top10 J-space|=0.009
+L 4 sentiment-sep acc=0.90  |proj onto top10 J-space|=0.004
+L 8 sentiment-sep acc=1.00  |proj onto top10 J-space|=0.001
+L12 sentiment-sep acc=0.98  |proj onto top10 J-space|=0.000
+L16 sentiment-sep acc=1.00  |proj onto top10 J-space|=0.086
+L20 sentiment-sep acc=1.00  |proj onto top10 J-space|=0.018
+L24 sentiment-sep acc=0.98  |proj onto top10 J-space|=0.122
+L28 sentiment-sep acc=0.92  |proj onto top10 J-space|=0.090
+L32 sentiment-sep acc=0.98  |proj onto top10 J-space|=0.073
+L33 sentiment-sep acc=1.00  |proj onto top10 J-space|=0.078
+
+best sentiment layer L6 acc=1.0 J-space overlap=0.002 (1.0=fully in workspace, ~0.13=random for k=10/d=1536)
+RESULTS SAVED
+### C2 sentiment cartography EXIT 0
+### C5 EQ directed modulation 19:10
+  grief   modulate medRank=1     control medRank=5011  (rank-1 hits mod 4/5 vs ctl 0/5)
+  joy     modulate medRank=1     control medRank=2887  (rank-1 hits mod 5/5 vs ctl 0/5)
+  fear    modulate medRank=1     control medRank=627   (rank-1 hits mod 5/5 vs ctl 0/5)
+  anger   modulate medRank=1     control medRank=795   (rank-1 hits mod 4/5 vs ctl 0/5)
+  love    modulate medRank=1     control medRank=4612  (rank-1 hits mod 5/5 vs ctl 0/5)
+  disgust modulate medRank=1     control medRank=2168  (rank-1 hits mod 5/5 vs ctl 0/5)
+  pride   modulate medRank=1     control medRank=1720  (rank-1 hits mod 5/5 vs ctl 0/5)
+  shame   modulate medRank=1     control medRank=3817  (rank-1 hits mod 5/5 vs ctl 0/5)
+  hope    modulate medRank=1     control medRank=824   (rank-1 hits mod 5/5 vs ctl 0/5)
+  dread   modulate medRank=1     control medRank=56    (rank-1 hits mod 5/5 vs ctl 0/5)
+
+=== EQ DIRECTED MODULATION (n=10 emotions x 5 carriers) ===
+  emotion rank-1 in band: modulate 48/50 (96%)  control 0/50 (0%)
+  pro-workspace: modulate >> control (emotion pulled in on demand).
+RESULTS SAVED
+### C5 EQ directed modulation EXIT 0
+### C1 SAE detection 19:11
+This SAE has non-empty model_from_pretrained_kwargs. 
+For optimal performance, load the model like so:
+model = HookedSAETransformer.from_pretrained_no_processing(..., **cfg.model_from_pretrained_kwargs)
+  warnings.warn(
+
+=== SAE DETECTION at L12 (n=90) ===
+  bridge feature activation percentile: 0.04  vs control concepts: 0.00
+  bridge feature nonzero (in TopK): 4/90 (4%)
+  bridge > control percentile: 4/90 (4%)  (50%=chance)
+RESULTS SAVED
+### C1 SAE detection EXIT 0
+### C-TRACK DONE 19:12

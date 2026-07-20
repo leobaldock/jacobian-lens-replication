@@ -1,0 +1,18 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 936/1951 [00:00<00:00, 9293.93it/s]Loading weights:  96%|█████████▌| 1866/1951 [00:00<00:00, 8475.19it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8698.52it/s]
+  L 0(0.0) share@a=0:0.49 @a=1:0.53 crossover-sharpness:+0.01
+  L 3(0.09) share@a=0:0.51 @a=1:0.57 crossover-sharpness:+0.01
+  L 6(0.18) share@a=0:0.54 @a=1:0.64 crossover-sharpness:+0.01
+  L 9(0.27) share@a=0:0.56 @a=1:0.74 crossover-sharpness:+0.02
+  L12(0.36) share@a=0:0.70 @a=1:0.98 crossover-sharpness:+0.02
+  L15(0.45) share@a=0:0.54 @a=1:0.55 crossover-sharpness:+0.00
+  L18(0.55) share@a=0:0.57 @a=1:0.61 crossover-sharpness:+0.01
+  L21(0.64) share@a=0:0.57 @a=1:0.64 crossover-sharpness:+0.01
+  L24(0.73) share@a=0:0.58 @a=1:0.69 crossover-sharpness:+0.01
+  L27(0.82) share@a=0:0.71 @a=1:0.88 crossover-sharpness:+0.02
+  L30(0.91) share@a=0:0.80 @a=1:0.96 crossover-sharpness:+0.01
+  L33(1.0) share@a=0:0.86 @a=1:0.99 crossover-sharpness:+0.01
+
+  mean crossover-sharpness: early=0.01  workspace-band=0.01
+  ignition if band sharpness >> early
+RESULTS SAVED

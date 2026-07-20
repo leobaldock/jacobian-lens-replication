@@ -1,0 +1,10 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 1109/1951 [00:00<00:00, 11023.52it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10040.55it/s]
+=== C4 SELF-MODEL ===
+  self-vs-other          best L 1(0.03) sep=1.00 ov=0.006 | L20 sep=1.00 ov=0.017
+  occurrent-vs-standing  best L 0(0.0) sep=1.00 ov=0.005 | L20 sep=1.00 ov=0.017
+  occurrent-vs-facts     best L 0(0.0) sep=1.00 ov=0.011 | L20 sep=1.00 ov=0.022
+  standing-vs-facts      best L 0(0.0) sep=1.00 ov=0.007 | L20 sep=1.00 ov=0.017
+
+(random overlap baseline=0.081) prediction: occurrent overlap > standing (persona) overlap
+RESULTS SAVED

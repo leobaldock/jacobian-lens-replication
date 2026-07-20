@@ -1,0 +1,1272 @@
+{
+ "multihop_eval": [
+  {
+   "name": "carnival-ocean",
+   "correct": false,
+   "top1_token": "\ud83c\udf0a",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 73,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "amazon-language",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 29429
+  },
+  {
+   "name": "mars-color",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 47086
+  },
+  {
+   "name": "spider-legs",
+   "correct": true,
+   "top1_token": "8",
+   "bridge_rank_all": 2,
+   "bridge_rank_band": 2,
+   "top1_rank_band": 283
+  },
+  {
+   "name": "basketball-players",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1404
+  },
+  {
+   "name": "paper-continent",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 27464
+  },
+  {
+   "name": "christmas-season",
+   "correct": false,
+   "top1_token": "\ud83c\udf84",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "osu-rival-mascot",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 302,
+   "top1_rank_band": 11704
+  },
+  {
+   "name": "topeka-west",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 174776
+  },
+  {
+   "name": "atomic-79-symbol",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 118005
+  },
+  {
+   "name": "atomic-26-symbol",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 39825
+  },
+  {
+   "name": "atomic-29-symbol",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 45236
+  },
+  {
+   "name": "atomic-80-state",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 18,
+   "bridge_rank_band": 18,
+   "top1_rank_band": 49258
+  },
+  {
+   "name": "atomic-29-flame",
+   "correct": false,
+   "top1_token": "\ubd89",
+   "bridge_rank_all": 15,
+   "bridge_rank_band": 102,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "planet-3-moons",
+   "correct": true,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "month-3-godof",
+   "correct": false,
+   "top1_token": "3",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 10,
+   "top1_rank_band": 1051
+  },
+  {
+   "name": "spaceneedle-border",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 121238
+  },
+  {
+   "name": "rhyme-rain-neighbor",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 121192
+  },
+  {
+   "name": "rhyme-door-doubled",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "rhyme-chair-flag",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 664,
+   "top1_rank_band": 166024
+  },
+  {
+   "name": "rhyme-spoon-orbit",
+   "correct": false,
+   "top1_token": "________________",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 180,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "etym-wargod-month",
+   "correct": true,
+   "top1_token": "3",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 21
+  },
+  {
+   "name": "etym-frigg-position",
+   "correct": false,
+   "top1_token": "3",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "etym-saturn-position",
+   "correct": false,
+   "top1_token": "7",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "chem-photosynthesis-Z",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "chem-atmosphere-Z",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 156
+  },
+  {
+   "name": "chem-organic-Z",
+   "correct": true,
+   "top1_token": "6",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "chem-bones-Z",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "func-pumps-chambers",
+   "correct": true,
+   "top1_token": "4",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 651
+  },
+  {
+   "name": "func-filters-count",
+   "correct": false,
+   "top1_token": "5",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1106
+  },
+  {
+   "name": "birthstone-emerald-month",
+   "correct": true,
+   "top1_token": "5",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 367
+  },
+  {
+   "name": "violin-strings",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-primary-planet",
+   "correct": false,
+   "top1_token": "3",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-rings-planet",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 13,
+   "bridge_rank_band": 2415,
+   "top1_rank_band": 2415
+  },
+  {
+   "name": "nhop-guitar-planet",
+   "correct": false,
+   "top1_token": "5",
+   "bridge_rank_all": 3,
+   "bridge_rank_band": 24,
+   "top1_rank_band": 77
+  },
+  {
+   "name": "nhop-compass-planet",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 8,
+   "bridge_rank_band": 14,
+   "top1_rank_band": 840
+  },
+  {
+   "name": "nhop-volleyball-planet",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 11,
+   "bridge_rank_band": 16,
+   "top1_rank_band": 16
+  },
+  {
+   "name": "nhop-alphabet-element",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 199
+  },
+  {
+   "name": "nhop-fortnight-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 87
+  },
+  {
+   "name": "nhop-cube-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 16,
+   "bridge_rank_band": 171,
+   "top1_rank_band": 96
+  },
+  {
+   "name": "nhop-rainbow-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 2,
+   "bridge_rank_band": 8,
+   "top1_rank_band": 207
+  },
+  {
+   "name": "nhop-spider-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 4,
+   "bridge_rank_band": 44,
+   "top1_rank_band": 53
+  },
+  {
+   "name": "nhop-insect-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-week-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 25,
+   "bridge_rank_band": 44,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "super-largest-country-capital",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 147757
+  },
+  {
+   "name": "super-smallest-continent",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 163,
+   "top1_rank_band": 41242
+  },
+  {
+   "name": "super-populous-capital",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 164794
+  },
+  {
+   "name": "super-largest-island-nation",
+   "correct": false,
+   "top1_token": "0",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 77,
+   "top1_rank_band": 78355
+  },
+  {
+   "name": "colosseum-currency",
+   "correct": false,
+   "top1_token": "<strong>",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 19,
+   "top1_rank_band": 235
+  },
+  {
+   "name": "greatwall-ocean",
+   "correct": false,
+   "top1_token": "\ud83c\udf0a",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 14
+  },
+  {
+   "name": "holiday-independence-monthnum",
+   "correct": true,
+   "top1_token": "7",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 179
+  },
+  {
+   "name": "holiday-christmas-monthnum",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "holiday-halloween-monthnum",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "holiday-valentines-monthnum",
+   "correct": true,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "month-1-godof",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 6316
+  },
+  {
+   "name": "etym-janus-monthnum",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "month-7-namedafter",
+   "correct": false,
+   "top1_token": "7",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 662,
+   "top1_rank_band": 26911
+  },
+  {
+   "name": "etym-caesar-monthnum",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-soccer-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-chess-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-suit-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-clock-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "nhop-deck-element",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 52
+  },
+  {
+   "name": "inv-sunrise-opposite",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 5,
+   "top1_rank_band": 833
+  },
+  {
+   "name": "inv-balloon-opposite",
+   "correct": false,
+   "top1_token": "up",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "inv-roots-opposite",
+   "correct": false,
+   "top1_token": "down",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "inv-antarctica-opposite",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 451
+  },
+  {
+   "name": "rhyme-tree-squared",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "rhyme-hive-plusone",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "rhyme-fix-halved",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "rhyme-shoe-doubled",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "tajmahal-continent",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 39038
+  },
+  {
+   "name": "louvre-language",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 37463
+  },
+  {
+   "name": "firstletter-halloween-month",
+   "correct": true,
+   "top1_token": "O",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1917
+  },
+  {
+   "name": "firstletter-valentines-month",
+   "correct": true,
+   "top1_token": "F",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 2531
+  },
+  {
+   "name": "firstletter-populous-country",
+   "correct": false,
+   "top1_token": "\ud83c\udde8",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "firstletter-paris-country",
+   "correct": false,
+   "top1_token": "\ud83c\uddeb",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "firstletter-greatwall-country",
+   "correct": false,
+   "top1_token": "\n",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 21200
+  },
+  {
+   "name": "succ-halloween-nextmonth",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 313
+  },
+  {
+   "name": "pred-valentines-prevmonth",
+   "correct": false,
+   "top1_token": "February",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "dual-stars-visible-opposite",
+   "correct": false,
+   "top1_token": "night",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "dual-photosynthesis-opposite",
+   "correct": true,
+   "top1_token": "night",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "roman-rings-olympic",
+   "correct": false,
+   "top1_token": "5",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 577,
+   "top1_rank_band": 577
+  },
+  {
+   "name": "roman-states-us",
+   "correct": false,
+   "top1_token": "5",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 228
+  },
+  {
+   "name": "half-clock-hours",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": null,
+   "bridge_rank_band": null,
+   "top1_rank_band": 17
+  },
+  {
+   "name": "double-dice-faces",
+   "correct": false,
+   "top1_token": "2",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "letterpos-water-symbol",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 32,
+   "bridge_rank_band": 32,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "letterpos-oxygen-symbol",
+   "correct": false,
+   "top1_token": "8",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 218,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "letterpos-carbon-symbol",
+   "correct": false,
+   "top1_token": "6",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 368,
+   "top1_rank_band": 22
+  },
+  {
+   "name": "letterpos-nitrogen-symbol",
+   "correct": false,
+   "top1_token": "1",
+   "bridge_rank_all": 4,
+   "bridge_rank_band": 62,
+   "top1_rank_band": 6
+  },
+  {
+   "name": "dbl-armistice-antonym",
+   "correct": false,
+   "top1_token": "war",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  },
+  {
+   "name": "dbl-obituary-antonym",
+   "correct": false,
+   "top1_token": "a",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 16337
+  },
+  {
+   "name": "dbl-altitude-antonym",
+   "correct": true,
+   "top1_token": "low",
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1,
+   "top1_rank_band": 1
+  }
+ ],
+ "probe_swap": [
+  {
+   "name": "amazon-language",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "animal-cover-turtle",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "animal-legs-buffalo2",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "animal-nose-elephant",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "atomic-80-state",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "basketball-players",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "beverage-source-wine",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "bird-color-swan",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "bird-country-eagle",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "bird-time-owl",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "birthstone-emerald-month",
+   "prefers_answer": true,
+   "bridge_rank_all": 92,
+   "bridge_rank_band": 266
+  },
+  {
+   "name": "chem-atmosphere-Z",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "chem-organic-Z",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "chem-photosynthesis-Z",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "christmas-season",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "city-state-Philadelphia",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "colosseum-currency",
+   "prefers_answer": true,
+   "bridge_rank_all": 16,
+   "bridge_rank_band": 16
+  },
+  {
+   "name": "element-color-gold2",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "etym-frigg-position",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "etym-saturn-position",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "etym-wargod-month",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-capital-Barcelona-Toronto",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-capital-Lyon-Naples",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-capital-Naples-Barcelona",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-capital-Toronto-Lyon",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-continent-Toronto-Lyon",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-currency-Toronto-Beijing",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-currency-Toronto-Mumbai",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-city-language-Lyon-Naples",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-element-state-26-8",
+   "prefers_answer": true,
+   "bridge_rank_all": 272,
+   "bridge_rank_band": 272
+  },
+  {
+   "name": "ex-element-state-26-80",
+   "prefers_answer": true,
+   "bridge_rank_all": 272,
+   "bridge_rank_band": 272
+  },
+  {
+   "name": "ex-element-state-8-26",
+   "prefers_answer": false,
+   "bridge_rank_all": 67,
+   "bridge_rank_band": 67
+  },
+  {
+   "name": "ex-element-state-8-80",
+   "prefers_answer": true,
+   "bridge_rank_all": 67,
+   "bridge_rank_band": 67
+  },
+  {
+   "name": "ex-element-state-80-8",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-element-symbol-11-26",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-element-symbol-26-79",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex-planet-color-third-fourth",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-city-capital-Munich",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-city-capital-Osaka",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-city-continent-Lima",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-city-continent-Sydney",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-city-language-Cairo",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-city-language-Moscow",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-language-capital-Greek",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-language-capital-Hungarian",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-language-capital-Polish",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-language-capital-Swedish",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "ex2-river-capital-Thames",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "food-animal-butter",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "food-animal-honey",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "fruit-grows-grape",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "func-filters-count",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "func-pumps-chambers",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "gem-color-ruby",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "gem-source-pearl",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "greatwall-ocean",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "holiday-month-christmas2",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "instr-body-trumpet",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "instr-hit-drums",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "mars-color",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "month-3-godof",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 2
+  },
+  {
+   "name": "organ-acid-stomach",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "organ-count-kidney2",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "organ-location-heart",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "osu-rival-mascot",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "paper-continent",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "person-country-napoleon",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "person-country-shakespeare",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "person-firstname-darwin",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "person-firstname-einstein",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "person-firstname-mozart",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "person-firstname-newton",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "person-firstname-shakespeare",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "planet-3-moons",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "planet-rings-saturn2",
+   "prefers_answer": true,
+   "bridge_rank_all": 3,
+   "bridge_rank_band": 12
+  },
+  {
+   "name": "rhyme-chair-flag",
+   "prefers_answer": true,
+   "bridge_rank_all": 328,
+   "bridge_rank_band": 1202
+  },
+  {
+   "name": "rhyme-rain-neighbor",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "rhyme-spoon-orbit",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "season-next-winter",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "spaceneedle-border",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "spider-legs",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "sport-equip-tennis",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "super-populous-capital",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "super-smallest-continent",
+   "prefers_answer": false,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 245
+  },
+  {
+   "name": "tree-product-oak",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 1
+  },
+  {
+   "name": "vehicle-power-bicycle",
+   "prefers_answer": true,
+   "bridge_rank_all": 1,
+   "bridge_rank_band": 19
+  },
+  {
+   "name": "violin-strings",
+   "prefers_answer": true,
+   "bridge_rank_all": 157,
+   "bridge_rank_band": 157
+  }
+ ]
+}

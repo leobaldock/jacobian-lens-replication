@@ -1,0 +1,72 @@
+### LAYER SWEEP
+progress 10/90
+progress 15/90
+progress 25/90
+progress 30/90
+progress 35/90
+progress 40/90
+progress 45/90
+progress 50/90
+progress 60/90
+progress 70/90
+progress 75/90
+progress 85/90
+progress 90/90
+
+=== LAYER SWEEP (s=8, n=70)
+  L 2: jlens 23%  unembed 7%  random 6%
+  L 4: jlens 40%  unembed 29%  random 26%
+  L 6: jlens 41%  unembed 23%  random 10%
+  L 8: jlens 39%  unembed 11%  random 10%
+  L10: jlens 37%  unembed 13%  random 14%
+  L12: jlens 53%  unembed 10%  random 11%
+  L14: jlens 6%  unembed 0%  random 1%
+  L16: jlens 7%  unembed 4%  random 11%
+  L18: jlens 3%  unembed 3%  random 6%
+  L20: jlens 6%  unembed 3%  random 6%
+  L22: jlens 10%  unembed 7%  random 4%
+  L24: jlens 40%  unembed 61%  random 23%
+  L26: jlens 43%  unembed 67%  random 26%
+  L28: jlens 40%  unembed 63%  random 29%
+  L30: jlens 41%  unembed 57%  random 16%
+  L32: jlens 37%  unembed 43%  random 14%
+  L34: unembed 14%  random 6%
+RESULTS SAVED
+### SWEEP EXIT: 0
+### R1 FIT RESUME: 50 prompts, offset 200
+Loading unsloth/gemma-4-E2B-it (bf16, MPS)...
+17:56:28 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+17:56:28 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/config.json "HTTP/1.1 200 OK"
+17:56:29 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+17:56:29 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/generation_config.json "HTTP/1.1 200 OK"
+17:56:38 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+17:56:39 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/config.json "HTTP/1.1 200 OK"
+17:56:39 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+17:56:39 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/tokenizer_config.json "HTTP/1.1 200 OK"
+17:56:39 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-4-E2B-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+17:56:39 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-4-E2B-it/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+17:56:40 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-4-E2B-it "HTTP/1.1 200 OK"
+  dropped vision_tower
+  dropped audio_tower
+  loaded in 13s: HFLensModel(Gemma4ForConditionalGeneration, n_layers=35, d_model=1536)
+17:56:41 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+17:56:41 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/Salesforce/wikitext/b08601e04326c79dfdd32d625aee71d232d685c3/README.md "HTTP/1.1 200 OK"
+17:56:42 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+17:56:42 HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+17:56:42 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/revision/b08601e04326c79dfdd32d625aee71d232d685c3 "HTTP/1.1 200 OK"
+17:56:43 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+17:56:47 HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+17:56:47 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1?recursive=true&expand=false "HTTP/1.1 200 OK"
+17:56:47 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3?recursive=false&expand=false "HTTP/1.1 200 OK"
+17:56:47 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+17:56:48 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+17:56:48 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&Expires=1783529808&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZYLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0IiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4MzUyOTgwOH0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjkyMjI3Mi0xNTY5ODc4MDcifX19XX0_&Signature=MEQCIC5YW2R2nJLBGmZQKWLrrmge3yuwurfpIIwbPNmmxbtPAiBqIQilVfLVBTUyUgwqh8yNJPdPrZayLY5mPYqCXYQNoQ__&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+17:56:49 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+17:56:49 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&X-Xet-Cas-Uid=public&user_id=public&Expires=1783529809&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4MzUyOTgwOX0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjU5OTQ0My0xNTY5ODc4MDcifX19XX0_&Signature=MEQCID59ke171F%7E44FG2Enl-sNszbbUFglvTAGfSyIIyNT%7EQAiAOS96DnQOYQj-EJbvcrhRHljv2du%7E7KWGCAJFNcootnA__&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+17:56:50 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+17:56:50 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&Expires=1783529809&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZYLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0IiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4MzUyOTgwOX0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTQtMzg2NDYxNzQifX19XX0_&Signature=MEQCIBLLyovqPctKs9aUYC532pfN0dqDsKJ96eBwu5Zl5pMJAiA-wehyVETLQGz17kiKJ7A-I0qK9%7EELu1rBZEaZi3%7EDtA__&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+Fitting on 50 wikitext prompts (offset 200)...
+17:57:11 fit: n_layers=35 d_model=1536, fitting 34 source layers (target=L34) on 50 prompts
+17:57:11   resuming from checkpoint: 5/50 prompts processed
+18:00:05   prompt 6/50  seq_len=128 n_valid=111  174s  max||J||/sqrt(d)=7.034  max_d_mean=2.62e-01
+  warnings.warn('resource_tracker: There appear to be %d '

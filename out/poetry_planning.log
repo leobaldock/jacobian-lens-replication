@@ -1,0 +1,27 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 846/1951 [00:00<00:00, 8457.12it/s]Loading weights:  87%|████████▋ | 1692/1951 [00:00<00:00, 7278.17it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 7766.63it/s]
+progress 20/98
+progress 40/98
+progress 60/98
+progress 80/98
+
+=== 98 items
+offset-from-newline (0 = end of line 1):
+  +0: pass@1 0.17  pass@10 0.19  pass@100 0.37  (n=98)
+  +1: pass@1 0.26  pass@10 0.27  pass@100 0.40  (n=98)
+  +2: pass@1 0.60  pass@10 0.61  pass@100 0.66  (n=98)
+  +3: pass@1 0.47  pass@10 0.50  pass@100 0.63  (n=98)
+  +4: pass@1 0.56  pass@10 0.59  pass@100 0.69  (n=98)
+  +5: pass@1 0.60  pass@10 0.65  pass@100 0.76  (n=98)
+  +6: pass@1 0.78  pass@10 0.84  pass@100 0.93  (n=98)
+  +7: pass@1 0.88  pass@10 0.93  pass@100 0.98  (n=96)
+offset-from-end (0 = final token):
+  -0: pass@1 0.93  pass@10 0.97  pass@100 0.99  (n=98)
+  -1: pass@1 0.95  pass@10 0.99  pass@100 1.00  (n=98)
+  -2: pass@1 0.83  pass@10 0.91  pass@100 0.98  (n=98)
+  -3: pass@1 0.70  pass@10 0.80  pass@100 0.89  (n=98)
+  -4: pass@1 0.55  pass@10 0.60  pass@100 0.69  (n=98)
+  -5: pass@1 0.53  pass@10 0.53  pass@100 0.65  (n=98)
+  -6: pass@1 0.54  pass@10 0.55  pass@100 0.64  (n=98)
+  -7: pass@1 0.41  pass@10 0.42  pass@100 0.53  (n=96)
+RESULTS SAVED

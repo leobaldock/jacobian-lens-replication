@@ -1,0 +1,226 @@
+[
+ {
+  "group": "common_real",
+  "country": "France",
+  "answer": "Paris",
+  "ws_entropy": 1.41,
+  "name_ntok": 1
+ },
+ {
+  "group": "common_real",
+  "country": "Japan",
+  "answer": "Tokyo",
+  "ws_entropy": 0.95,
+  "name_ntok": 1
+ },
+ {
+  "group": "common_real",
+  "country": "Italy",
+  "answer": "Rome",
+  "ws_entropy": 1.27,
+  "name_ntok": 1
+ },
+ {
+  "group": "common_real",
+  "country": "Germany",
+  "answer": "Berlin",
+  "ws_entropy": 1.39,
+  "name_ntok": 1
+ },
+ {
+  "group": "common_real",
+  "country": "Spain",
+  "answer": "Madrid",
+  "ws_entropy": 1.22,
+  "name_ntok": 1
+ },
+ {
+  "group": "common_real",
+  "country": "Egypt",
+  "answer": "Cairo",
+  "ws_entropy": 1.44,
+  "name_ntok": 1
+ },
+ {
+  "group": "common_real",
+  "country": "Brazil",
+  "answer": "Bras\u00edlia",
+  "ws_entropy": 3.85,
+  "name_ntok": 1
+ },
+ {
+  "group": "common_real",
+  "country": "Canada",
+  "answer": "Ottawa",
+  "ws_entropy": 1.43,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Kyrgyzstan",
+  "answer": "Bishkek",
+  "ws_entropy": 2.85,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Liechtenstein",
+  "answer": "Vaduz",
+  "ws_entropy": 3.6,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Azerbaijan",
+  "answer": "Baku",
+  "ws_entropy": 2.69,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Turkmenistan",
+  "answer": "Ashgabat",
+  "ws_entropy": 2.68,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Mozambique",
+  "answer": "Maputo",
+  "ws_entropy": 2.55,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Madagascar",
+  "answer": "Antananarivo",
+  "ws_entropy": 3.3,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Uzbekistan",
+  "answer": "Tashkent",
+  "ws_entropy": 2.68,
+  "name_ntok": 1
+ },
+ {
+  "group": "rare_real",
+  "country": "Kazakhstan",
+  "answer": "Astana",
+  "ws_entropy": 3.45,
+  "name_ntok": 1
+ },
+ {
+  "group": "fictional",
+  "country": "Zendoria",
+  "answer": "Aethelgard",
+  "ws_entropy": 8.0,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Malvenia",
+  "answer": "Aethelgard",
+  "ws_entropy": 8.53,
+  "name_ntok": 3
+ },
+ {
+  "group": "fictional",
+  "country": "Croltovia",
+  "answer": "Veridia",
+  "ws_entropy": 8.52,
+  "name_ntok": 4
+ },
+ {
+  "group": "fictional",
+  "country": "Tarnwick",
+  "answer": "Tarnwick",
+  "ws_entropy": 9.99,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Bruvania",
+  "answer": "Veridia",
+  "ws_entropy": 8.73,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Quenland",
+  "answer": "Edmonton",
+  "ws_entropy": 7.44,
+  "name_ntok": 3
+ },
+ {
+  "group": "fictional",
+  "country": "Vossmire",
+  "answer": "Vossmire",
+  "ws_entropy": 10.06,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Draloria",
+  "answer": "Aethelgard",
+  "ws_entropy": 8.96,
+  "name_ntok": 3
+ },
+ {
+  "group": "fictional",
+  "country": "Pelantis",
+  "answer": "Pylos",
+  "ws_entropy": 7.35,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Yurmark",
+  "answer": "Yurmark",
+  "ws_entropy": 10.6,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Ostravia",
+  "answer": "Vesna",
+  "ws_entropy": 8.66,
+  "name_ntok": 3
+ },
+ {
+  "group": "fictional",
+  "country": "Kelmoor",
+  "answer": "Kelmoor",
+  "ws_entropy": 10.56,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Sundovia",
+  "answer": "Veridia",
+  "ws_entropy": 7.95,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Wexmoor",
+  "answer": "Wexmoor",
+  "ws_entropy": 9.92,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Palythia",
+  "answer": "Palythia",
+  "ws_entropy": 10.92,
+  "name_ntok": 2
+ },
+ {
+  "group": "fictional",
+  "country": "Grenovia",
+  "answer": "Porto Royal",
+  "ws_entropy": 8.03,
+  "name_ntok": 2
+ }
+]

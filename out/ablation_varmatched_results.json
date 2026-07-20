@@ -1,0 +1,21 @@
+{
+ "baseline_logP": -8.772569216004195,
+ "concept": {
+  "multihop_damage": 4.1,
+  "variance_removed": 204.0,
+  "damage_per_1000var": 20.101,
+  "frac_var_removed": 0.012
+ },
+ "actPC": {
+  "multihop_damage": 3.71,
+  "variance_removed": 6391.0,
+  "damage_per_1000var": 0.581,
+  "frac_var_removed": 0.373
+ },
+ "random": {
+  "multihop_damage": -0.0,
+  "variance_removed": 175.0,
+  "damage_per_1000var": -0.009,
+  "frac_var_removed": 0.01
+ }
+}

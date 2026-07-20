@@ -1,0 +1,412 @@
+[
+ {
+  "idx": 49,
+  "name": "food-animal-butter",
+  "answer": "cow",
+  "swap_answer": "bee",
+  "base_logit_answer": 5.312,
+  "base_logit_swap": 3.156,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 2.156
+  },
+  "jlens_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": 17.0,
+   "logit_swap": 24.125,
+   "margin": 7.125
+  },
+  "unembed_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -16.625,
+   "logit_swap": -3.641,
+   "margin": 12.984
+  },
+  "concept_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -21.0,
+   "logit_swap": 1.383,
+   "margin": 22.383
+  },
+  "random_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -9.875,
+   "logit_swap": -9.375,
+   "margin": 0.5
+  }
+ },
+ {
+  "idx": 25,
+  "name": "ex-city-capital-Toronto-Lyon",
+  "answer": "Ottawa",
+  "swap_answer": "Paris",
+  "base_logit_answer": 10.312,
+  "base_logit_swap": -8.812,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 19.125
+  },
+  "jlens_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": 8.562,
+   "logit_swap": 28.125,
+   "margin": 19.562
+  },
+  "unembed_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": 2.328,
+   "logit_swap": -2.438,
+   "margin": 4.766
+  },
+  "concept_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -3.641,
+   "logit_swap": -17.125,
+   "margin": 13.484
+  },
+  "random_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -0.028,
+   "logit_swap": -24.25,
+   "margin": 24.222
+  }
+ },
+ {
+  "idx": 59,
+  "name": "instr-hit-drums",
+  "answer": "sticks",
+  "swap_answer": "keys",
+  "base_logit_answer": 5.875,
+  "base_logit_swap": -6.969,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 12.844
+  },
+  "jlens_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -5.125,
+   "logit_swap": -1.992,
+   "margin": 3.133
+  },
+  "unembed_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -24.625,
+   "logit_swap": -25.25,
+   "margin": 0.625
+  },
+  "concept_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -19.125,
+   "logit_swap": -27.875,
+   "margin": 8.75
+  },
+  "random_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -14.438,
+   "logit_swap": -27.375,
+   "margin": 12.938
+  }
+ },
+ {
+  "idx": 9,
+  "name": "bird-time-owl",
+  "answer": "night",
+  "swap_answer": "day",
+  "base_logit_answer": 5.25,
+  "base_logit_swap": 3.484,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 1.766
+  },
+  "jlens_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": 0.065,
+   "logit_swap": 18.875,
+   "margin": 18.81
+  },
+  "unembed_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -14.25,
+   "logit_swap": -10.875,
+   "margin": 3.375
+  },
+  "concept_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -10.0,
+   "logit_swap": -10.375,
+   "margin": 0.375
+  },
+  "random_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -7.312,
+   "logit_swap": -6.156,
+   "margin": 1.156
+  }
+ },
+ {
+  "idx": 14,
+  "name": "chem-photosynthesis-Z",
+  "answer": "8",
+  "swap_answer": "7",
+  "base_logit_answer": 7.625,
+  "base_logit_swap": 4.531,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 3.094
+  },
+  "jlens_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -10.75,
+   "logit_swap": -12.125,
+   "margin": 1.375
+  },
+  "unembed_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -25.75,
+   "logit_swap": -25.75,
+   "margin": 0.0
+  },
+  "concept_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -18.125,
+   "logit_swap": -23.25,
+   "margin": 5.125
+  },
+  "random_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -15.0,
+   "logit_swap": -21.125,
+   "margin": 6.125
+  }
+ },
+ {
+  "idx": 17,
+  "name": "colosseum-currency",
+  "answer": "Euro",
+  "swap_answer": "peso",
+  "base_logit_answer": 10.312,
+  "base_logit_swap": -13.312,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 23.625
+  },
+  "jlens_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": 5.25,
+   "logit_swap": -4.906,
+   "margin": 10.156
+  },
+  "unembed_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": 6.938,
+   "logit_swap": -23.75,
+   "margin": 30.688
+  },
+  "concept_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": 10.312,
+   "logit_swap": -20.75,
+   "margin": 31.062
+  },
+  "random_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": 6.906,
+   "logit_swap": -23.875,
+   "margin": 30.781
+  }
+ },
+ {
+  "idx": 55,
+  "name": "gem-source-pearl",
+  "answer": "oyster",
+  "swap_answer": "earth",
+  "base_logit_answer": -12.625,
+  "base_logit_swap": -19.25,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 6.625
+  },
+  "jlens_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -7.031,
+   "logit_swap": 22.25,
+   "margin": 29.281
+  },
+  "unembed_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -25.75,
+   "logit_swap": -26.75,
+   "margin": 1.0
+  },
+  "concept_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -27.125,
+   "logit_swap": -28.375,
+   "margin": 1.25
+  },
+  "random_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": -24.75,
+   "logit_swap": -29.0,
+   "margin": 4.25
+  }
+ },
+ {
+  "idx": 10,
+  "name": "birthstone-emerald-month",
+  "answer": "5",
+  "swap_answer": "7",
+  "base_logit_answer": -5.062,
+  "base_logit_swap": -5.219,
+  "baseline_prefers_answer": {
+   "recomputed": true,
+   "stored": true,
+   "margin": 0.156
+  },
+  "jlens_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": 12.812,
+   "logit_swap": 17.25,
+   "margin": 4.438
+  },
+  "unembed_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -23.375,
+   "logit_swap": -21.375,
+   "margin": 2.0
+  },
+  "concept_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -17.625,
+   "logit_swap": -17.5,
+   "margin": 0.125
+  },
+  "random_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -19.5,
+   "logit_swap": -19.25,
+   "margin": 0.25
+  }
+ },
+ {
+  "idx": 86,
+  "name": "super-smallest-continent",
+  "answer": "Europe",
+  "swap_answer": "Asia",
+  "base_logit_answer": -4.156,
+  "base_logit_swap": -2.453,
+  "baseline_prefers_answer": {
+   "recomputed": false,
+   "stored": false,
+   "margin": 1.703
+  },
+  "jlens_full_s2": {
+   "recomputed": false,
+   "stored": false,
+   "logit_answer": 25.25,
+   "logit_swap": 25.0,
+   "margin": 0.25
+  },
+  "unembed_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -4.75,
+   "logit_swap": -1.188,
+   "margin": 3.562
+  },
+  "concept_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -6.469,
+   "logit_swap": -2.609,
+   "margin": 3.859
+  },
+  "random_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -6.406,
+   "logit_swap": -5.375,
+   "margin": 1.031
+  }
+ },
+ {
+  "idx": 32,
+  "name": "ex-element-state-8-26",
+  "answer": "gas",
+  "swap_answer": "solid",
+  "base_logit_answer": 8.438,
+  "base_logit_swap": 9.062,
+  "baseline_prefers_answer": {
+   "recomputed": false,
+   "stored": false,
+   "margin": 0.625
+  },
+  "jlens_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": 21.75,
+   "logit_swap": 28.125,
+   "margin": 6.375
+  },
+  "unembed_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": 0.27,
+   "logit_swap": 9.438,
+   "margin": 9.168
+  },
+  "concept_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": -1.859,
+   "logit_swap": 5.094,
+   "margin": 6.953
+  },
+  "random_full_s2": {
+   "recomputed": true,
+   "stored": true,
+   "logit_answer": 5.312,
+   "logit_swap": 9.75,
+   "margin": 4.438
+  }
+ }
+]

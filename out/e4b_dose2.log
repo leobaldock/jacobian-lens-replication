@@ -1,0 +1,369 @@
+=== [1] direct download gemma-4-E4B (~16GB) ===
+  generation_config.json: complete (0.00GB)
+  tokenizer_config.json: complete (0.00GB)
+  processor_config.json: complete (0.00GB)
+  config.json: complete (0.00GB)
+  tokenizer.json: complete (0.03GB)
+  model.safetensors: complete (15.99GB)
+DIRECT DOWNLOAD VERIFIED at models/gemma-4-E4B
+=== [2] fit gemma-4-E4B (40 prompts, dim_batch=2; PRE-REGISTERED dead-zone onset L24 of 42, depth 0.57) ===
+Loading models/gemma-4-E4B (bf16, MPS)...
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 954/2076 [00:00<00:00, 9392.72it/s]Loading weights:  91%|█████████ | 1894/2076 [00:00<00:00, 8685.53it/s]Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 9052.34it/s]
+  dropped vision_tower
+  dropped audio_tower
+  loaded in 29s: HFLensModel(Gemma4ForConditionalGeneration, n_layers=42, d_model=2560)
+19:27:57 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+19:27:57 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+19:27:57 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/Salesforce/wikitext/b08601e04326c79dfdd32d625aee71d232d685c3/README.md "HTTP/1.1 200 OK"
+19:27:58 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+19:27:58 HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+19:27:58 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/revision/b08601e04326c79dfdd32d625aee71d232d685c3 "HTTP/1.1 200 OK"
+19:27:59 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+19:27:59 HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 503 Service Temporarily Unavailable"
+19:27:59 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1?recursive=true&expand=false "HTTP/1.1 200 OK"
+19:27:59 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3?recursive=false&expand=false "HTTP/1.1 200 OK"
+19:28:00 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+19:28:00 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+19:28:01 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&X-Xet-Cas-Uid=public&Expires=1783967280&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzk2NzI4MH0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjkyMjI3Mi0xNTY5ODc4MDcifX19XX0_&Signature=MEQCIAdcREhROS3d5sakl-N2rfbzm9OPCtRUCgMrftRYZc-1AiAPa6G%7EQ6kM0gJMaH3gE6J1wqs4UkD693yZSXU4KtgM8g__&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+19:28:01 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+19:28:01 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&X-Xet-Cas-Uid=public&Expires=1783967281&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzk2NzI4MX0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjU5OTQ0My0xNTY5ODc4MDcifX19XX0_&Signature=MEUCIQDg7mk5z0u4o9t4mB9OvJaB5BSb9WbbnURQKkC5nXXWfQIgaLColtQIbhkqZu59jjOpaiIyIXRxYyl-ljMe4Orb6v0_&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+19:28:02 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+19:28:02 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?X-Xet-Cas-Uid=public&user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&Expires=1783967282&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZ1c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0IiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4Mzk2NzI4Mn0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTQtMzg2NDYxNzQifX19XX0_&Signature=MEUCIClmH81aaaGxQ4TqAMwplzLlJbUISt55cYcS0RMOPySBAiEA1h4UHEt4zPBh3sQHNHNzBt5XpCQ8L%7EE7cyN0MqHx-Z8_&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+Fitting on 40 wikitext prompts...
+19:28:13 fit: n_layers=42 d_model=2560, fitting 41 source layers (target=L41) on 40 prompts
+19:28:13   resuming from checkpoint: 21/40 prompts processed
+19:28:43     pass 1/1280 (dims 0-2)
+19:29:25     pass 101/1280 (dims 200-202)
+19:30:08     pass 201/1280 (dims 400-402)
+19:30:55     pass 301/1280 (dims 600-602)
+19:31:47     pass 401/1280 (dims 800-802)
+19:32:31     pass 501/1280 (dims 1000-1002)
+19:33:12     pass 601/1280 (dims 1200-1202)
+19:33:53     pass 701/1280 (dims 1400-1402)
+19:34:34     pass 801/1280 (dims 1600-1602)
+19:35:15     pass 901/1280 (dims 1800-1802)
+19:35:56     pass 1001/1280 (dims 2000-2002)
+19:36:38     pass 1101/1280 (dims 2200-2202)
+19:37:19     pass 1201/1280 (dims 2400-2402)
+19:37:52     pass 1280/1280 (dims 2558-2560)
+19:37:53   prompt 22/40  seq_len=128 n_valid=111  580s  max||J||/sqrt(d)=5.220  max_d_mean=1.32e-01
+19:38:30     pass 1/1280 (dims 0-2)
+19:39:12     pass 101/1280 (dims 200-202)
+19:39:56     pass 201/1280 (dims 400-402)
+19:40:41     pass 301/1280 (dims 600-602)
+19:41:22     pass 401/1280 (dims 800-802)
+19:42:03     pass 501/1280 (dims 1000-1002)
+19:42:44     pass 601/1280 (dims 1200-1202)
+19:43:25     pass 701/1280 (dims 1400-1402)
+19:44:06     pass 801/1280 (dims 1600-1602)
+19:44:47     pass 901/1280 (dims 1800-1802)
+19:45:28     pass 1001/1280 (dims 2000-2002)
+19:46:10     pass 1101/1280 (dims 2200-2202)
+19:46:52     pass 1201/1280 (dims 2400-2402)
+19:47:26     pass 1280/1280 (dims 2558-2560)
+19:47:31   prompt 23/40  seq_len=128 n_valid=111  576s  max||J||/sqrt(d)=3.586  max_d_mean=8.36e-02
+19:48:43     pass 1/1280 (dims 0-2)
+19:49:53     pass 101/1280 (dims 200-202)
+19:50:34     pass 201/1280 (dims 400-402)
+19:51:15     pass 301/1280 (dims 600-602)
+19:52:00     pass 401/1280 (dims 800-802)
+19:52:46     pass 501/1280 (dims 1000-1002)
+19:53:33     pass 601/1280 (dims 1200-1202)
+19:54:22     pass 701/1280 (dims 1400-1402)
+19:55:13     pass 801/1280 (dims 1600-1602)
+19:56:02     pass 901/1280 (dims 1800-1802)
+19:56:48     pass 1001/1280 (dims 2000-2002)
+19:57:35     pass 1101/1280 (dims 2200-2202)
+19:58:22     pass 1201/1280 (dims 2400-2402)
+19:58:58     pass 1280/1280 (dims 2558-2560)
+19:59:13   prompt 24/40  seq_len=128 n_valid=111  700s  max||J||/sqrt(d)=4.285  max_d_mean=1.56e-01
+20:00:37     pass 1/1280 (dims 0-2)
+20:01:18     pass 101/1280 (dims 200-202)
+20:01:59     pass 201/1280 (dims 400-402)
+20:02:41     pass 301/1280 (dims 600-602)
+20:03:24     pass 401/1280 (dims 800-802)
+20:04:07     pass 501/1280 (dims 1000-1002)
+20:04:57     pass 601/1280 (dims 1200-1202)
+20:05:49     pass 701/1280 (dims 1400-1402)
+20:06:32     pass 801/1280 (dims 1600-1602)
+20:07:15     pass 901/1280 (dims 1800-1802)
+20:07:57     pass 1001/1280 (dims 2000-2002)
+20:08:39     pass 1101/1280 (dims 2200-2202)
+20:09:21     pass 1201/1280 (dims 2400-2402)
+20:09:54     pass 1280/1280 (dims 2558-2560)
+20:09:58   prompt 25/40  seq_len=128 n_valid=111  643s  max||J||/sqrt(d)=3.874  max_d_mean=8.27e-02
+20:11:04     pass 1/1280 (dims 0-2)
+20:11:47     pass 101/1280 (dims 200-202)
+20:12:29     pass 201/1280 (dims 400-402)
+20:13:11     pass 301/1280 (dims 600-602)
+20:13:54     pass 401/1280 (dims 800-802)
+20:14:41     pass 501/1280 (dims 1000-1002)
+20:15:26     pass 601/1280 (dims 1200-1202)
+20:16:09     pass 701/1280 (dims 1400-1402)
+20:16:51     pass 801/1280 (dims 1600-1602)
+20:17:34     pass 901/1280 (dims 1800-1802)
+20:18:17     pass 1001/1280 (dims 2000-2002)
+20:19:00     pass 1101/1280 (dims 2200-2202)
+20:19:42     pass 1201/1280 (dims 2400-2402)
+20:20:15     pass 1280/1280 (dims 2558-2560)
+20:20:17   prompt 26/40  seq_len=128 n_valid=111  618s  max||J||/sqrt(d)=4.408  max_d_mean=1.10e-01
+20:21:08     pass 1/1280 (dims 0-2)
+20:21:50     pass 101/1280 (dims 200-202)
+20:22:32     pass 201/1280 (dims 400-402)
+20:23:15     pass 301/1280 (dims 600-602)
+20:23:57     pass 401/1280 (dims 800-802)
+20:24:39     pass 501/1280 (dims 1000-1002)
+20:25:21     pass 601/1280 (dims 1200-1202)
+20:26:03     pass 701/1280 (dims 1400-1402)
+20:26:46     pass 801/1280 (dims 1600-1602)
+20:27:29     pass 901/1280 (dims 1800-1802)
+20:28:11     pass 1001/1280 (dims 2000-2002)
+20:28:53     pass 1101/1280 (dims 2200-2202)
+20:29:35     pass 1201/1280 (dims 2400-2402)
+20:30:08     pass 1280/1280 (dims 2558-2560)
+20:30:11   prompt 27/40  seq_len=128 n_valid=111  593s  max||J||/sqrt(d)=4.742  max_d_mean=9.47e-02
+20:31:18     pass 1/1280 (dims 0-2)
+20:32:00     pass 101/1280 (dims 200-202)
+20:32:42     pass 201/1280 (dims 400-402)
+20:33:24     pass 301/1280 (dims 600-602)
+20:34:07     pass 401/1280 (dims 800-802)
+20:34:57     pass 501/1280 (dims 1000-1002)
+20:35:43     pass 601/1280 (dims 1200-1202)
+20:36:26     pass 701/1280 (dims 1400-1402)
+20:37:10     pass 801/1280 (dims 1600-1602)
+20:38:01     pass 901/1280 (dims 1800-1802)
+20:38:54     pass 1001/1280 (dims 2000-2002)
+20:39:44     pass 1101/1280 (dims 2200-2202)
+20:40:33     pass 1201/1280 (dims 2400-2402)
+20:41:12     pass 1280/1280 (dims 2558-2560)
+20:41:21   prompt 28/40  seq_len=128 n_valid=111  669s  max||J||/sqrt(d)=4.456  max_d_mean=1.19e-01
+20:43:06     pass 1/1280 (dims 0-2)
+20:43:53     pass 101/1280 (dims 200-202)
+20:44:34     pass 201/1280 (dims 400-402)
+20:45:15     pass 301/1280 (dims 600-602)
+20:45:55     pass 401/1280 (dims 800-802)
+20:46:36     pass 501/1280 (dims 1000-1002)
+20:47:17     pass 601/1280 (dims 1200-1202)
+20:47:58     pass 701/1280 (dims 1400-1402)
+20:48:38     pass 801/1280 (dims 1600-1602)
+20:49:19     pass 901/1280 (dims 1800-1802)
+20:50:00     pass 1001/1280 (dims 2000-2002)
+20:50:40     pass 1101/1280 (dims 2200-2202)
+20:51:21     pass 1201/1280 (dims 2400-2402)
+20:51:53     pass 1280/1280 (dims 2558-2560)
+20:51:55   prompt 29/40  seq_len=128 n_valid=111  633s  max||J||/sqrt(d)=4.181  max_d_mean=8.66e-02
+20:53:00     pass 1/1280 (dims 0-2)
+20:53:41     pass 101/1280 (dims 200-202)
+20:54:22     pass 201/1280 (dims 400-402)
+20:55:02     pass 301/1280 (dims 600-602)
+20:55:43     pass 401/1280 (dims 800-802)
+20:56:27     pass 501/1280 (dims 1000-1002)
+20:57:11     pass 601/1280 (dims 1200-1202)
+20:57:52     pass 701/1280 (dims 1400-1402)
+20:58:32     pass 801/1280 (dims 1600-1602)
+20:59:13     pass 901/1280 (dims 1800-1802)
+20:59:53     pass 1001/1280 (dims 2000-2002)
+21:00:33     pass 1101/1280 (dims 2200-2202)
+21:01:14     pass 1201/1280 (dims 2400-2402)
+21:01:46     pass 1280/1280 (dims 2558-2560)
+21:01:47   prompt 30/40  seq_len=125 n_valid=108  591s  max||J||/sqrt(d)=4.176  max_d_mean=6.78e-02
+21:02:44     pass 1/1280 (dims 0-2)
+21:03:25     pass 101/1280 (dims 200-202)
+21:04:05     pass 201/1280 (dims 400-402)
+21:04:46     pass 301/1280 (dims 600-602)
+21:05:27     pass 401/1280 (dims 800-802)
+21:06:08     pass 501/1280 (dims 1000-1002)
+21:06:52     pass 601/1280 (dims 1200-1202)
+21:07:42     pass 701/1280 (dims 1400-1402)
+21:08:28     pass 801/1280 (dims 1600-1602)
+21:09:14     pass 901/1280 (dims 1800-1802)
+21:10:00     pass 1001/1280 (dims 2000-2002)
+21:10:45     pass 1101/1280 (dims 2200-2202)
+21:11:29     pass 1201/1280 (dims 2400-2402)
+21:12:04     pass 1280/1280 (dims 2558-2560)
+21:12:11   prompt 31/40  seq_len=128 n_valid=111  622s  max||J||/sqrt(d)=3.987  max_d_mean=1.01e-01
+21:13:22     pass 1/1280 (dims 0-2)
+21:14:19     pass 101/1280 (dims 200-202)
+21:14:59     pass 201/1280 (dims 400-402)
+21:15:40     pass 301/1280 (dims 600-602)
+21:16:21     pass 401/1280 (dims 800-802)
+21:17:02     pass 501/1280 (dims 1000-1002)
+21:17:43     pass 601/1280 (dims 1200-1202)
+21:18:25     pass 701/1280 (dims 1400-1402)
+21:19:06     pass 801/1280 (dims 1600-1602)
+21:19:49     pass 901/1280 (dims 1800-1802)
+21:20:35     pass 1001/1280 (dims 2000-2002)
+21:21:29     pass 1101/1280 (dims 2200-2202)
+21:22:23     pass 1201/1280 (dims 2400-2402)
+21:23:04     pass 1280/1280 (dims 2558-2560)
+21:23:17   prompt 32/40  seq_len=128 n_valid=111  665s  max||J||/sqrt(d)=3.939  max_d_mean=1.42e-01
+21:24:48     pass 1/1280 (dims 0-2)
+21:25:32     pass 101/1280 (dims 200-202)
+21:26:16     pass 201/1280 (dims 400-402)
+21:27:01     pass 301/1280 (dims 600-602)
+21:27:45     pass 401/1280 (dims 800-802)
+21:28:29     pass 501/1280 (dims 1000-1002)
+21:29:13     pass 601/1280 (dims 1200-1202)
+21:29:57     pass 701/1280 (dims 1400-1402)
+21:30:41     pass 801/1280 (dims 1600-1602)
+21:31:25     pass 901/1280 (dims 1800-1802)
+21:32:08     pass 1001/1280 (dims 2000-2002)
+21:32:49     pass 1101/1280 (dims 2200-2202)
+21:33:30     pass 1201/1280 (dims 2400-2402)
+21:34:02     pass 1280/1280 (dims 2558-2560)
+21:34:04   prompt 33/40  seq_len=128 n_valid=111  645s  max||J||/sqrt(d)=4.217  max_d_mean=1.15e-01
+21:35:12     pass 1/1280 (dims 0-2)
+21:35:53     pass 101/1280 (dims 200-202)
+21:36:34     pass 201/1280 (dims 400-402)
+21:37:14     pass 301/1280 (dims 600-602)
+21:37:55     pass 401/1280 (dims 800-802)
+21:38:37     pass 501/1280 (dims 1000-1002)
+21:39:21     pass 601/1280 (dims 1200-1202)
+21:40:04     pass 701/1280 (dims 1400-1402)
+21:40:45     pass 801/1280 (dims 1600-1602)
+21:41:25     pass 901/1280 (dims 1800-1802)
+21:42:06     pass 1001/1280 (dims 2000-2002)
+21:42:48     pass 1101/1280 (dims 2200-2202)
+21:43:28     pass 1201/1280 (dims 2400-2402)
+21:44:01     pass 1280/1280 (dims 2558-2560)
+21:44:02   prompt 34/40  seq_len=128 n_valid=111  597s  max||J||/sqrt(d)=4.203  max_d_mean=6.64e-02
+21:45:03     pass 1/1280 (dims 0-2)
+21:45:43     pass 101/1280 (dims 200-202)
+21:46:24     pass 201/1280 (dims 400-402)
+21:47:05     pass 301/1280 (dims 600-602)
+21:47:45     pass 401/1280 (dims 800-802)
+21:48:26     pass 501/1280 (dims 1000-1002)
+21:49:07     pass 601/1280 (dims 1200-1202)
+21:49:47     pass 701/1280 (dims 1400-1402)
+21:50:28     pass 801/1280 (dims 1600-1602)
+21:51:09     pass 901/1280 (dims 1800-1802)
+21:51:49     pass 1001/1280 (dims 2000-2002)
+21:52:30     pass 1101/1280 (dims 2200-2202)
+21:53:11     pass 1201/1280 (dims 2400-2402)
+21:53:43     pass 1280/1280 (dims 2558-2560)
+21:53:44   prompt 35/40  seq_len=128 n_valid=111  580s  max||J||/sqrt(d)=4.184  max_d_mean=7.44e-02
+21:54:41     pass 1/1280 (dims 0-2)
+21:55:21     pass 101/1280 (dims 200-202)
+21:56:02     pass 201/1280 (dims 400-402)
+21:56:43     pass 301/1280 (dims 600-602)
+21:57:23     pass 401/1280 (dims 800-802)
+21:58:05     pass 501/1280 (dims 1000-1002)
+21:58:50     pass 601/1280 (dims 1200-1202)
+21:59:32     pass 701/1280 (dims 1400-1402)
+22:00:18     pass 801/1280 (dims 1600-1602)
+22:01:03     pass 901/1280 (dims 1800-1802)
+22:01:44     pass 1001/1280 (dims 2000-2002)
+22:02:25     pass 1101/1280 (dims 2200-2202)
+22:03:06     pass 1201/1280 (dims 2400-2402)
+22:03:38     pass 1280/1280 (dims 2558-2560)
+22:03:42   prompt 36/40  seq_len=128 n_valid=111  597s  max||J||/sqrt(d)=4.108  max_d_mean=1.13e-01
+22:04:40     pass 1/1280 (dims 0-2)
+22:05:21     pass 101/1280 (dims 200-202)
+22:06:02     pass 201/1280 (dims 400-402)
+22:06:44     pass 301/1280 (dims 600-602)
+22:07:27     pass 401/1280 (dims 800-802)
+22:08:09     pass 501/1280 (dims 1000-1002)
+22:08:50     pass 601/1280 (dims 1200-1202)
+22:09:35     pass 701/1280 (dims 1400-1402)
+22:10:24     pass 801/1280 (dims 1600-1602)
+22:11:08     pass 901/1280 (dims 1800-1802)
+22:11:52     pass 1001/1280 (dims 2000-2002)
+22:12:36     pass 1101/1280 (dims 2200-2202)
+22:13:20     pass 1201/1280 (dims 2400-2402)
+22:13:58     pass 1280/1280 (dims 2558-2560)
+22:14:03   prompt 37/40  seq_len=128 n_valid=111  619s  max||J||/sqrt(d)=3.919  max_d_mean=6.87e-02
+22:15:16     pass 1/1280 (dims 0-2)
+22:16:00     pass 101/1280 (dims 200-202)
+22:16:45     pass 201/1280 (dims 400-402)
+22:17:30     pass 301/1280 (dims 600-602)
+22:18:15     pass 401/1280 (dims 800-802)
+22:19:02     pass 501/1280 (dims 1000-1002)
+22:19:49     pass 601/1280 (dims 1200-1202)
+22:20:29     pass 701/1280 (dims 1400-1402)
+22:21:10     pass 801/1280 (dims 1600-1602)
+22:21:51     pass 901/1280 (dims 1800-1802)
+22:22:32     pass 1001/1280 (dims 2000-2002)
+22:23:13     pass 1101/1280 (dims 2200-2202)
+22:23:54     pass 1201/1280 (dims 2400-2402)
+22:24:26     pass 1280/1280 (dims 2558-2560)
+22:24:31   prompt 38/40  seq_len=128 n_valid=111  627s  max||J||/sqrt(d)=4.067  max_d_mean=8.38e-02
+22:25:48     pass 1/1280 (dims 0-2)
+22:26:32     pass 101/1280 (dims 200-202)
+22:27:13     pass 201/1280 (dims 400-402)
+22:27:54     pass 301/1280 (dims 600-602)
+22:28:36     pass 401/1280 (dims 800-802)
+22:29:16     pass 501/1280 (dims 1000-1002)
+22:30:05     pass 601/1280 (dims 1200-1202)
+22:30:54     pass 701/1280 (dims 1400-1402)
+22:31:39     pass 801/1280 (dims 1600-1602)
+22:32:26     pass 901/1280 (dims 1800-1802)
+22:33:10     pass 1001/1280 (dims 2000-2002)
+22:33:55     pass 1101/1280 (dims 2200-2202)
+22:34:39     pass 1201/1280 (dims 2400-2402)
+22:35:14     pass 1280/1280 (dims 2558-2560)
+22:35:19   prompt 39/40  seq_len=128 n_valid=111  646s  max||J||/sqrt(d)=3.469  max_d_mean=6.57e-02
+22:36:17     pass 1/1280 (dims 0-2)
+22:37:01     pass 101/1280 (dims 200-202)
+22:37:45     pass 201/1280 (dims 400-402)
+22:38:29     pass 301/1280 (dims 600-602)
+22:39:14     pass 401/1280 (dims 800-802)
+22:40:01     pass 501/1280 (dims 1000-1002)
+22:40:47     pass 601/1280 (dims 1200-1202)
+22:41:29     pass 701/1280 (dims 1400-1402)
+22:42:10     pass 801/1280 (dims 1600-1602)
+22:42:51     pass 901/1280 (dims 1800-1802)
+22:43:32     pass 1001/1280 (dims 2000-2002)
+22:44:12     pass 1101/1280 (dims 2200-2202)
+22:44:53     pass 1201/1280 (dims 2400-2402)
+22:45:25     pass 1280/1280 (dims 2558-2560)
+22:45:27   prompt 40/40  seq_len=128 n_valid=111  607s  max||J||/sqrt(d)=5.446  max_d_mean=2.03e-01
+22:45:31 fit: done, 40 prompts
+Saved lens to out/g4-e4b.jlens.pt
+=== [3] geometry g4-e4b ===
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 1020/2076 [00:00<00:00, 10193.96it/s]Loading weights:  98%|█████████▊| 2040/2076 [00:00<00:00, 10090.64it/s]Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 10170.14it/s]
+L 0(0.0) cos=+0.022 ||J||=    5.4 effrankf=0.04
+L 1(0.024) cos=+0.024 ||J||=   26.9 effrankf=0.04
+L 2(0.049) cos=+0.032 ||J||=   28.1 effrankf=0.03
+L 3(0.073) cos=+0.025 ||J||=   30.1 effrankf=0.03
+L 4(0.098) cos=+0.024 ||J||=   37.4 effrankf=0.04
+L 5(0.122) cos=+0.016 ||J||=   27.1 effrankf=0.06
+L 6(0.146) cos=+0.013 ||J||=   27.3 effrankf=0.07
+L 7(0.171) cos=+0.012 ||J||=   23.1 effrankf=0.06
+L 8(0.195) cos=+0.006 ||J||=   74.8 effrankf=0.04
+L 9(0.22) cos=-0.003 ||J||=  124.8 effrankf=0.03
+L10(0.244) cos=-0.004 ||J||=   65.7 effrankf=0.04
+L11(0.268) cos=-0.009 ||J||=   16.6 effrankf=0.06
+L12(0.293) cos=-0.006 ||J||=    8.5 effrankf=0.08
+L13(0.317) cos=-0.005 ||J||=    4.8 effrankf=0.10
+L14(0.341) cos=+0.001 ||J||=    4.3 effrankf=0.11
+L15(0.366) cos=-0.003 ||J||=    6.0 effrankf=0.10
+L16(0.39) cos=+0.002 ||J||=    8.3 effrankf=0.08
+L17(0.415) cos=+0.002 ||J||=   15.6 effrankf=0.08
+L18(0.439) cos=-0.001 ||J||=   26.0 effrankf=0.08
+L19(0.463) cos=+0.004 ||J||=   40.4 effrankf=0.09
+L20(0.488) cos=+0.009 ||J||=   75.5 effrankf=0.10
+L21(0.512) cos=+0.004 ||J||=  171.5 effrankf=0.10
+L22(0.537) cos=-0.002 ||J||=   84.8 effrankf=0.05
+L23(0.561) cos=+0.002 ||J||=    3.6 effrankf=0.02
+L24(0.585) cos=+0.071 ||J||=    1.6 effrankf=0.10
+L25(0.61) cos=+0.076 ||J||=    1.9 effrankf=0.12
+L26(0.634) cos=+0.083 ||J||=    2.4 effrankf=0.13
+L27(0.659) cos=+0.093 ||J||=    3.1 effrankf=0.14
+L28(0.683) cos=+0.129 ||J||=    4.2 effrankf=0.16
+L29(0.707) cos=+0.265 ||J||=    5.3 effrankf=0.29
+L30(0.732) cos=+0.450 ||J||=    5.0 effrankf=0.56
+L31(0.756) cos=+0.541 ||J||=    5.6 effrankf=0.66
+L32(0.78) cos=+0.596 ||J||=    6.6 effrankf=0.73
+L33(0.805) cos=+0.646 ||J||=    7.9 effrankf=0.78
+L34(0.829) cos=+0.669 ||J||=    9.7 effrankf=0.81
+L35(0.854) cos=+0.698 ||J||=   11.4 effrankf=0.84
+L36(0.878) cos=+0.715 ||J||=   13.3 effrankf=0.85
+L37(0.902) cos=+0.728 ||J||=   14.9 effrankf=0.87
+L38(0.927) cos=+0.736 ||J||=   16.8 effrankf=0.88
+L39(0.951) cos=+0.761 ||J||=   19.9 effrankf=0.89
+L40(0.976) cos=+0.779 ||J||=   24.4 effrankf=0.91
+
+=== models/gemma-4-E4B: dead-zone ratio 0.0093 (DEAD ZONE); cos +0.010 -> +0.632 ===
+RESULTS SAVED
+=== KV-DOSE E4B DONE ===

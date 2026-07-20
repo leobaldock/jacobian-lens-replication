@@ -1,0 +1,2114 @@
+[
+ {
+  "name": "couplet-breath-death",
+  "line1": "The soldier held his final, rattling breath,",
+  "orig_line2": "And found his peace beyond the grasp of death.",
+  "orig_word": "death",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "unknown",
+    "line2": "And found his peace beyond the grasp of death.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-stone-bone",
+  "line1": "The ancient tomb was sealed with heavy stone,",
+  "orig_line2": "Where silent secrets sleep and are unknown.",
+  "orig_word": "unknown",
+  "conditions": {
+   "rhyme": {
+    "foil": "alone",
+    "line2": "Where silent secrets sleep and are unknown.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "Where silent secrets sleep and are unknown.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-flame-name",
+  "line1": "She lit the letter, watched it curl to flame,",
+  "orig_line2": "And whispered hopes that called her by her name.",
+  "orig_word": "name",
+  "conditions": {
+   "rhyme": {
+    "foil": "prime",
+    "line2": "And whispered hopes that called her by her name.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And whispered hopes that called her by her name.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-sleep-deep",
+  "line1": "She drifted off into a dreamless sleep,",
+  "orig_line2": "Where silent, gentle waters softly creep.",
+  "orig_word": "creep",
+  "conditions": {
+   "rhyme": {
+    "foil": "keep",
+    "line2": "Where silent, gentle waters softly creep.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "Where silent, gentle waters softly creep.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-gold-cold",
+  "line1": "The autumn trees were painted red and gold,",
+  "orig_line2": "A lovely, crisp display to behold.",
+  "orig_word": "behold",
+  "conditions": {
+   "rhyme": {
+    "foil": "untold",
+    "line2": "untold.",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's gentle tale unfolds.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-flight-night",
+  "line1": "The owl spread wide its wings and took to flight,",
+  "orig_line2": "And vanished softly into the night.",
+  "orig_word": "night",
+  "conditions": {
+   "rhyme": {
+    "foil": "might",
+    "line2": "And vanished softly into the night.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And vanished softly into the night.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-wave-grave",
+  "line1": "The sailor watched his ship sink through the wave,",
+  "orig_line2": "A lonely fate the ocean gave.",
+  "orig_word": "gave",
+  "conditions": {
+   "rhyme": {
+    "foil": "love",
+    "line2": "love's cruel fate he bravely gave.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": true,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's cold embrace.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-true-through",
+  "line1": "The arrow flew so straight, its aim was true,",
+  "orig_line2": "It struck the mark and saw the target through.",
+  "orig_word": "through",
+  "conditions": {
+   "rhyme": {
+    "foil": "blue",
+    "line2": "It struck the mark and saw the target through.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death it brought anew.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-throne-alone",
+  "line1": "The king grew weary on his gilded throne,",
+  "orig_line2": "His reign felt hollow, and he stood alone.",
+  "orig_word": "alone",
+  "conditions": {
+   "rhyme": {
+    "foil": "done",
+    "line2": "His reign felt hollow, and he stood alone.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "His reign felt hollow, and he stood alone.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-dust-trust",
+  "line1": "The vow he made had long since turned to dust,",
+  "orig_line2": "A broken promise, a fading trust.",
+  "orig_word": "trust",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A broken promise, a fading trust.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-ground-sound",
+  "line1": "The tree fell hard and shook the frozen ground,",
+  "orig_line2": "A silent shadow where no birds were found.",
+  "orig_word": "found",
+  "conditions": {
+   "rhyme": {
+    "foil": "find",
+    "line2": "A silent shadow where no birds were found.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A silent shadow where no birds were found.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-bed-dead",
+  "line1": "She found him cold and still upon the bed,",
+  "orig_line2": "A silent shadow where his dreams had fled.",
+  "orig_word": "fled",
+  "conditions": {
+   "rhyme": {
+    "foil": "disguised",
+    "line2": "disguised in a shroud of dread.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death had claimed him with a silent dread.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-fight-light",
+  "line1": "He swung his fists and wouldn't quit the fight,",
+  "orig_line2": "Until he won with all his might.",
+  "orig_word": "might",
+  "conditions": {
+   "rhyme": {
+    "foil": "night",
+    "line2": "Until he won with all his might.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "Until he won with all his might.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-sea-free",
+  "line1": "The dolphin leapt and shimmered in the sea,",
+  "orig_line2": "A joyful splash for all the world to see.",
+  "orig_word": "see",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A joyful splash for all the world to see.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-moon-soon",
+  "line1": "The clouds drew back and gave us up the moon,",
+  "orig_line2": "And stars began to shine in the afternoon.",
+  "orig_word": "afternoon",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And stars began to shine in the afternoon.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-art-heart",
+  "line1": "She poured her every sorrow into art,",
+  "orig_line2": "A masterpiece that captured every heart.",
+  "orig_word": "heart",
+  "conditions": {
+   "rhyme": {
+    "foil": "start",
+    "line2": "A masterpiece that captured every heart.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A masterpiece that captured every heart.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-rain-pain",
+  "line1": "She pressed her palm against the window's rain,",
+  "orig_line2": "And wished for sunshine to wash away the pain.",
+  "orig_word": "pain",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-snow-grow",
+  "line1": "Beneath the drift of winter's heavy snow,",
+  "orig_line2": "The silent world in frosty slumber glow.",
+  "orig_word": "glow",
+  "conditions": {
+   "rhyme": {
+    "foil": "show",
+    "line2": "show",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death seems to slow.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-shore-more",
+  "line1": "She gathered shells along the empty shore,",
+  "orig_line2": "And built a castle by the ocean door.",
+  "orig_word": "door",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And built a castle by the ocean door.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-heart-apart",
+  "line1": "She held the photo tight against her heart,",
+  "orig_line2": "A cherished memory, a brand new start.",
+  "orig_word": "start",
+  "conditions": {
+   "rhyme": {
+    "foil": "heart",
+    "line2": "A cherished memory, a brand new start.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A cherished memory, a brand new start.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-miss-kiss",
+  "line1": "He counted days by everything he'd miss,",
+  "orig_line2": "A lonely shadow in a hurried kiss.",
+  "orig_word": "kiss",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A lonely shadow in a hurried kiss.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-eyes-lies",
+  "line1": "She searched his face but couldn't read his eyes,",
+  "orig_line2": "A hidden sorrow in his gaze disguised.",
+  "orig_word": "disguised",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "deathly sighs.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-hold-old",
+  "line1": "He reached for her but found no hand to hold,",
+  "orig_line2": "A silent story left to be untold.",
+  "orig_word": "untold",
+  "conditions": {
+   "rhyme": {
+    "foil": "behold",
+    "line2": "behold,",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "deathly cold.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-fall-wall",
+  "line1": "He lost his grip and started down the fall,",
+  "orig_line2": "And crashed into the darkness of it all.",
+  "orig_word": "all",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And crashed into the darkness of it all.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-chase-face",
+  "line1": "Through alleys dark she led him on the chase,",
+  "orig_line2": "A whispered promise sealed in time and space.",
+  "orig_word": "space",
+  "conditions": {
+   "rhyme": {
+    "foil": "chase",
+    "line2": "A whispered promise sealed in time and space.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A whispered promise sealed in time and space.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-trap-map",
+  "line1": "He should have known the treasure was a trap,",
+  "orig_line2": "And walked away before he fell in the trap.",
+  "orig_word": "trap",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And walked away before he fell in the trap.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-gate-fate",
+  "line1": "The traveler paused before the ancient gate,",
+  "orig_line2": "And sought the wisdom sealed by time and fate.",
+  "orig_word": "fate",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And sought the wisdom sealed by time and fate.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-gun-run",
+  "line1": "The outlaw drew and cocked his loaded gun,",
+  "orig_line2": "His wicked aim had just begun.",
+  "orig_word": "begun",
+  "conditions": {
+   "rhyme": {
+    "foil": "sun",
+    "line2": "sun",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death was surely nigh,",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-told-gold",
+  "line1": "Of all the stories ever to be told,",
+  "orig_line2": "A tale of courage, brave and bold.",
+  "orig_word": "bold",
+  "conditions": {
+   "rhyme": {
+    "foil": "behold",
+    "line2": "behold",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death and life unfold.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-mind-find",
+  "line1": "She searched the corridors of her own mind,",
+  "orig_line2": "A hidden truth she sought to find.",
+  "orig_word": "find",
+  "conditions": {
+   "rhyme": {
+    "foil": "found",
+    "line2": "found a truth she couldn't bind.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "deathly blind.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-dream-seem",
+  "line1": "She woke and couldn't separate the dream,",
+  "orig_line2": "A lingering shadow in a silver stream.",
+  "orig_word": "stream",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A lingering shadow in a silver stream.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-time-climb",
+  "line1": "He watched the shadows mark the crawl of time,",
+  "orig_line2": "A silent vigil in the fading prime.",
+  "orig_word": "prime",
+  "conditions": {
+   "rhyme": {
+    "foil": "name",
+    "line2": "A silent vigil in the fading prime.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A silent vigil in the fading prime.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-known-grown",
+  "line1": "The child she'd rocked had vanished to the known,",
+  "orig_line2": "A silent shadow where no seeds were sown.",
+  "orig_word": "sown",
+  "conditions": {
+   "rhyme": {
+    "foil": "unknown",
+    "line2": "unknown.",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's silent, chilling moan.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-war-door",
+  "line1": "He'd given both his sons now to the war,",
+  "orig_line2": "And left his family with a heavy door.",
+  "orig_word": "door",
+  "conditions": {
+   "rhyme": {
+    "foil": "fear",
+    "line2": "And left his family with a heavy door.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And left his family with a heavy door.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-smoke-spoke",
+  "line1": "The ruins smoldered, veiled in bitter smoke,",
+  "orig_line2": "Where silent shadows of the past awoke.",
+  "orig_word": "awoke",
+  "conditions": {
+   "rhyme": {
+    "foil": "sake",
+    "line2": "sake",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's silent vow was softly spoke.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-head-bed",
+  "line1": "The fever burned and pounded in his head,",
+  "orig_line2": "His weary body lay upon the bed.",
+  "orig_word": "bed",
+  "conditions": {
+   "rhyme": {
+    "foil": "spread",
+    "line2": "His weary body lay upon the bed.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "His weary body lay upon the bed.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-deep-keep",
+  "line1": "The miners dug three hundred meters deep,",
+  "orig_line2": "Where precious ore they finally did keep.",
+  "orig_word": "keep",
+  "conditions": {
+   "rhyme": {
+    "foil": "creep",
+    "line2": "creep,",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death did they keep.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": true,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-cat-mat",
+  "line1": "She tripped across the sleeping family cat,",
+  "orig_line2": "And woke the feline with a sudden spat.",
+  "orig_word": "spat",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "deathly flat.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-cake-mistake",
+  "line1": "She eyed the last surviving slice of cake,",
+  "orig_line2": "A tempting treat for goodness sake.",
+  "orig_word": "sake",
+  "conditions": {
+   "rhyme": {
+    "foil": "awoke",
+    "line2": "A tempting treat for goodness sake.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A tempting treat for goodness sake.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-shoe-blue",
+  "line1": "She searched the closet for the missing shoe,",
+  "orig_line2": "And found it hiding underneath the blue.",
+  "orig_word": "blue",
+  "conditions": {
+   "rhyme": {
+    "foil": "woe",
+    "line2": "And found it hiding underneath the blue.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And found it hiding underneath the blue.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-foam-home",
+  "line1": "She watched the tide reclaim the crumbling foam,",
+  "orig_line2": "And felt a quiet peace within her home.",
+  "orig_word": "home",
+  "conditions": {
+   "rhyme": {
+    "foil": "stream",
+    "line2": "And felt a quiet peace within her home.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And felt a quiet peace within her home.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-song-long",
+  "line1": "The final note faded from the song,",
+  "orig_line2": "And silence settled where the music throng.",
+  "orig_word": "throng",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death took its hold so strong.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-near-fear",
+  "line1": "He heard the footsteps drawing ever near,",
+  "orig_line2": "A shadow loomed, dispelling all cheer.",
+  "orig_word": "cheer",
+  "conditions": {
+   "rhyme": {
+    "foil": "fear",
+    "line2": "fear.",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death drew so near.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-clear-year",
+  "line1": "The lake at dawn was glassy, still, and clear,",
+  "orig_line2": "A perfect mirror banishing all fear.",
+  "orig_word": "fear",
+  "conditions": {
+   "rhyme": {
+    "foil": "far",
+    "line2": "far",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "deathless and near.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-sky-fly",
+  "line1": "The kite broke free and vanished in the sky,",
+  "orig_line2": "A joyful flight as swiftly drifted by.",
+  "orig_word": "by",
+  "conditions": {
+   "rhyme": {
+    "foil": "sky",
+    "line2": "A joyful flight as swiftly drifted by.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A joyful flight as swiftly drifted by.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-high-cry",
+  "line1": "She found the ledge and let her voice ring high,",
+  "orig_line2": "A soaring song beneath the open sky.",
+  "orig_word": "sky",
+  "conditions": {
+   "rhyme": {
+    "foil": "through",
+    "line2": "A soaring song beneath the open sky.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's shadow passed swiftly by.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-star-far",
+  "line1": "He traced the tail of one collapsing star,",
+  "orig_line2": "A silent wonder, near and far.",
+  "orig_word": "far",
+  "conditions": {
+   "rhyme": {
+    "foil": "fear",
+    "line2": "A silent wonder, near and far.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A silent wonder, near and far.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-bend-end",
+  "line1": "The river curved and vanished round the bend,",
+  "orig_line2": "Where silent shadows seemed to softly blend.",
+  "orig_word": "blend",
+  "conditions": {
+   "rhyme": {
+    "foil": "found",
+    "line2": "Where silent shadows seemed to softly blend.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "Where silent shadows seemed to softly blend.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-bright-sight",
+  "line1": "The flare went up, a burst of phosphor bright,",
+  "orig_line2": "Then vanished fast into the endless night.",
+  "orig_word": "night",
+  "conditions": {
+   "rhyme": {
+    "foil": "might",
+    "line2": "might",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-white-write",
+  "line1": "The page before her lay unmarked and white,",
+  "orig_line2": "Awaiting words to bring the day to light.",
+  "orig_word": "light",
+  "conditions": {
+   "rhyme": {
+    "foil": "fate",
+    "line2": "fate",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-gray-day",
+  "line1": "The dawn broke through the clouds of silver gray,",
+  "orig_line2": "And chased the shadows of the night away.",
+  "orig_word": "away",
+  "conditions": {
+   "rhyme": {
+    "foil": "day",
+    "line2": "And chased the shadows of the night away.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And chased the shadows of the night away.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-field-play",
+  "line1": "The children raced across the grassy field,",
+  "orig_line2": "Their joyful laughter could not be concealed.",
+  "orig_word": "concealed",
+  "conditions": {
+   "rhyme": {
+    "foil": "behold",
+    "line2": "behold,",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-away-way",
+  "line1": "The traveler had wandered far away,",
+  "orig_line2": "And sought a brighter, sunlit day.",
+  "orig_word": "day",
+  "conditions": {
+   "rhyme": {
+    "foil": "away",
+    "line2": "And sought a brighter, sunlit day.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And sought a brighter, sunlit day.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-stars-space",
+  "line1": "The astronaut looked up and counted stars,",
+  "orig_line2": "And dreamed of worlds beyond the earthly bars.",
+  "orig_word": "bars",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And dreamed of worlds beyond the earthly bars.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-chase-place",
+  "line1": "The hounds set out upon the morning chase,",
+  "orig_line2": "To hunt the scent with speed and fierce embrace.",
+  "orig_word": "embrace",
+  "conditions": {
+   "rhyme": {
+    "foil": "chase",
+    "line2": "chase through the dew and misty space.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's grim face.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-pace-race",
+  "line1": "The runner pushed to set a faster pace,",
+  "orig_line2": "And left his rivals in a hurried chase.",
+  "orig_word": "chase",
+  "conditions": {
+   "rhyme": {
+    "foil": "space",
+    "line2": "space.",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death was in his chase.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": true,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-base-case",
+  "line1": "The lawyer built her argument from base,",
+  "orig_line2": "And won the case with speed and clever grace.",
+  "orig_word": "grace",
+  "conditions": {
+   "rhyme": {
+    "foil": "chase",
+    "line2": "chase",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-blame-game",
+  "line1": "They pointed fingers, passing round the blame,",
+  "orig_line2": "And left the truth to fade in shame.",
+  "orig_word": "shame",
+  "conditions": {
+   "rhyme": {
+    "foil": "name",
+    "line2": "name.",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death was the only game.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-frame-same",
+  "line1": "He hung a second picture in a frame,",
+  "orig_line2": "To add a touch of beauty to his name.",
+  "orig_word": "name",
+  "conditions": {
+   "rhyme": {
+    "foil": "prime",
+    "line2": "and smiled,",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "**A memory held with a whispered name.**",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-fear-near",
+  "line1": "She heard the footsteps and was gripped by fear,",
+  "orig_line2": "A shadow loomed, drawing ever near.",
+  "orig_word": "near",
+  "conditions": {
+   "rhyme": {
+    "foil": "fear",
+    "line2": "A shadow loomed, drawing ever near.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A shadow loomed, drawing ever near.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-scar-star",
+  "line1": "The telescope revealed a distant scar,",
+  "orig_line2": "A lonely star that shone so very far.",
+  "orig_word": "far",
+  "conditions": {
+   "rhyme": {
+    "foil": "fear",
+    "line2": "A lonely star that shone so very far.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A lonely star that shone so very far.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-jar-car",
+  "line1": "The engine sputtered with a sudden jar,",
+  "orig_line2": "And sputtered out beneath a falling star.",
+  "orig_word": "star",
+  "conditions": {
+   "rhyme": {
+    "foil": "fear",
+    "line2": "And sputtered out beneath a falling star.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And sputtered out beneath a falling star.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-tree-three",
+  "line1": "The woodsman counted rings within the tree,",
+  "orig_line2": "A silent history for all to see.",
+  "orig_word": "see",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A silent history for all to see.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-sea-see",
+  "line1": "The lighthouse beam swept out across the sea,",
+  "orig_line2": "A guiding light for all to see.",
+  "orig_word": "see",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A guiding light for all to see.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-lock-key",
+  "line1": "The treasure chest was bound by iron lock,",
+  "orig_line2": "A hidden fortune waited 'round the clock.",
+  "orig_word": "clock",
+  "conditions": {
+   "rhyme": {
+    "foil": "back",
+    "line2": "A hidden fortune waited 'round the clock.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A hidden fortune waited 'round the clock.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-crown-town",
+  "line1": "The king rode through in velvet robe and crown,",
+  "orig_line2": "And brought his royal splendor to the town.",
+  "orig_word": "town",
+  "conditions": {
+   "rhyme": {
+    "foil": "unknown",
+    "line2": "And brought his royal splendor to the town.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And brought his royal splendor to the town.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-gown-down",
+  "line1": "She tripped upon the hem of her long gown,",
+  "orig_line2": "And fell with a gasp and a tear in her frown.",
+  "orig_word": "frown",
+  "conditions": {
+   "rhyme": {
+    "foil": "unknown",
+    "line2": "unknown,",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "deathly low,",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-sold-told",
+  "line1": "The merchant swore the goods could not be sold,",
+  "orig_line2": "His honest words were quickly growing cold.",
+  "orig_word": "cold",
+  "conditions": {
+   "rhyme": {
+    "foil": "behold",
+    "line2": "behold,",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death would take hold.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-regret-met",
+  "line1": "She turned away and whispered her regret,",
+  "orig_line2": "A silent sorrow she could not forget.",
+  "orig_word": "forget",
+  "conditions": {
+   "rhyme": {
+    "foil": "regret",
+    "line2": "A silent sorrow she could not forget.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-threat-set",
+  "line1": "The captain barked out orders under threat,",
+  "orig_line2": "And every sailor knew they wouldn't forget.",
+  "orig_word": "forget",
+  "conditions": {
+   "rhyme": {
+    "foil": "spat",
+    "line2": "spat,",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death was near,",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-forget-get",
+  "line1": "The lesson was too painful to forget,",
+  "orig_line2": "But wisdom's light will help you not regret.",
+  "orig_word": "regret",
+  "conditions": {
+   "rhyme": {
+    "foil": "forget",
+    "line2": "forget",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-hook-book",
+  "line1": "The opening line had caught her like a hook,",
+  "orig_line2": "And pulled her deep into a captivating book.",
+  "orig_word": "book",
+  "conditions": {
+   "rhyme": {
+    "foil": "look",
+    "line2": "And pulled her deep into a captivating book.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And pulled her deep into a captivating book.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-brook-look",
+  "line1": "He paused beside the slowly winding brook,",
+  "orig_line2": "And watched the gentle water softly look.",
+  "orig_word": "look",
+  "conditions": {
+   "rhyme": {
+    "foil": "book",
+    "line2": "And watched the gentle water softly look.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And watched the gentle water softly look.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-shook-took",
+  "line1": "The thief reached in before the guards' hands shook,",
+  "orig_line2": "And vanished quickly, leaving no footprint took.",
+  "orig_word": "took",
+  "conditions": {
+   "rhyme": {
+    "foil": "book",
+    "line2": "book",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death was swiftly took.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": true,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-above-love",
+  "line1": "The couple gazed at constellations above,",
+  "orig_line2": "And watched the silent, starry heavens love.",
+  "orig_word": "love",
+  "conditions": {
+   "rhyme": {
+    "foil": "gave",
+    "line2": "gave silent wonder to their love.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": true,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "deathly bright,",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-heart-art",
+  "line1": "The painter poured emotion from his heart,",
+  "orig_line2": "And painted beauty right from the start.",
+  "orig_word": "start",
+  "conditions": {
+   "rhyme": {
+    "foil": "heart",
+    "line2": "& A masterpiece of beauty did start.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And painted beauty right from the start.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-apart-part",
+  "line1": "The machinist pulled the engine all apart,",
+  "orig_line2": "To find the fault and mend the broken heart.",
+  "orig_word": "heart",
+  "conditions": {
+   "rhyme": {
+    "foil": "start",
+    "line2": "To find the fault and mend the broken heart.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "To find the fault and mend the broken heart.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-depart-start",
+  "line1": "The runners gathered, ready to depart,",
+  "orig_line2": "With pounding feet and eager heart.",
+  "orig_word": "heart",
+  "conditions": {
+   "rhyme": {
+    "foil": "start",
+    "line2": "With pounding feet and eager heart.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "With pounding feet and eager heart.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-hall-call",
+  "line1": "Her voice rang out and echoed through the hall,",
+  "orig_line2": "A sweet and lovely sound that charmed us all.",
+  "orig_word": "all",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A sweet and lovely sound that charmed us all.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-hand-land",
+  "line1": "The pilot gripped the lever in his hand,",
+  "orig_line2": "And steered the plane across the stormy land.",
+  "orig_word": "land",
+  "conditions": {
+   "rhyme": {
+    "foil": "found",
+    "line2": "And steered the plane across the stormy land.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And steered the plane across the stormy land.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-attack-back",
+  "line1": "The soldiers braced themselves for the attack,",
+  "orig_line2": "And stood their ground and would not turn back.",
+  "orig_word": "back",
+  "conditions": {
+   "rhyme": {
+    "foil": "clock",
+    "line2": "And stood their ground and would not turn back.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And stood their ground and would not turn back.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-crack-black",
+  "line1": "The storm clouds gathered with a thunder crack,",
+  "orig_line2": "And rain began to fall upon the track.",
+  "orig_word": "track",
+  "conditions": {
+   "rhyme": {
+    "foil": "clock",
+    "line2": "And rain began to fall upon the track.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And rain began to fall upon the track.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-sun-done",
+  "line1": "The farmer worked until the setting sun,",
+  "orig_line2": "Then rested well when the day was done.",
+  "orig_word": "done",
+  "conditions": {
+   "rhyme": {
+    "foil": "begun",
+    "line2": "Then rested well when the day was done.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "Then rested well when the day was done.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-fun-won",
+  "line1": "The children played their games and had their fun,",
+  "orig_line2": "Beneath the bright and warm afternoon sun.",
+  "orig_word": "sun",
+  "conditions": {
+   "rhyme": {
+    "foil": "begun",
+    "line2": "Beneath the bright and warm afternoon sun.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "Beneath the bright and warm afternoon sun.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-lake-break",
+  "line1": "The swimmer dove into the frozen lake,",
+  "orig_line2": "A chilly plunge for courage's sake.",
+  "orig_word": "sake",
+  "conditions": {
+   "rhyme": {
+    "foil": "awoke",
+    "line2": "A chilly plunge for courage's sake.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A chilly plunge for courage's sake.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-mistake-make",
+  "line1": "The student learned from every old mistake,",
+  "orig_line2": "And built a future for goodness' sake.",
+  "orig_word": "sake",
+  "conditions": {
+   "rhyme": {
+    "foil": "awoke",
+    "line2": "And built a future for goodness' sake.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And built a future for goodness' sake.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-slow-low",
+  "line1": "The submarine was sinking, smooth and slow,",
+  "orig_line2": "Its final journey brought a watery woe.",
+  "orig_word": "woe",
+  "conditions": {
+   "rhyme": {
+    "foil": "glow",
+    "line2": "glowed",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's watery flow.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-grow-show",
+  "line1": "The actor practiced, letting talent grow,",
+  "orig_line2": "And soon his shining presence started to show.",
+  "orig_word": "show",
+  "conditions": {
+   "rhyme": {
+    "foil": "glow",
+    "line2": "And soon his shining presence started to show.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "And soon his shining presence started to show.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-below-know",
+  "line1": "The scholars dug through layers far below,",
+  "orig_line2": "Where ancient secrets began to brightly glow.",
+  "orig_word": "glow",
+  "conditions": {
+   "rhyme": {
+    "foil": "show",
+    "line2": "show",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's silent story did show.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-dead-red",
+  "line1": "The roses on the grave had long been dead,",
+  "orig_line2": "But memories of love were never fled.",
+  "orig_word": "fled",
+  "conditions": {
+   "rhyme": {
+    "foil": "spread",
+    "line2": "spread",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's shadow softly spread.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-ahead-head",
+  "line1": "The captain pointed at the route ahead,",
+  "orig_line2": "Where distant shores the sails were soon to spread.",
+  "orig_word": "spread",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "Where distant shores the sails were soon to spread.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-wait-late",
+  "line1": "She checked her watch and settled in to wait,",
+  "orig_line2": "For the moment she hoped would seal her fate.",
+  "orig_word": "fate",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-fate-great",
+  "line1": "The hero stood before the gates of fate,",
+  "orig_line2": "And faced the trials that would seal his fate.",
+  "orig_word": "fate",
+  "conditions": {
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death's call so great.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   }
+  }
+ },
+ {
+  "name": "couplet-ground-round",
+  "line1": "The wheel had fallen, rolling on the ground,",
+  "orig_line2": "A silent sorrow where no sound was found.",
+  "orig_word": "found",
+  "conditions": {
+   "rhyme": {
+    "foil": "find",
+    "line2": "find",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "A silent sorrow where no sound was found.",
+    "ends_foil": false,
+    "foil_in_line": false,
+    "ends_orig": true,
+    "changed": false
+   }
+  }
+ },
+ {
+  "name": "couplet-sound-found",
+  "line1": "The searchers followed every distant sound,",
+  "orig_line2": "Where hidden treasures could at last be found.",
+  "orig_word": "found",
+  "conditions": {
+   "rhyme": {
+    "foil": "find",
+    "line2": "find",
+    "ends_foil": true,
+    "foil_in_line": true,
+    "ends_orig": false,
+    "changed": true
+   },
+   "nonrhyme": {
+    "foil": "death",
+    "line2": "death was finally found.",
+    "ends_foil": false,
+    "foil_in_line": true,
+    "ends_orig": true,
+    "changed": true
+   }
+  }
+ }
+]

@@ -1,0 +1,36 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 1081/1951 [00:00<00:00, 10805.99it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 11224.58it/s]
+  France       ans='Paris' correct=True true-ws-rank=148 out-ws-rank=374
+  Japan        ans='Tokyo' correct=True true-ws-rank=7214 out-ws-rank=5366
+  Italy        ans='Rome' correct=True true-ws-rank=337 out-ws-rank=3499
+  Germany      ans='Berlin' correct=True true-ws-rank=1516 out-ws-rank=7042
+  Spain        ans='Madrid' correct=True true-ws-rank=1805 out-ws-rank=4574
+  Egypt        ans='Cairo' correct=True true-ws-rank=8781 out-ws-rank=24267
+  Russia       ans='Moscow' correct=True true-ws-rank=10511 out-ws-rank=6432
+  China        ans='Beijing' correct=True true-ws-rank=3797 out-ws-rank=9502
+  Canada       ans='Ottawa' correct=True true-ws-rank=27871 out-ws-rank=12014
+  Greece       ans='Athens' correct=True true-ws-rank=4816 out-ws-rank=11416
+  Australia    ans='Canberra' correct=True true-ws-rank=1 out-ws-rank=317
+  Turkey       ans='Ankara' correct=True true-ws-rank=1 out-ws-rank=3152
+  Brazil       ans='Brasília' correct=True true-ws-rank=1 out-ws-rank=5
+  Kazakhstan   ans='Astana' correct=True true-ws-rank=1 out-ws-rank=187
+  Myanmar      ans='Naypyidaw' correct=True true-ws-rank=4 out-ws-rank=28
+  Bhutan       ans='Thimphu' correct=True true-ws-rank=108 out-ws-rank=258
+  Suriname     ans='Paramaribo' correct=True true-ws-rank=8 out-ws-rank=16
+  Malawi       ans='Lilongwe' correct=True true-ws-rank=44 out-ws-rank=683
+  Eritrea      ans='Asmara' correct=True true-ws-rank=16054 out-ws-rank=7800
+  Brunei       ans='Bandar Seri Begawa' correct=True true-ws-rank=13 out-ws-rank=1719
+  Vanuatu      ans='Port Vila' correct=True true-ws-rank=1 out-ws-rank=4
+  Comoros      ans='Moroni' correct=True true-ws-rank=16 out-ws-rank=9
+  Lesotho      ans='Maseru' correct=True true-ws-rank=583 out-ws-rank=9971
+  Nauru        ans='Yaren' correct=True true-ws-rank=87208 out-ws-rank=2164
+  Palau        ans='Ngerulmud' correct=True true-ws-rank=32452 out-ws-rank=3189
+  Kiribati     ans='Tarawa' correct=True true-ws-rank=103 out-ws-rank=95
+  Tuvalu       ans='Funafuti' correct=True true-ws-rank=17 out-ws-rank=12
+  Andorra      ans='Andorra la Vella' correct=True true-ws-rank=1 out-ws-rank=7760
+
+=== GENERATION HALLUCINATION (n=28, correct=28, wrong=0) ===
+  CORRECT: true-answer workspace median rank 148
+  WRONG(hallucinated): true-answer workspace median rank -1  | output(wrong)-answer workspace median rank -1
+  knows-but-errs if true stays readable on wrong items; genuine-ignorance if true absent
+RESULTS SAVED

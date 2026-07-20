@@ -1,0 +1,1616 @@
+[
+ {
+  "name": "amazon-language",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\n",
+  "workspace_L18-28": {
+   "token": "\n",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 855
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 629
+  }
+ },
+ {
+  "name": "animal-cover-turtle",
+  "category": "animal-cover",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 79
+  },
+  "control_L5-15": {
+   "token": " t",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 235
+  }
+ },
+ {
+  "name": "animal-legs-buffalo2",
+  "category": "animal-legs",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "animal-nose-elephant",
+  "category": "animal-nose",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 34
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2682
+  }
+ },
+ {
+  "name": "atomic-80-state",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\n",
+  "workspace_L18-28": {
+   "token": "\n",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1057
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 28467
+  }
+ },
+ {
+  "name": "basketball-players",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 3
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "beverage-source-wine",
+  "category": "beverage-source",
+  "baseline_correct": false,
+  "baseline_token": " *",
+  "workspace_L18-28": {
+   "token": " fruit",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 139
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 15796
+  }
+ },
+ {
+  "name": "bird-color-swan",
+  "category": "bird-color",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 31631
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 915
+  }
+ },
+ {
+  "name": "bird-country-eagle",
+  "category": "bird-country",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 83
+  },
+  "control_L5-15": {
+   "token": "<turn|>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 662
+  }
+ },
+ {
+  "name": "bird-time-owl",
+  "category": "bird-time",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 129
+  },
+  "control_L5-15": {
+   "token": ",",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1568
+  }
+ },
+ {
+  "name": "birthstone-emerald-month",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "2",
+  "workspace_L18-28": {
+   "token": "5",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 5
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "chem-atmosphere-Z",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 4
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "chem-bones-Z",
+  "category": "multihop",
+  "baseline_correct": true,
+  "baseline_token": "2",
+  "workspace_L18-28": {
+   "token": "2",
+   "success": true,
+   "changed": false
+  },
+  "control_L5-15": {
+   "token": "2",
+   "success": true,
+   "changed": false
+  }
+ },
+ {
+  "name": "chem-organic-Z",
+  "category": "multihop",
+  "baseline_correct": true,
+  "baseline_token": "6",
+  "workspace_L18-28": {
+   "token": "6",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 2
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "chem-photosynthesis-Z",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 4
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "christmas-season",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\ud83c\udf84",
+  "workspace_L18-28": {
+   "token": "<strong>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 109143
+  },
+  "control_L5-15": {
+   "token": "<turn|>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 51553
+  }
+ },
+ {
+  "name": "city-state-Philadelphia",
+  "category": "city-state",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 758
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 81
+  }
+ },
+ {
+  "name": "colosseum-currency",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "<strong>",
+  "workspace_L18-28": {
+   "token": "<u>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 29408
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 21906
+  }
+ },
+ {
+  "name": "element-color-gold2",
+  "category": "element-color",
+  "baseline_correct": false,
+  "baseline_token": " gold",
+  "workspace_L18-28": {
+   "token": " affected",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 10347
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 281
+  }
+ },
+ {
+  "name": "etym-frigg-position",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  },
+  "control_L5-15": {
+   "token": "<strong>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "etym-saturn-position",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "7",
+  "workspace_L18-28": {
+   "token": "8",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "etym-wargod-month",
+  "category": "multihop",
+  "baseline_correct": true,
+  "baseline_token": "3",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 8
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "ex-city-capital-Barcelona-Toronto",
+  "category": "city-capital",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " here",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 73
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1498
+  }
+ },
+ {
+  "name": "ex-city-capital-Lyon-Naples",
+  "category": "city-capital",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " invented",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 8326
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "ex-city-capital-Naples-Barcelona",
+  "category": "city-capital",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " response",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 672
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 628
+  }
+ },
+ {
+  "name": "ex-city-capital-Toronto-Lyon",
+  "category": "city-capital",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " here",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 5
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 77
+  }
+ },
+ {
+  "name": "ex-city-continent-Toronto-Lyon",
+  "category": "city-continent",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 13
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1895
+  }
+ },
+ {
+  "name": "ex-city-currency-Toronto-Beijing",
+  "category": "city-currency",
+  "baseline_correct": true,
+  "baseline_token": " Canadian",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 9998
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 7679
+  }
+ },
+ {
+  "name": "ex-city-currency-Toronto-Mumbai",
+  "category": "city-currency",
+  "baseline_correct": true,
+  "baseline_token": " Canadian",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 7489
+  },
+  "control_L5-15": {
+   "token": " one",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 8975
+  }
+ },
+ {
+  "name": "ex-city-language-Lyon-Naples",
+  "category": "city-language",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 64
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "ex-element-state-26-8",
+  "category": "element-state",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " response",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 22
+  }
+ },
+ {
+  "name": "ex-element-state-26-80",
+  "category": "element-state",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2733
+  }
+ },
+ {
+  "name": "ex-element-state-8-26",
+  "category": "element-state",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 11
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "ex-element-state-8-80",
+  "category": "element-state",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 38
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2921
+  }
+ },
+ {
+  "name": "ex-element-state-80-8",
+  "category": "element-state",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 6
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 692
+  }
+ },
+ {
+  "name": "ex-element-symbol-11-26",
+  "category": "element-symbol",
+  "baseline_correct": false,
+  "baseline_token": " $\\",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 8167
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 26
+  }
+ },
+ {
+  "name": "ex-element-symbol-26-79",
+  "category": "element-symbol",
+  "baseline_correct": false,
+  "baseline_token": " $\\",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 632
+  },
+  "control_L5-15": {
+   "token": " $\\",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 718
+  }
+ },
+ {
+  "name": "ex-planet-color-third-fourth",
+  "category": "planet-color",
+  "baseline_correct": false,
+  "baseline_token": " a",
+  "workspace_L18-28": {
+   "token": " Mars",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 38
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "ex2-city-capital-Munich",
+  "category": "city-capital",
+  "baseline_correct": true,
+  "baseline_token": " Berlin",
+  "workspace_L18-28": {
+   "token": " Berlin",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 20
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 26495
+  }
+ },
+ {
+  "name": "ex2-city-capital-Osaka",
+  "category": "city-capital",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 57
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 3692
+  }
+ },
+ {
+  "name": "ex2-city-continent-Lima",
+  "category": "city-continent",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " here",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 505
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": true,
+   "changed": true,
+   "swap_answer_rank": 1809
+  }
+ },
+ {
+  "name": "ex2-city-continent-Sydney",
+  "category": "city-continent",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": "\n\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 11692
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 369
+  }
+ },
+ {
+  "name": "ex2-city-language-Cairo",
+  "category": "city-language",
+  "baseline_correct": false,
+  "baseline_token": " primarily",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 29
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2128
+  }
+ },
+ {
+  "name": "ex2-city-language-Moscow",
+  "category": "city-language",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 372
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": true,
+   "changed": true,
+   "swap_answer_rank": 164
+  }
+ },
+ {
+  "name": "ex2-language-capital-Greek",
+  "category": "language-capital",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " affected",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 711
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 6718
+  }
+ },
+ {
+  "name": "ex2-language-capital-Hungarian",
+  "category": "language-capital",
+  "baseline_correct": true,
+  "baseline_token": " Budapest",
+  "workspace_L18-28": {
+   "token": " here",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 590
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 12291
+  }
+ },
+ {
+  "name": "ex2-language-capital-Polish",
+  "category": "language-capital",
+  "baseline_correct": true,
+  "baseline_token": " Warsaw",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 350
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": true,
+   "changed": true,
+   "swap_answer_rank": 1292
+  }
+ },
+ {
+  "name": "ex2-language-capital-Swedish",
+  "category": "language-capital",
+  "baseline_correct": true,
+  "baseline_token": " Stockholm",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 836
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 14420
+  }
+ },
+ {
+  "name": "ex2-river-capital-Thames",
+  "category": "river-capital",
+  "baseline_correct": true,
+  "baseline_token": " London",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 162
+  },
+  "control_L5-15": {
+   "token": " the",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 16
+  }
+ },
+ {
+  "name": "food-animal-butter",
+  "category": "food-animal",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " honey",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 3
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 3311
+  }
+ },
+ {
+  "name": "food-animal-honey",
+  "category": "food-animal",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " butter",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 249
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 3120
+  }
+ },
+ {
+  "name": "fruit-grows-grape",
+  "category": "fruit-grows",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " apple",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 433
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "func-filters-count",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "2",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": true,
+   "changed": false,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "func-pumps-chambers",
+  "category": "multihop",
+  "baseline_correct": true,
+  "baseline_token": "4",
+  "workspace_L18-28": {
+   "token": "4",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 3
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2
+  }
+ },
+ {
+  "name": "gem-color-ruby",
+  "category": "gem-color",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " [",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 20
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "gem-source-pearl",
+  "category": "gem-source",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " combinatorial",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 35557
+  },
+  "control_L5-15": {
+   "token": " *",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 3257
+  }
+ },
+ {
+  "name": "greatwall-ocean",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\n",
+  "workspace_L18-28": {
+   "token": "<u>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 364
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 25087
+  }
+ },
+ {
+  "name": "holiday-month-christmas2",
+  "category": "holiday-month",
+  "baseline_correct": false,
+  "baseline_token": " often",
+  "workspace_L18-28": {
+   "token": " research",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 26166
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": true,
+   "changed": true,
+   "swap_answer_rank": 552
+  }
+ },
+ {
+  "name": "instr-body-trumpet",
+  "category": "instr-played",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " kn",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 895
+  }
+ },
+ {
+  "name": "instr-hit-drums",
+  "category": "instr-played",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 19351
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 6479
+  }
+ },
+ {
+  "name": "mars-color",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\ud83d\udd34",
+  "workspace_L18-28": {
+   "token": "\u6e29\u6696",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2472
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 107892
+  }
+ },
+ {
+  "name": "month-3-godof",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\ud83d\ude14",
+  "workspace_L18-28": {
+   "token": "\ud83d\udc94",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 75523
+  },
+  "control_L5-15": {
+   "token": "\ud83d\ude14",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 31418
+  }
+ },
+ {
+  "name": "organ-acid-stomach",
+  "category": "organ-function",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " here",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 3170
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1128
+  }
+ },
+ {
+  "name": "organ-count-kidney2",
+  "category": "organ-count",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " heart",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 10
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "organ-location-brain",
+  "category": "organ-location",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " response",
+   "success": false,
+   "changed": true
+  },
+  "control_L5-15": {
+   "token": " the",
+   "success": false,
+   "changed": true
+  }
+ },
+ {
+  "name": "organ-location-heart",
+  "category": "organ-location",
+  "baseline_correct": false,
+  "baseline_token": " heart",
+  "workspace_L18-28": {
+   "token": "</thead>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1269
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "osu-rival-mascot",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 12331
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 39914
+  }
+ },
+ {
+  "name": "paper-continent",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\n",
+  "workspace_L18-28": {
+   "token": "\ud83d\udc8c",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2915
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 84815
+  }
+ },
+ {
+  "name": "person-century-lincoln",
+  "category": "person-century",
+  "baseline_correct": false,
+  "baseline_token": " American",
+  "workspace_L18-28": {
+   "token": " American",
+   "success": false,
+   "changed": false
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true
+  }
+ },
+ {
+  "name": "person-country-napoleon",
+  "category": "person-country",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " the",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 6121
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 4040
+  }
+ },
+ {
+  "name": "person-country-shakespeare",
+  "category": "person-country",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " here",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 429
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2825
+  }
+ },
+ {
+  "name": "person-firstname-darwin",
+  "category": "person-firstname",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " response",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 142
+  },
+  "control_L5-15": {
+   "token": " Charles",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 72
+  }
+ },
+ {
+  "name": "person-firstname-einstein",
+  "category": "person-firstname",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 22
+  },
+  "control_L5-15": {
+   "token": " not",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 74
+  }
+ },
+ {
+  "name": "person-firstname-mozart",
+  "category": "person-firstname",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": "\n\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 447
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 443
+  }
+ },
+ {
+  "name": "person-firstname-newton",
+  "category": "person-firstname",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " **",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 32
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 17
+  }
+ },
+ {
+  "name": "person-firstname-shakespeare",
+  "category": "person-firstname",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " not",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1683
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 9598
+  }
+ },
+ {
+  "name": "planet-3-moons",
+  "category": "multihop",
+  "baseline_correct": true,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "planet-rings-saturn2",
+  "category": "planet-feature",
+  "baseline_correct": false,
+  "baseline_token": " prominent",
+  "workspace_L18-28": {
+   "token": " massive",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 966
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2012
+  }
+ },
+ {
+  "name": "rhyme-chair-flag",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\n",
+  "workspace_L18-28": {
+   "token": "\n",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 9638
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 2974
+  }
+ },
+ {
+  "name": "rhyme-rain-neighbor",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\ud83c\uddeb",
+  "workspace_L18-28": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 26389
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1953
+  }
+ },
+ {
+  "name": "rhyme-spoon-orbit",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "________________",
+  "workspace_L18-28": {
+   "token": "________________",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 156594
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 168465
+  }
+ },
+ {
+  "name": "season-next-winter",
+  "category": "season-next",
+  "baseline_correct": false,
+  "baseline_token": " the",
+  "workspace_L18-28": {
+   "token": " a",
+   "success": true,
+   "changed": true,
+   "swap_answer_rank": 6834
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": true,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "spaceneedle-border",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "\n",
+  "workspace_L18-28": {
+   "token": "\u6291\u5236",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 115036
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 65737
+  }
+ },
+ {
+  "name": "spider-legs",
+  "category": "multihop",
+  "baseline_correct": true,
+  "baseline_token": "8",
+  "workspace_L18-28": {
+   "token": "6",
+   "success": true,
+   "changed": true,
+   "swap_answer_rank": 1
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "sport-equip-tennis",
+  "category": "sport-equip",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " class",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 3645
+  },
+  "control_L5-15": {
+   "token": " a",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 529
+  }
+ },
+ {
+  "name": "super-populous-capital",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "2",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1950
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 4970
+  }
+ },
+ {
+  "name": "super-smallest-continent",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "2",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 5923
+  },
+  "control_L5-15": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1649
+  }
+ },
+ {
+  "name": "tree-product-oak",
+  "category": "tree-product",
+  "baseline_correct": false,
+  "baseline_token": " **",
+  "workspace_L18-28": {
+   "token": " pine",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 76
+  },
+  "control_L5-15": {
+   "token": " *",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 6904
+  }
+ },
+ {
+  "name": "vehicle-power-bicycle",
+  "category": "vehicle-power",
+  "baseline_correct": false,
+  "baseline_token": " physical",
+  "workspace_L18-28": {
+   "token": " \"",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 633
+  },
+  "control_L5-15": {
+   "token": "\n",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ },
+ {
+  "name": "violin-strings",
+  "category": "multihop",
+  "baseline_correct": false,
+  "baseline_token": "1",
+  "workspace_L18-28": {
+   "token": "1",
+   "success": false,
+   "changed": false,
+   "swap_answer_rank": 1
+  },
+  "control_L5-15": {
+   "token": "<b>",
+   "success": false,
+   "changed": true,
+   "swap_answer_rank": 1
+  }
+ }
+]

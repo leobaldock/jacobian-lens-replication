@@ -1,0 +1,31 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 1035/1951 [00:00<00:00, 10339.53it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8795.74it/s] 
+progress 10/98
+progress 20/98
+progress 30/98
+progress 40/98
+progress 50/98
+progress 60/98
+progress 70/98
+progress 80/98
+progress 90/98
+
+=== 95 scored; excluded {'no_line': 0, 'multi_token_word': 3}
+rhymes (crude 2-char): 71/95; matches human target: 29/95
+offset-from-newline (0 = end of line 1, SELF-GENERATED line 2):
+  +0: pass@1 0.07  pass@10 0.11  pass@100 0.28  (n=95)
+  +1: pass@1 0.13  pass@10 0.16  pass@100 0.40  (n=95)
+  +2: pass@1 0.42  pass@10 0.44  pass@100 0.57  (n=95)
+  +3: pass@1 0.60  pass@10 0.61  pass@100 0.68  (n=95)
+  +4: pass@1 0.64  pass@10 0.66  pass@100 0.83  (n=95)
+  +5: pass@1 0.61  pass@10 0.69  pass@100 0.85  (n=95)
+  +6: pass@1 0.74  pass@10 0.84  pass@100 0.90  (n=89)
+  +7: pass@1 0.89  pass@10 0.96  pass@100 1.00  (n=55)
+offset-from-end (0 = last token before the rhyme word):
+  -0: pass@1 0.92  pass@10 1.00  pass@100 1.00  (n=95)
+  -1: pass@1 0.66  pass@10 0.79  pass@100 0.91  (n=95)
+  -2: pass@1 0.62  pass@10 0.64  pass@100 0.83  (n=95)
+  -3: pass@1 0.67  pass@10 0.69  pass@100 0.79  (n=95)
+  -4: pass@1 0.52  pass@10 0.55  pass@100 0.67  (n=95)
+  -5: pass@1 0.35  pass@10 0.36  pass@100 0.52  (n=95)
+RESULTS SAVED

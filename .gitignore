@@ -1,14 +1,10 @@
+# model weights and fit checkpoints are not distributed (see README: Releases)
+models/
+sae-l12/
+out/*.pt
+out/embeds/
+out/slices/
 __pycache__/
-*.py[cod]
-*.egg-info/
-build/
-dist/
 .venv/
-.pytest_cache/
-.ruff_cache/
-.ipynb_checkpoints/
-
-# jlens outputs
-*.pt
-slice*.html
-slices/
+nohup.out
+.DS_Store

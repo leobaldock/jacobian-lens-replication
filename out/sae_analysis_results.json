@@ -1,0 +1,457 @@
+{
+ "fvu": 0.235249597212988,
+ "layer": 12,
+ "sae_dir": "out/sae-l12/v7w761i5/24002560/",
+ "alignments": [
+  {
+   "concept": "Mexico",
+   "best_feat": 14154,
+   "best_cos": 0.095
+  },
+  {
+   "concept": "snake",
+   "best_feat": 14154,
+   "best_cos": 0.085
+  },
+  {
+   "concept": "spider",
+   "best_feat": 14154,
+   "best_cos": 0.076
+  },
+  {
+   "concept": "snake",
+   "best_feat": 14154,
+   "best_cos": 0.085
+  },
+  {
+   "concept": "iron",
+   "best_feat": 14154,
+   "best_cos": 0.09
+  },
+  {
+   "concept": "baseball",
+   "best_feat": 7862,
+   "best_cos": 0.066
+  },
+  {
+   "concept": "beer",
+   "best_feat": 14154,
+   "best_cos": 0.095
+  },
+  {
+   "concept": "eagle",
+   "best_feat": 14154,
+   "best_cos": 0.084
+  },
+  {
+   "concept": "swan",
+   "best_feat": 14154,
+   "best_cos": 0.076
+  },
+  {
+   "concept": "eagle",
+   "best_feat": 14154,
+   "best_cos": 0.084
+  },
+  {
+   "concept": "July",
+   "best_feat": 14154,
+   "best_cos": 0.091
+  },
+  {
+   "concept": "oxygen",
+   "best_feat": 14154,
+   "best_cos": 0.115
+  },
+  {
+   "concept": "iron",
+   "best_feat": 14154,
+   "best_cos": 0.09
+  },
+  {
+   "concept": "oxygen",
+   "best_feat": 14154,
+   "best_cos": 0.115
+  },
+  {
+   "concept": "nitrogen",
+   "best_feat": 14154,
+   "best_cos": 0.088
+  },
+  {
+   "concept": "Easter",
+   "best_feat": 14154,
+   "best_cos": 0.088
+  },
+  {
+   "concept": "Seattle",
+   "best_feat": 14154,
+   "best_cos": 0.089
+  },
+  {
+   "concept": "Mexico",
+   "best_feat": 14154,
+   "best_cos": 0.095
+  },
+  {
+   "concept": "silver",
+   "best_feat": 14154,
+   "best_cos": 0.082
+  },
+  {
+   "concept": "Thursday",
+   "best_feat": 14154,
+   "best_cos": 0.099
+  },
+  {
+   "concept": "Jupiter",
+   "best_feat": 14154,
+   "best_cos": 0.083
+  },
+  {
+   "concept": "June",
+   "best_feat": 14154,
+   "best_cos": 0.098
+  },
+  {
+   "concept": "Canada",
+   "best_feat": 14154,
+   "best_cos": 0.109
+  },
+  {
+   "concept": "Italy",
+   "best_feat": 14154,
+   "best_cos": 0.098
+  },
+  {
+   "concept": "Spain",
+   "best_feat": 14154,
+   "best_cos": 0.102
+  },
+  {
+   "concept": "France",
+   "best_feat": 14154,
+   "best_cos": 0.093
+  },
+  {
+   "concept": "France",
+   "best_feat": 14154,
+   "best_cos": 0.093
+  },
+  {
+   "concept": "China",
+   "best_feat": 14154,
+   "best_cos": 0.101
+  },
+  {
+   "concept": "India",
+   "best_feat": 14154,
+   "best_cos": 0.111
+  },
+  {
+   "concept": "Italy",
+   "best_feat": 14154,
+   "best_cos": 0.098
+  },
+  {
+   "concept": "oxygen",
+   "best_feat": 14154,
+   "best_cos": 0.115
+  },
+  {
+   "concept": "mercury",
+   "best_feat": 14154,
+   "best_cos": 0.061
+  },
+  {
+   "concept": "iron",
+   "best_feat": 14154,
+   "best_cos": 0.09
+  },
+  {
+   "concept": "mercury",
+   "best_feat": 14154,
+   "best_cos": 0.061
+  },
+  {
+   "concept": "oxygen",
+   "best_feat": 14154,
+   "best_cos": 0.115
+  },
+  {
+   "concept": "iron",
+   "best_feat": 14154,
+   "best_cos": 0.09
+  },
+  {
+   "concept": "gold",
+   "best_feat": 14154,
+   "best_cos": 0.063
+  },
+  {
+   "concept": "Mars",
+   "best_feat": 14154,
+   "best_cos": 0.088
+  },
+  {
+   "concept": "Japan",
+   "best_feat": 14154,
+   "best_cos": 0.079
+  },
+  {
+   "concept": "Germany",
+   "best_feat": 14154,
+   "best_cos": 0.089
+  },
+  {
+   "concept": "Egypt",
+   "best_feat": 14154,
+   "best_cos": 0.094
+  },
+  {
+   "concept": "Peru",
+   "best_feat": 14154,
+   "best_cos": 0.115
+  },
+  {
+   "concept": "Russia",
+   "best_feat": 14154,
+   "best_cos": 0.079
+  },
+  {
+   "concept": "Egypt",
+   "best_feat": 14154,
+   "best_cos": 0.094
+  },
+  {
+   "concept": "Sweden",
+   "best_feat": 14154,
+   "best_cos": 0.089
+  },
+  {
+   "concept": "Poland",
+   "best_feat": 14154,
+   "best_cos": 0.095
+  },
+  {
+   "concept": "Greece",
+   "best_feat": 14154,
+   "best_cos": 0.104
+  },
+  {
+   "concept": "Hungary",
+   "best_feat": 14154,
+   "best_cos": 0.105
+  },
+  {
+   "concept": "Germany",
+   "best_feat": 14154,
+   "best_cos": 0.089
+  },
+  {
+   "concept": "honey",
+   "best_feat": 7862,
+   "best_cos": 0.058
+  },
+  {
+   "concept": "butter",
+   "best_feat": 14154,
+   "best_cos": 0.068
+  },
+  {
+   "concept": "apple",
+   "best_feat": 14154,
+   "best_cos": 0.086
+  },
+  {
+   "concept": "liver",
+   "best_feat": 14154,
+   "best_cos": 0.117
+  },
+  {
+   "concept": "lung",
+   "best_feat": 14154,
+   "best_cos": 0.099
+  },
+  {
+   "concept": "pearl",
+   "best_feat": 7862,
+   "best_cos": 0.062
+  },
+  {
+   "concept": "diamond",
+   "best_feat": 14154,
+   "best_cos": 0.065
+  },
+  {
+   "concept": "Brazil",
+   "best_feat": 14154,
+   "best_cos": 0.113
+  },
+  {
+   "concept": "Easter",
+   "best_feat": 14154,
+   "best_cos": 0.088
+  },
+  {
+   "concept": "drums",
+   "best_feat": 14154,
+   "best_cos": 0.073
+  },
+  {
+   "concept": "piano",
+   "best_feat": 14154,
+   "best_cos": 0.097
+  },
+  {
+   "concept": "Earth",
+   "best_feat": 14154,
+   "best_cos": 0.091
+  },
+  {
+   "concept": "Venus",
+   "best_feat": 14154,
+   "best_cos": 0.095
+  },
+  {
+   "concept": "heart",
+   "best_feat": 14154,
+   "best_cos": 0.094
+  },
+  {
+   "concept": "heart",
+   "best_feat": 14154,
+   "best_cos": 0.094
+  },
+  {
+   "concept": "heart",
+   "best_feat": 14154,
+   "best_cos": 0.094
+  },
+  {
+   "concept": "brain",
+   "best_feat": 14154,
+   "best_cos": 0.107
+  },
+  {
+   "concept": "Wisconsin",
+   "best_feat": 12107,
+   "best_cos": 0.047
+  },
+  {
+   "concept": "France",
+   "best_feat": 14154,
+   "best_cos": 0.093
+  },
+  {
+   "concept": "Napoleon",
+   "best_feat": 14154,
+   "best_cos": 0.075
+  },
+  {
+   "concept": "Lincoln",
+   "best_feat": 7862,
+   "best_cos": 0.061
+  },
+  {
+   "concept": "Einstein",
+   "best_feat": 14154,
+   "best_cos": 0.078
+  },
+  {
+   "concept": "Einstein",
+   "best_feat": 14154,
+   "best_cos": 0.078
+  },
+  {
+   "concept": "Newton",
+   "best_feat": 14154,
+   "best_cos": 0.069
+  },
+  {
+   "concept": "Darwin",
+   "best_feat": 14154,
+   "best_cos": 0.103
+  },
+  {
+   "concept": "Shakespeare",
+   "best_feat": 14154,
+   "best_cos": 0.087
+  },
+  {
+   "concept": "Mozart",
+   "best_feat": 14154,
+   "best_cos": 0.085
+  },
+  {
+   "concept": "Mars",
+   "best_feat": 14154,
+   "best_cos": 0.088
+  },
+  {
+   "concept": "Jupiter",
+   "best_feat": 14154,
+   "best_cos": 0.083
+  },
+  {
+   "concept": "buffalo",
+   "best_feat": 14154,
+   "best_cos": 0.1
+  },
+  {
+   "concept": "Belgium",
+   "best_feat": 14154,
+   "best_cos": 0.118
+  },
+  {
+   "concept": "Europa",
+   "best_feat": 14154,
+   "best_cos": 0.078
+  },
+  {
+   "concept": "summer",
+   "best_feat": 14154,
+   "best_cos": 0.089
+  },
+  {
+   "concept": "Philadelphia",
+   "best_feat": 14154,
+   "best_cos": 0.091
+  },
+  {
+   "concept": "ant",
+   "best_feat": 14154,
+   "best_cos": 0.097
+  },
+  {
+   "concept": "golf",
+   "best_feat": 14154,
+   "best_cos": 0.076
+  },
+  {
+   "concept": "India",
+   "best_feat": 14154,
+   "best_cos": 0.111
+  },
+  {
+   "concept": "Singapore",
+   "best_feat": 14154,
+   "best_cos": 0.082
+  },
+  {
+   "concept": "pine",
+   "best_feat": 14154,
+   "best_cos": 0.091
+  },
+  {
+   "concept": "train",
+   "best_feat": 14154,
+   "best_cos": 0.096
+  },
+  {
+   "concept": "guitar",
+   "best_feat": 10223,
+   "best_cos": 0.057
+  }
+ ]
+}

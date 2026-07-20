@@ -1,0 +1,141 @@
+### NIGHT2 START 22:00
+### R1 FIT RESUME
+Loading unsloth/gemma-4-E2B-it (bf16, MPS)...
+22:01:00 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+22:01:00 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/config.json "HTTP/1.1 200 OK"
+22:01:01 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+22:01:01 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/generation_config.json "HTTP/1.1 200 OK"
+22:01:13 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+22:01:13 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/config.json "HTTP/1.1 200 OK"
+22:01:13 HTTP Request: HEAD https://huggingface.co/unsloth/gemma-4-E2B-it/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+22:01:13 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/unsloth/gemma-4-E2B-it/4abfca14e6c6bfb5888b80288185b1243fb8d539/tokenizer_config.json "HTTP/1.1 200 OK"
+22:01:13 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-4-E2B-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+22:01:13 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-4-E2B-it/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+22:01:15 HTTP Request: GET https://huggingface.co/api/models/unsloth/gemma-4-E2B-it "HTTP/1.1 200 OK"
+  dropped vision_tower
+  dropped audio_tower
+  loaded in 16s: HFLensModel(Gemma4ForConditionalGeneration, n_layers=35, d_model=1536)
+22:01:16 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+22:01:16 HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/Salesforce/wikitext/b08601e04326c79dfdd32d625aee71d232d685c3/README.md "HTTP/1.1 200 OK"
+22:01:16 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+22:01:17 HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+22:01:17 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/revision/b08601e04326c79dfdd32d625aee71d232d685c3 "HTTP/1.1 200 OK"
+22:01:17 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+22:01:17 HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+22:01:17 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1?recursive=true&expand=false "HTTP/1.1 200 OK"
+22:01:18 HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3?recursive=false&expand=false "HTTP/1.1 200 OK"
+22:01:18 HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+22:01:18 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+22:01:19 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&user_id=public&X-Xet-Cas-Uid=public&Expires=1783544478&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImdXNlcl9pZD1wdWJsaWMmWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4MzU0NDQ3OH0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjkyMjI3Mi0xNTY5ODc4MDcifX19XX0_&Signature=MEQCICWM-sJY0NXsak5cgB-EmGEt537om3FJpiOz30pTRsLCAiBmk0kKnw-Zi1KPWMZIVnlWqTqKzNG1wHlXsIWtLnz7GA__&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+22:01:19 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+22:01:20 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?X-Xet-Cas-Uid=public&user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&Expires=1783544479&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZ1c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0IiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4MzU0NDQ3OX0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTE1NjU5OTQ0My0xNTY5ODc4MDcifX19XX0_&Signature=MEUCIQDGH4%7EOzeO2lFr2nJ1SnkMsETrnUYNWAm%7ECzdFVJ2f3qQIgAPjffkFM7kyN3FkBK-KR2xxK-61ke-G7kwBY8odEoqc_&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+22:01:21 HTTP Request: GET https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet "HTTP/1.1 302 Found"
+22:01:22 HTTP Request: GET https://us.aws.cdn.hf.co/xet-bridge-us/621ffdd236468d709f18200d/8d76dead9d8253b6b8ec0ebefbd6882c9f7894b6c227791c44a9f2db8bd20882?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00002.parquet%3B+filename%3D%22train-00000-of-00002.parquet%22%3B&X-Xet-Cas-Uid=public&Expires=1783544481&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjIxZmZkZDIzNjQ2OGQ3MDlmMTgyMDBkLzhkNzZkZWFkOWQ4MjUzYjZiOGVjMGViZWZiZDY4ODJjOWY3ODk0YjZjMjI3NzkxYzQ0YTlmMmRiOGJkMjA4ODJcXD91c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dHJhaW4tMDAwMDAtb2YtMDAwMDIucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnRyYWluLTAwMDAwLW9mLTAwMDAyLnBhcnF1ZXQlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc4MzU0NDQ4MX0sIkJ5dGVSYW5nZSI6eyJFeHBlY3RlZEhlYWRlciI6ImJ5dGVzPTQtMzg2NDYxNzQifX19XX0_&Signature=MEYCIQC7ymrf5KLFo%7EZJO-Cy3dO4j6WMuOxlav2I9lND1Z42dgIhAJmkYWfs0pO83Re%7E-Mkf33CZeEzslBGjpFw5WK9sPXq0&Key-Pair-Id=01KAYHXK2CBJSW0YZTMNXK9W1M "HTTP/1.1 206 Partial Content"
+Fitting on 50 wikitext prompts (offset 200)...
+22:01:33 fit: n_layers=35 d_model=1536, fitting 34 source layers (target=L34) on 50 prompts
+22:01:33   resuming from checkpoint: 6/50 prompts processed
+22:04:24   prompt 7/50  seq_len=128 n_valid=111  171s  max||J||/sqrt(d)=7.250  max_d_mean=1.79e-01
+22:07:12   prompt 8/50  seq_len=128 n_valid=111  167s  max||J||/sqrt(d)=9.291  max_d_mean=2.59e-01
+22:09:58   prompt 9/50  seq_len=128 n_valid=111  166s  max||J||/sqrt(d)=7.759  max_d_mean=2.38e-01
+22:12:49   prompt 10/50  seq_len=128 n_valid=111  171s  max||J||/sqrt(d)=10.185  max_d_mean=2.06e-01
+22:15:40   prompt 11/50  seq_len=128 n_valid=111  170s  max||J||/sqrt(d)=8.124  max_d_mean=1.67e-01
+22:18:27   prompt 12/50  seq_len=128 n_valid=111  167s  max||J||/sqrt(d)=7.411  max_d_mean=1.24e-01
+22:21:15   prompt 13/50  seq_len=128 n_valid=111  167s  max||J||/sqrt(d)=7.645  max_d_mean=1.35e-01
+22:24:03   prompt 14/50  seq_len=128 n_valid=111  168s  max||J||/sqrt(d)=8.722  max_d_mean=1.06e-01
+22:26:55   prompt 15/50  seq_len=128 n_valid=111  172s  max||J||/sqrt(d)=7.231  max_d_mean=1.05e-01
+22:29:53   prompt 16/50  seq_len=128 n_valid=111  178s  max||J||/sqrt(d)=8.561  max_d_mean=1.99e-01
+22:32:53   prompt 17/50  seq_len=128 n_valid=111  179s  max||J||/sqrt(d)=8.677  max_d_mean=1.59e-01
+22:35:47   prompt 18/50  seq_len=128 n_valid=111  173s  max||J||/sqrt(d)=8.296  max_d_mean=1.13e-01
+22:38:41   prompt 19/50  seq_len=128 n_valid=111  174s  max||J||/sqrt(d)=7.789  max_d_mean=1.43e-01
+22:41:33   prompt 20/50  seq_len=128 n_valid=111  172s  max||J||/sqrt(d)=9.222  max_d_mean=9.81e-02
+22:44:23   prompt 21/50  seq_len=128 n_valid=111  169s  max||J||/sqrt(d)=10.264  max_d_mean=1.40e-01
+22:47:11   prompt 22/50  seq_len=128 n_valid=111  168s  max||J||/sqrt(d)=8.339  max_d_mean=1.07e-01
+22:49:59   prompt 23/50  seq_len=128 n_valid=111  167s  max||J||/sqrt(d)=9.515  max_d_mean=1.50e-01
+22:52:44   prompt 24/50  seq_len=128 n_valid=111  164s  max||J||/sqrt(d)=8.848  max_d_mean=7.69e-02
+22:55:28   prompt 25/50  seq_len=128 n_valid=111  164s  max||J||/sqrt(d)=10.954  max_d_mean=1.79e-01
+22:58:12   prompt 26/50  seq_len=128 n_valid=111  163s  max||J||/sqrt(d)=8.501  max_d_mean=6.30e-02
+23:00:56   prompt 27/50  seq_len=128 n_valid=111  164s  max||J||/sqrt(d)=8.174  max_d_mean=8.30e-02
+23:03:41   prompt 28/50  seq_len=128 n_valid=111  165s  max||J||/sqrt(d)=8.357  max_d_mean=7.26e-02
+23:06:32   prompt 29/50  seq_len=128 n_valid=111  170s  max||J||/sqrt(d)=7.388  max_d_mean=6.13e-02
+23:09:21   prompt 30/50  seq_len=128 n_valid=111  169s  max||J||/sqrt(d)=8.893  max_d_mean=8.25e-02
+23:12:12   prompt 31/50  seq_len=128 n_valid=111  171s  max||J||/sqrt(d)=8.568  max_d_mean=6.36e-02
+23:15:02   prompt 32/50  seq_len=128 n_valid=111  169s  max||J||/sqrt(d)=9.114  max_d_mean=7.36e-02
+23:17:49   prompt 33/50  seq_len=128 n_valid=111  167s  max||J||/sqrt(d)=10.424  max_d_mean=1.55e-01
+23:20:36   prompt 34/50  seq_len=128 n_valid=111  166s  max||J||/sqrt(d)=6.860  max_d_mean=6.06e-02
+23:23:24   prompt 35/50  seq_len=128 n_valid=111  168s  max||J||/sqrt(d)=7.184  max_d_mean=4.04e-02
+23:26:12   prompt 36/50  seq_len=128 n_valid=111  168s  max||J||/sqrt(d)=8.501  max_d_mean=6.63e-02
+23:29:05   prompt 37/50  seq_len=127 n_valid=110  172s  max||J||/sqrt(d)=7.448  max_d_mean=4.94e-02
+23:31:51   prompt 38/50  seq_len=127 n_valid=110  166s  max||J||/sqrt(d)=6.648  max_d_mean=4.60e-02
+23:34:39   prompt 39/50  seq_len=128 n_valid=111  167s  max||J||/sqrt(d)=8.061  max_d_mean=5.23e-02
+23:37:25   prompt 40/50  seq_len=128 n_valid=111  166s  max||J||/sqrt(d)=7.627  max_d_mean=3.83e-02
+23:40:12   prompt 41/50  seq_len=128 n_valid=111  166s  max||J||/sqrt(d)=9.046  max_d_mean=5.79e-02
+23:42:58   prompt 42/50  seq_len=128 n_valid=111  166s  max||J||/sqrt(d)=7.020  max_d_mean=5.14e-02
+23:45:47   prompt 43/50  seq_len=128 n_valid=111  168s  max||J||/sqrt(d)=9.267  max_d_mean=4.34e-02
+23:48:34   prompt 44/50  seq_len=128 n_valid=111  166s  max||J||/sqrt(d)=8.879  max_d_mean=4.89e-02
+23:51:23   prompt 45/50  seq_len=128 n_valid=111  169s  max||J||/sqrt(d)=7.919  max_d_mean=9.33e-02
+23:54:08   prompt 46/50  seq_len=128 n_valid=111  164s  max||J||/sqrt(d)=7.705  max_d_mean=3.50e-02
+23:56:55   prompt 47/50  seq_len=128 n_valid=111  167s  max||J||/sqrt(d)=7.107  max_d_mean=3.54e-02
+00:00:03   prompt 48/50  seq_len=128 n_valid=111  188s  max||J||/sqrt(d)=8.007  max_d_mean=3.75e-02
+00:03:03   prompt 49/50  seq_len=128 n_valid=111  180s  max||J||/sqrt(d)=8.697  max_d_mean=4.35e-02
+00:05:54   prompt 50/50  seq_len=128 n_valid=111  171s  max||J||/sqrt(d)=8.844  max_d_mean=5.89e-02
+00:05:55 fit: done, 50 prompts
+Saved lens to out/gemma4-e2b-it-off200.jlens.pt
+### R1 FIT EXIT: 0
+### R1 EVAL
+[lens-eval-association] 20/102
+[lens-eval-association] 40/102
+[lens-eval-association] 60/102
+[lens-eval-association] 80/102
+[lens-eval-association] 100/102
+[lens-eval-association] pass@1 = 0.196
+[lens-eval-association] pass@10 = 0.216
+[lens-eval-association] pass@100 = 0.275
+[lens-eval-multihop] 20/93
+[lens-eval-multihop] 40/93
+[lens-eval-multihop] 60/93
+[lens-eval-multihop] 80/93
+[lens-eval-multihop] pass@1 = 0.877
+[lens-eval-multihop] pass@10 = 0.925
+[lens-eval-multihop] pass@100 = 0.982
+[lens-eval-multilingual] 20/107
+[lens-eval-multilingual] 40/107
+[lens-eval-multilingual] 60/107
+[lens-eval-multilingual] 80/107
+[lens-eval-multilingual] 100/107
+[lens-eval-multilingual] pass@1 = 0.708
+[lens-eval-multilingual] pass@10 = 0.722
+[lens-eval-multilingual] pass@100 = 0.748
+[lens-eval-order-ops] 20/55
+[lens-eval-order-ops] 40/55
+[lens-eval-order-ops] pass@1 = 0.945
+[lens-eval-order-ops] pass@10 = 0.964
+[lens-eval-order-ops] pass@100 = 0.982
+[lens-eval-poetry] 20/98
+[lens-eval-poetry] 40/98
+[lens-eval-poetry] 60/98
+[lens-eval-poetry] 80/98
+[lens-eval-poetry] pass@1 = 0.153
+[lens-eval-poetry] pass@10 = 0.173
+[lens-eval-poetry] pass@100 = 0.398
+[lens-eval-typo] 20/96
+[lens-eval-typo] 40/96
+[lens-eval-typo] 60/96
+[lens-eval-typo] 80/96
+[lens-eval-typo] pass@1 = 0.979
+[lens-eval-typo] pass@10 = 1.000
+[lens-eval-typo] pass@100 = 1.000
+RESULTS SAVED to out/lens_eval_results_off200.json
+### R1 EVAL EXIT: 0
+### SAE TRAINING L12
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 1069/1951 [00:00<00:00, 10688.30it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10951.64it/s]
+Training SAE:   0%|          | 0/40000000 [00:00<?, ?it/s]100| mse_loss: 875.13739 | auxiliary_reconstruction_loss: 0.00000:   0%|          | 0/40000000 [02:55<?, ?it/s]100| mse_loss: 875.13739 | auxiliary_reconstruction_loss: 0.00000:   1%|          | 409600/40000000 [02:55<4:43:03, 2331.12it/s]100| mse_loss: 875.13739 | auxiliary_reconstruction_loss: 0.00000:   1%|          | 409600/40000000 [03:11<4:43:03, 2331.12it/s]200| mse_loss: 637.01782 | auxiliary_reconstruction_loss: 0.00000:   1%|          | 409600/40000000 [05:44<4:43:03, 2331.12it/s]200| mse_loss: 637.01782 | auxiliary_reconstruction_loss: 0.00000:   2%|▏         | 819200/40000000 [05:44<4:33:41, 2385.91it/s]200| mse_loss: 637.01782 | auxiliary_reconstruction_loss: 0.00000:   2%|▏         | 819200/40000000 [06:01<4:33:41, 2385.91it/s]300| mse_loss: 561.52399 | auxiliary_reconstruction_loss: 0.00000:   2%|▏         | 819200/40000000 [08:33<4:33:41, 2385.91it/s]300| mse_loss: 561.52399 | auxiliary_reconstruction_loss: 0.00000:   3%|▎         | 1228800/40000000 [08:33<4:28:36, 2405.64it/s]300| mse_loss: 561.52399 | auxiliary_reconstruction_loss: 0.00000:   3%|▎         | 1228800/40000000 [08:51<4:28:36, 2405.64it/s]400| mse_loss: 515.76904 | auxiliary_reconstruction_loss: 0.00000:   3%|▎         | 1228800/40000000 [11:22<4:28:36, 2405.64it/s]400| mse_loss: 515.76904 | auxiliary_reconstruction_loss: 0.00000:   4%|▍         | 1638400/40000000 [11:22<4:25:12, 2410.76it/s]400| mse_loss: 515.76904 | auxiliary_reconstruction_loss: 0.00000:   4%|▍         | 1638400/40000000 [11:41<4:25:12, 2410.76it/s]500| mse_loss: 485.11475 | auxiliary_reconstruction_loss: 0.00000:   4%|▍         | 1638400/40000000 [14:13<4:25:12, 2410.76it/s]500| mse_loss: 485.11475 | auxiliary_reconstruction_loss: 0.00000:   5%|▌         | 2048000/40000000 [14:13<4:22:54, 2405.94it/s]500| mse_loss: 485.11475 | auxiliary_reconstruction_loss: 0.00000:   5%|▌         | 2048000/40000000 [14:31<4:22:54, 2405.94it/s]600| mse_loss: 469.70932 | auxiliary_reconstruction_loss: 0.00000:   5%|▌         | 2048000/40000000 [17:08<4:22:54, 2405.94it/s]600| mse_loss: 469.70932 | auxiliary_reconstruction_loss: 0.00000:   6%|▌         | 2457600/40000000 [17:08<4:22:47, 2380.93it/s]600| mse_loss: 469.70932 | auxiliary_reconstruction_loss: 0.00000:   6%|▌         | 2457600/40000000 [17:21<4:22:47, 2380.93it/s]700| mse_loss: 456.00632 | auxiliary_reconstruction_loss: 0.00000:   6%|▌         | 2457600/40000000 [20:33<4:22:47, 2380.93it/s]700| mse_loss: 456.00632 | auxiliary_reconstruction_loss: 0.00000:   7%|▋         | 2867200/40000000 [20:33<4:36:13, 2240.50it/s]700| mse_loss: 456.00632 | auxiliary_reconstruction_loss: 0.00000:   7%|▋         | 2867200/40000000 [20:51<4:36:13, 2240.50it/s]800| mse_loss: 432.80630 | auxiliary_reconstruction_loss: 0.00000:   7%|▋         | 2867200/40000000 [23:22<4:36:13, 2240.50it/s]800| mse_loss: 432.80630 | auxiliary_reconstruction_loss: 0.00000:   8%|▊         | 3276800/40000000 [23:22<4:26:39, 2295.25it/s]800| mse_loss: 432.80630 | auxiliary_reconstruction_loss: 0.00000:   8%|▊         | 3276800/40000000 [23:41<4:26:39, 2295.25it/s]900| mse_loss: 433.92307 | auxiliary_reconstruction_loss: 0.00000:   8%|▊         | 3276800/40000000 [26:18<4:26:39, 2295.25it/s]900| mse_loss: 433.92307 | auxiliary_reconstruction_loss: 0.00000:   9%|▉         | 3686400/40000000 [26:18<4:22:24, 2306.50it/s]900| mse_loss: 433.92307 | auxiliary_reconstruction_loss: 0.00000:   9%|▉         | 3686400/40000000 [26:32<4:22:24, 2306.50it/s]1000| mse_loss: 426.28979 | auxiliary_reconstruction_loss: 0.00000:   9%|▉         | 3686400/40000000 [29:13<4:22:24, 2306.50it/s]1000| mse_loss: 426.28979 | auxiliary_reconstruction_loss: 0.00000:  10%|█         | 4096000/40000000 [29:13<4:18:18, 2316.65it/s]1000| mse_loss: 426.28979 | auxiliary_reconstruction_loss: 0.00000:  10%|█         | 4096000/40000000 [29:32<4:18:18, 2316.65it/s]1100| mse_loss: 418.48254 | auxiliary_reconstruction_loss: 320.03650:  10%|█         | 4096000/40000000 [32:08<4:18:18, 2316.65it/s]1100| mse_loss: 418.48254 | auxiliary_reconstruction_loss: 320.03650:  11%|█▏        | 4505600/40000000 [32:08<4:14:40, 2322.84it/s]1100| mse_loss: 418.48254 | auxiliary_reconstruction_loss: 320.03650:  11%|█▏        | 4505600/40000000 [32:22<4:14:40, 2322.84it/s]1200| mse_loss: 400.54709 | auxiliary_reconstruction_loss: 337.73718:  11%|█▏        | 4505600/40000000 [35:06<4:14:40, 2322.84it/s]1200| mse_loss: 400.54709 | auxiliary_reconstruction_loss: 337.73718:  12%|█▏        | 4915200/40000000 [35:06<4:12:14, 2318.25it/s]1200| mse_loss: 400.54709 | auxiliary_reconstruction_loss: 337.73718:  12%|█▏        | 4915200/40000000 [35:22<4:12:14, 2318.25it/s]1300| mse_loss: 391.61493 | auxiliary_reconstruction_loss: 328.59619:  12%|█▏        | 4915200/40000000 [38:10<4:12:14, 2318.25it/s]1300| mse_loss: 391.61493 | auxiliary_reconstruction_loss: 328.59619:  13%|█▎        | 5324800/40000000 [38:10<4:12:23, 2289.82it/s]1300| mse_loss: 391.61493 | auxiliary_reconstruction_loss: 328.59619:  13%|█▎        | 5324800/40000000 [38:22<4:12:23, 2289.82it/s]1400| mse_loss: 395.71091 | auxiliary_reconstruction_loss: 340.17786:  13%|█▎        | 5324800/40000000 [41:10<4:12:23, 2289.82it/s]1400| mse_loss: 395.71091 | auxiliary_reconstruction_loss: 340.17786:  14%|█▍        | 5734400/40000000 [41:10<4:09:44, 2286.77it/s]1400| mse_loss: 395.71091 | auxiliary_reconstruction_loss: 340.17786:  14%|█▍        | 5734400/40000000 [41:22<4:09:44, 2286.77it/s]1500| mse_loss: 391.37402 | auxiliary_reconstruction_loss: 326.42072:  14%|█▍        | 5734400/40000000 [44:26<4:09:44, 2286.77it/s]1500| mse_loss: 391.37402 | auxiliary_reconstruction_loss: 326.42072:  15%|█▌        | 6144000/40000000 [44:26<4:13:49, 2223.05it/s]1500| mse_loss: 391.37402 | auxiliary_reconstruction_loss: 326.42072:  15%|█▌        | 6144000/40000000 [44:42<4:13:49, 2223.05it/s]1600| mse_loss: 378.76682 | auxiliary_reconstruction_loss: 328.07291:  15%|█▌        | 6144000/40000000 [48:06<4:13:49, 2223.05it/s]1600| mse_loss: 378.76682 | auxiliary_reconstruction_loss: 328.07291:  16%|█▋        | 6553600/40000000 [48:06<4:25:41, 2098.06it/s]1600| mse_loss: 378.76682 | auxiliary_reconstruction_loss: 328.07291:  16%|█▋        | 6553600/40000000 [48:22<4:25:41, 2098.06it/s]1700| mse_loss: 385.18884 | auxiliary_reconstruction_loss: 340.37994:  16%|█▋        | 6553600/40000000 [51:36<4:25:41, 2098.06it/s]1700| mse_loss: 385.18884 | auxiliary_reconstruction_loss: 340.37994:  17%|█▋        | 6963200/40000000 [51:36<4:28:13, 2052.76it/s]1700| mse_loss: 385.18884 | auxiliary_reconstruction_loss: 340.37994:  17%|█▋        | 6963200/40000000 [51:52<4:28:13, 2052.76it/s]1800| mse_loss: 372.64423 | auxiliary_reconstruction_loss: 330.70303:  17%|█▋        | 6963200/40000000 [54:48<4:28:13, 2052.76it/s]1800| mse_loss: 372.64423 | auxiliary_reconstruction_loss: 330.70303:  18%|█▊        | 7372800/40000000 [54:48<4:21:51, 2076.65it/s]1800| mse_loss: 372.64423 | auxiliary_reconstruction_loss: 330.70303:  18%|█▊        | 7372800/40000000 [55:02<4:21:51, 2076.65it/s]1900| mse_loss: 362.29755 | auxiliary_reconstruction_loss: 331.12430:  18%|█▊        | 7372800/40000000 [58:00<4:21:51, 2076.65it/s]1900| mse_loss: 362.29755 | auxiliary_reconstruction_loss: 331.12430:  19%|█▉        | 7782400/40000000 [58:00<4:16:28, 2093.66it/s]1900| mse_loss: 362.29755 | auxiliary_reconstruction_loss: 331.12430:  19%|█▉        | 7782400/40000000 [58:13<4:16:28, 2093.66it/s]Traceback (most recent call last):
+    self._checkpoint_if_needed()
+  File "/Users/leo/code/jacobian-lens/.venv/lib/python3.12/site-packages/sae_lens/training/sae_trainer.py", line 475, in _checkpoint_if_needed
+    self.save_checkpoint(checkpoint_name=str(self.n_training_samples))
+  File "/Users/leo/code/jacobian-lens/.venv/lib/python3.12/site-packages/sae_lens/training/sae_trainer.py", line 221, in save_checkpoint
+    weights_path, cfg_path = self.sae.save_model(str(checkpoint_path))
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type dtype is not JSON serializable
+1900| mse_loss: 362.29755 | auxiliary_reconstruction_loss: 331.12430:  19%|█▉        | 7782400/40000000 [59:41<4:07:06, 2172.96it/s]
+### SAE EXIT: 1
+### NIGHT2 ALL DONE

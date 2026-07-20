@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 1147/1951 [00:00<00:00, 11374.66it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10961.28it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  sentiment          best L 1(0.03) sep=1.00 J-space overlap=0.006
+  grammatical_number best L 2(0.06) sep=1.00 J-space overlap=0.004
+  factuality         best L 8(0.24) sep=1.00 J-space overlap=0.001
+  language_en_fr     best L 0(0.0) sep=1.00 J-space overlap=0.011
+  formality          best L 0(0.0) sep=1.00 J-space overlap=0.038
+
+(random overlap baseline for k=10/d=1536 = 0.081; ~1.0 = fully in workspace)
+RESULTS SAVED

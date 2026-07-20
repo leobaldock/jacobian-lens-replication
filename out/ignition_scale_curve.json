@@ -1,0 +1,40 @@
+{
+ "points": [
+  {
+   "size": "2.3B(Gemma)",
+   "coherent_late_width": 0.355,
+   "coherent_n_pairs": 11,
+   "scrambled_late_width": 0.365,
+   "n_layers": 35
+  },
+  {
+   "size": "0.8B(Qwen)",
+   "coherent_late_width": 0.091,
+   "coherent_n_pairs": 16,
+   "scrambled_late_width": 0.099,
+   "n_layers": 24
+  },
+  {
+   "size": "1.7B(Qwen)",
+   "coherent_late_width": 0.081,
+   "coherent_n_pairs": 16,
+   "scrambled_late_width": 0.068,
+   "n_layers": 28
+  },
+  {
+   "size": "4B(Qwen)",
+   "coherent_late_width": 0.08,
+   "coherent_n_pairs": 16,
+   "scrambled_late_width": 0.069,
+   "n_layers": 32
+  },
+  {
+   "size": "8B(Qwen)",
+   "coherent_late_width": 0.078,
+   "coherent_n_pairs": 6,
+   "scrambled_late_width": 0.058,
+   "n_layers": 36
+  }
+ ],
+ "verdict": "width range 0.08-0.35; flat, no clean sharp-step regime reached"
+}

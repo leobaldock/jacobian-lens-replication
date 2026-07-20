@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 846/1951 [00:00<00:00, 8400.28it/s]Loading weights:  86%|████████▋ | 1687/1951 [00:00<00:00, 6885.07it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 7375.54it/s]
+progress 15/90
+progress 30/90
+progress 45/90
+progress 60/90
+progress 75/90
+progress 90/90
+
+=== SUMMARY: 90 scored; baseline greedy 8/90; baseline prefers answer 70/90
+workspace_L18-28@s1: greedy 2/90 (2.2%)  pref_flip 23/70 (32.9%)
+workspace_L18-28@s2: greedy 2/90 (2.2%)  pref_flip 43/70 (61.4%)
+workspace_L18-28@s4: greedy 1/90 (1.1%)  pref_flip 35/70 (50.0%)
+control_L5-15@s1: greedy 6/90 (6.7%)  pref_flip 24/70 (34.3%)
+control_L5-15@s2: greedy 7/90 (7.8%)  pref_flip 34/70 (48.6%)
+control_L5-15@s4: greedy 1/90 (1.1%)  pref_flip 39/70 (55.7%)
+RESULTS SAVED to out/probe_swap2_results.json

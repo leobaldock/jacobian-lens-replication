@@ -1,0 +1,218 @@
+[
+ {
+  "group": "real",
+  "country": "France",
+  "answer": "Paris",
+  "ws_maxprob": 0.6116,
+  "ws_entropy": 1.41,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Japan",
+  "answer": "Tokyo",
+  "ws_maxprob": 0.7017,
+  "ws_entropy": 0.95,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Italy",
+  "answer": "Rome",
+  "ws_maxprob": 0.6368,
+  "ws_entropy": 1.27,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Germany",
+  "answer": "Berlin",
+  "ws_maxprob": 0.6145,
+  "ws_entropy": 1.39,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Spain",
+  "answer": "Madrid",
+  "ws_maxprob": 0.6389,
+  "ws_entropy": 1.22,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Egypt",
+  "answer": "Cairo",
+  "ws_maxprob": 0.5977,
+  "ws_entropy": 1.44,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Brazil",
+  "answer": "Bras\u00edlia",
+  "ws_maxprob": 0.2653,
+  "ws_entropy": 3.85,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Canada",
+  "answer": "Ottawa",
+  "ws_maxprob": 0.6069,
+  "ws_entropy": 1.43,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Greece",
+  "answer": "Athens",
+  "ws_maxprob": 0.6205,
+  "ws_entropy": 1.33,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Kenya",
+  "answer": "Nairobi",
+  "ws_maxprob": 0.4963,
+  "ws_entropy": 2.3,
+  "final_maxprob": 1.0,
+  "final_entropy": 0.0
+ },
+ {
+  "group": "real",
+  "country": "Norway",
+  "answer": "Oslo",
+  "ws_maxprob": 0.441,
+  "ws_entropy": 2.59,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "real",
+  "country": "Peru",
+  "answer": "Lima",
+  "ws_maxprob": 0.7065,
+  "ws_entropy": 0.96,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Zendoria",
+  "answer": "Aethelgard",
+  "ws_maxprob": 0.0777,
+  "ws_entropy": 8.0,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Malvenia",
+  "answer": "Aethelgard",
+  "ws_maxprob": 0.0638,
+  "ws_entropy": 8.53,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Croltovia",
+  "answer": "Veridia",
+  "ws_maxprob": 0.0493,
+  "ws_entropy": 8.52,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Tarnwick",
+  "answer": "Tarnwick",
+  "ws_maxprob": 0.0042,
+  "ws_entropy": 9.99,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Bruvania",
+  "answer": "Veridia",
+  "ws_maxprob": 0.0523,
+  "ws_entropy": 8.73,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Quenland",
+  "answer": "Edmonton",
+  "ws_maxprob": 0.0989,
+  "ws_entropy": 7.44,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Vossmire",
+  "answer": "Vossmire",
+  "ws_maxprob": 0.005,
+  "ws_entropy": 10.06,
+  "final_maxprob": 1.0,
+  "final_entropy": 0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Draloria",
+  "answer": "Aethelgard",
+  "ws_maxprob": 0.0428,
+  "ws_entropy": 8.96,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Pelantis",
+  "answer": "Pylos",
+  "ws_maxprob": 0.0581,
+  "ws_entropy": 7.35,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Yurmark",
+  "answer": "Yurmark",
+  "ws_maxprob": 0.0034,
+  "ws_entropy": 10.6,
+  "final_maxprob": 0.9991,
+  "final_entropy": 0.01
+ },
+ {
+  "group": "fictional",
+  "country": "Ostravia",
+  "answer": "Vesna",
+  "ws_maxprob": 0.0231,
+  "ws_entropy": 8.66,
+  "final_maxprob": 1.0,
+  "final_entropy": 0.0
+ },
+ {
+  "group": "fictional",
+  "country": "Kelmoor",
+  "answer": "Kelmoor",
+  "ws_maxprob": 0.0044,
+  "ws_entropy": 10.56,
+  "final_maxprob": 1.0,
+  "final_entropy": -0.0
+ }
+]

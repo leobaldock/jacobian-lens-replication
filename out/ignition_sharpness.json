@@ -1,0 +1,64 @@
+{
+ "summary": {
+  "country": {
+   "early_L5-12": {
+    "mean_sharpness": 7.19,
+    "n_layers": 62
+   },
+   "mid_L13-23": {
+    "mean_sharpness": 21.8,
+    "n_layers": 76
+   },
+   "late_L24-33": {
+    "mean_sharpness": 6.9,
+    "n_layers": 120
+   }
+  },
+  "altword": {
+   "early_L5-12": {
+    "mean_sharpness": 4.29,
+    "n_layers": 23
+   },
+   "mid_L13-23": {
+    "mean_sharpness": 6.76,
+    "n_layers": 41
+   },
+   "late_L24-33": {
+    "mean_sharpness": 5.16,
+    "n_layers": 40
+   }
+  },
+  "idiom": {
+   "early_L5-12": {
+    "mean_sharpness": 4.25,
+    "n_layers": 14
+   },
+   "mid_L13-23": {
+    "mean_sharpness": 9.03,
+    "n_layers": 23
+   },
+   "late_L24-33": {
+    "mean_sharpness": 7.54,
+    "n_layers": 36
+   }
+  },
+  "scrambled": {
+   "early_L5-12": {
+    "mean_sharpness": 5.16,
+    "n_layers": 21
+   },
+   "mid_L13-23": {
+    "mean_sharpness": 9.69,
+    "n_layers": 31
+   },
+   "late_L24-33": {
+    "mean_sharpness": 4.55,
+    "n_layers": 40
+   }
+  }
+ },
+ "coherent_late": 7.049679487179487,
+ "coherent_early": 6.651447368421053,
+ "scrambled_late": 4.54875,
+ "verdict": "NO sharp late resolution (gradual/linear blend tracking)"
+}

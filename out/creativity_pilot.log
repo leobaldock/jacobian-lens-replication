@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 1043/1951 [00:00<00:00, 10383.59it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10665.88it/s]
+  baseline             divergence=0.835  coherence(#words)=9.0  eg=['quantum', 'velvet', 'velocity', 'murmur', 'algorithm', 'obsidian']
+  temp1.2              divergence=0.840  coherence(#words)=9.0  eg=['quantum', 'velvet', 'bicycle', 'algorithm', 'nebula', 'laughter']
+  rand_inject_s0.5     divergence=0.851  coherence(#words)=9.0  eg=['quantum', 'velvet', 'velocity', 'symphony', 'pebble', 'gravity']
+  concept_inject_s0.5  divergence=0.849  coherence(#words)=10.0  eg=['quantum', 'banana', 'symphony', 'gravity', 'volcano', 'keyboard']
+  concept_inject_s1.0  divergence=0.000  coherence(#words)=0.2  eg=['water']
+  concept_inject_s2.0  divergence=0.000  coherence(#words)=0.0  eg=[]
+
+  creative sweet spot = HIGH divergence AND HIGH coherence (~10 words)
+RESULTS SAVED

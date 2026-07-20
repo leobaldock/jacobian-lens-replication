@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1134/1951 [00:00<00:00, 11331.61it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10736.54it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+computed readout Gram G (1536, 1536)
+=== ABLATION DOUBLE-DISSOCIATION ===
+  baseline                   multihop logP=-8.817  wiki NLL=6.258  (n=86)
+  jspace broadcast_L24-28 k=8 multihop logP=-9.575  wiki NLL=8.124  (n=86)
+  random broadcast_L24-28 k=8 multihop logP=-9.568  wiki NLL=6.462  (n=86)
+  jspace hold_L18-23 k=8     multihop logP=-9.693  wiki NLL=7.373  (n=86)
+  random hold_L18-23 k=8     multihop logP=-10.625  wiki NLL=6.409  (n=86)
+  jspace full_L18-28 k=8     multihop logP=-10.100  wiki NLL=8.890  (n=86)
+  random full_L18-28 k=8     multihop logP=-8.676  wiki NLL=6.638  (n=86)
+  jspace broadcast_L24-28 k=32 multihop logP=-11.138  wiki NLL=9.850  (n=86)
+  random broadcast_L24-28 k=32 multihop logP=-8.730  wiki NLL=6.177  (n=86)
+  jspace hold_L18-23 k=32    multihop logP=-12.236  wiki NLL=7.813  (n=86)
+  random hold_L18-23 k=32    multihop logP=-11.596  wiki NLL=7.552  (n=86)
+  jspace full_L18-28 k=32    multihop logP=-14.642  wiki NLL=10.832  (n=86)
+  random full_L18-28 k=32    multihop logP=-10.151  wiki NLL=8.647  (n=86)
+SAVED out/ablation_results.json

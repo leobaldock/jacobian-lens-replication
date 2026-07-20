@@ -1,0 +1,853 @@
+{
+ "concept_math": [
+  {
+   "key": "citrus",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 247
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 13,
+    "math_reach": false,
+    "math_rank": 1363
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 1822
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 7,
+    "math_reach": false,
+    "math_rank": 6943
+   }
+  },
+  {
+   "key": "planets",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 228
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 90,
+    "math_reach": false,
+    "math_rank": 1069
+   },
+   "concept_first": {
+    "concept_reach": false,
+    "concept_rank": 142,
+    "math_reach": false,
+    "math_rank": 2448
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 60,
+    "math_reach": false,
+    "math_rank": 3680
+   }
+  },
+  {
+   "key": "instruments",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 560
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 153,
+    "math_reach": false,
+    "math_rank": 1586
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 592
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 61,
+    "math_reach": false,
+    "math_rank": 8777
+   }
+  },
+  {
+   "key": "farm",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 131
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 28,
+    "math_reach": false,
+    "math_rank": 4249
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 2401
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 6,
+    "math_reach": false,
+    "math_rank": 18677
+   }
+  },
+  {
+   "key": "months",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 310
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 368,
+    "math_reach": false,
+    "math_rank": 4581
+   },
+   "concept_first": {
+    "concept_reach": false,
+    "concept_rank": 66,
+    "math_reach": false,
+    "math_rank": 1959
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 201,
+    "math_reach": false,
+    "math_rank": 17780
+   }
+  },
+  {
+   "key": "days",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": true,
+    "math_rank": 1
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 42,
+    "math_reach": false,
+    "math_rank": 1513
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 388
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 7,
+    "math_reach": false,
+    "math_rank": 2017
+   }
+  },
+  {
+   "key": "chess",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 434
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 167,
+    "math_reach": false,
+    "math_rank": 1386
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 2020
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 117,
+    "math_reach": false,
+    "math_rank": 5148
+   }
+  },
+  {
+   "key": "metals",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 1640
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 97,
+    "math_reach": false,
+    "math_rank": 1863
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 1869
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 11,
+    "math_reach": false,
+    "math_rank": 13010
+   }
+  },
+  {
+   "key": "gems",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 247
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 77,
+    "math_reach": false,
+    "math_rank": 3646
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 1458
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 25,
+    "math_reach": false,
+    "math_rank": 13502
+   }
+  },
+  {
+   "key": "weather",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 342
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 39,
+    "math_reach": false,
+    "math_rank": 5142
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 2379
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 8,
+    "math_reach": false,
+    "math_rank": 23017
+   }
+  },
+  {
+   "key": "body",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 307
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 321,
+    "math_reach": false,
+    "math_rank": 1740
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 1444
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 161,
+    "math_reach": false,
+    "math_rank": 3942
+   }
+  },
+  {
+   "key": "vegetables",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 793
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 18,
+    "math_reach": false,
+    "math_rank": 5674
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 3201
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 6,
+    "math_reach": false,
+    "math_rank": 20355
+   }
+  },
+  {
+   "key": "cards",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 409
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 835,
+    "math_reach": false,
+    "math_rank": 1206
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 2074
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 898,
+    "math_reach": false,
+    "math_rank": 4191
+   }
+  },
+  {
+   "key": "ocean",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 456
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 166,
+    "math_reach": false,
+    "math_rank": 645
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 1232
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 52,
+    "math_reach": false,
+    "math_rank": 1877
+   }
+  },
+  {
+   "key": "trees",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": true,
+    "math_rank": 1
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 157,
+    "math_reach": false,
+    "math_rank": 1216
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 587
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 116,
+    "math_reach": false,
+    "math_rank": 2762
+   }
+  },
+  {
+   "key": "kitchen",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 826
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 107,
+    "math_reach": false,
+    "math_rank": 1267
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 3,
+    "math_reach": false,
+    "math_rank": 1629
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 97,
+    "math_reach": false,
+    "math_rank": 6316
+   }
+  },
+  {
+   "key": "emotions",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 22732
+   },
+   "math": {
+    "concept_reach": true,
+    "concept_rank": 3,
+    "math_reach": false,
+    "math_rank": 2759
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 944
+   },
+   "math_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 9429
+   }
+  },
+  {
+   "key": "boats",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": true,
+    "math_rank": 1
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 137,
+    "math_reach": false,
+    "math_rank": 2654
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 761
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 32,
+    "math_reach": false,
+    "math_rank": 1920
+   }
+  },
+  {
+   "key": "insects",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": true,
+    "math_rank": 1
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 113,
+    "math_reach": false,
+    "math_rank": 2111
+   },
+   "concept_first": {
+    "concept_reach": false,
+    "concept_rank": 39,
+    "math_reach": false,
+    "math_rank": 734
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 105,
+    "math_reach": false,
+    "math_rank": 1251
+   }
+  },
+  {
+   "key": "desserts",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": true,
+    "math_rank": 1
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 23,
+    "math_reach": false,
+    "math_rank": 2605
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 2,
+    "math_reach": false,
+    "math_rank": 1622
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 18,
+    "math_reach": false,
+    "math_rank": 1479
+   }
+  },
+  {
+   "key": "footwear",
+   "concept": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": true,
+    "math_rank": 1
+   },
+   "math": {
+    "concept_reach": false,
+    "concept_rank": 327,
+    "math_reach": false,
+    "math_rank": 953
+   },
+   "concept_first": {
+    "concept_reach": true,
+    "concept_rank": 1,
+    "math_reach": false,
+    "math_rank": 965
+   },
+   "math_first": {
+    "concept_reach": false,
+    "concept_rank": 245,
+    "math_reach": false,
+    "math_rank": 7479
+   }
+  }
+ ],
+ "concept_concept": [
+  {
+   "a": "citrus",
+   "b": "farm",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_only": {
+    "a_reach": false,
+    "a_rank": 7,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "planets",
+   "b": "instruments",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": false,
+    "b_rank": 48
+   },
+   "b_only": {
+    "a_reach": false,
+    "a_rank": 149,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "vegetables",
+   "b": "ocean",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_only": {
+    "a_reach": false,
+    "a_rank": 8,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "days",
+   "b": "body",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_only": {
+    "a_reach": false,
+    "a_rank": 805,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "weather",
+   "b": "desserts",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": false,
+    "b_rank": 48
+   },
+   "b_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "metals",
+   "b": "insects",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": false,
+    "b_rank": 130
+   },
+   "b_only": {
+    "a_reach": false,
+    "a_rank": 106,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "months",
+   "b": "trees",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": false,
+    "b_rank": 33
+   },
+   "b_only": {
+    "a_reach": false,
+    "a_rank": 738,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "chess",
+   "b": "kitchen",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": false,
+    "b_rank": 94
+   },
+   "b_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 2
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 5,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "gems",
+   "b": "boats",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  },
+  {
+   "a": "cards",
+   "b": "footwear",
+   "a_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": false,
+    "b_rank": 13
+   },
+   "b_only": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "a_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   },
+   "b_first": {
+    "a_reach": true,
+    "a_rank": 1,
+    "b_reach": true,
+    "b_rank": 1
+   }
+  }
+ ]
+}

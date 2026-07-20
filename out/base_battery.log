@@ -1,0 +1,71 @@
+=== [A] base-Gemma geometry (dead zone + cos) ===
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 1067/1951 [00:00<00:00, 10668.61it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10871.14it/s]
+L 0(0.0) cos=+0.040 ||J||=    3.6 effrank=  37.9
+L 1(0.029) cos=+0.046 ||J||=   13.1 effrank=  35.3
+L 2(0.059) cos=+0.052 ||J||=   18.4 effrank=  29.3
+L 3(0.088) cos=+0.033 ||J||=   27.5 effrank=  37.7
+L 4(0.118) cos=+0.020 ||J||=    7.3 effrank=  75.3
+L 5(0.147) cos=+0.011 ||J||=    8.1 effrank=  36.5
+L 6(0.176) cos=+0.006 ||J||=   13.5 effrank=  22.5
+L 7(0.206) cos=+0.004 ||J||=   19.5 effrank=  17.6
+L 8(0.235) cos=+0.008 ||J||=   57.6 effrank=  15.8
+L 9(0.265) cos=+0.000 ||J||=   79.6 effrank=  15.4
+L10(0.294) cos=+0.003 ||J||=  147.4 effrank=  15.2
+L11(0.324) cos=+0.006 ||J||=   54.2 effrank=  33.4
+L12(0.353) cos=+0.004 ||J||=  167.0 effrank=  31.2
+L13(0.382) cos=+0.002 ||J||=    7.0 effrank= 105.6
+L14(0.412) cos=-0.009 ||J||=    0.5 effrank=  26.1
+L15(0.441) cos=+0.010 ||J||=    0.5 effrank=  42.3
+L16(0.471) cos=+0.019 ||J||=    0.6 effrank=  51.9
+L17(0.5) cos=+0.017 ||J||=    0.9 effrank=  47.1
+L18(0.529) cos=+0.018 ||J||=    1.4 effrank=  44.4
+L19(0.559) cos=+0.014 ||J||=    2.3 effrank=  40.8
+L20(0.588) cos=+0.018 ||J||=    3.8 effrank=  37.3
+L21(0.618) cos=+0.019 ||J||=    5.3 effrank=  37.3
+L22(0.647) cos=+0.025 ||J||=    4.7 effrank=  58.5
+L23(0.676) cos=+0.110 ||J||=    3.4 effrank= 135.1
+L24(0.706) cos=+0.467 ||J||=    1.8 effrank= 467.7
+L25(0.735) cos=+0.656 ||J||=    1.9 effrank= 690.1
+L26(0.765) cos=+0.727 ||J||=    2.2 effrank= 801.6
+L27(0.794) cos=+0.747 ||J||=    2.7 effrank= 847.0
+L28(0.824) cos=+0.779 ||J||=    3.1 effrank= 950.2
+L29(0.853) cos=+0.792 ||J||=    3.6 effrank=1005.4
+L30(0.882) cos=+0.797 ||J||=    4.0 effrank=1031.0
+L31(0.912) cos=+0.799 ||J||=    4.7 effrank=1045.6
+L32(0.941) cos=+0.801 ||J||=    5.4 effrank=1063.6
+L33(0.971) cos=+0.839 ||J||=    8.4 effrank=1113.1
+
+=== BASE-GEMMA GEOMETRY ===
+  mid/max ||J|| (dead-zone ratio): 0.0030 (DEAD ZONE PRESENT)
+  cos early=+0.019 late=+0.740
+  --- compare to -it: dead-zone ~0.003 (present), cos 0->~0.6 ---
+  READ: dead zone PRESENT in base too => ARCHITECTURE; ABSENT => POST-TRAINING creates it
+RESULTS SAVED
+=== [B] base-Gemma ignition width ===
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 1149/1951 [00:00<00:00, 11427.84it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10922.81it/s]
+2.3B-base: models/gemma-4-E2B-base nL=35 late-band>=L24
+  country:France/Germany late_width=None (n_layers=0)
+  country:Germany/Spain late_width=0.375 (n_layers=8)
+  country:Spain/Italy late_width=0.20000000000000007 (n_layers=3)
+  country:Italy/Japan late_width=0.20000000000000007 (n_layers=1)
+  country:Japan/Brazil late_width=0.3833333333333333 (n_layers=8)
+  country:Brazil/China late_width=0.2 (n_layers=9)
+  country:China/Russia late_width=0.475 (n_layers=8)
+  country:Russia/Egypt late_width=0.4 (n_layers=5)
+  country:Egypt/India late_width=None (n_layers=0)
+  country:India/Canada late_width=None (n_layers=0)
+  country:Canada/Mexico late_width=0.7000000000000001 (n_layers=2)
+  country:Mexico/France late_width=0.4166666666666667 (n_layers=2)
+  idiom:bread/butter late_width=None (n_layers=0)
+  idiom:salt/pepper late_width=0.7 (n_layers=1)
+  idiom:thunder/lightning late_width=None (n_layers=0)
+  idiom:lock/key late_width=None (n_layers=0)
+  scrambled:bread/chips late_width=0.35 (n_layers=9)
+  scrambled:salt/thread late_width=None (n_layers=0)
+  scrambled:thunder/arrow late_width=0.4 (n_layers=2)
+  scrambled:lock/nail late_width=0.75 (n_layers=3)
+
+=== IGNITION 2.3B-base: coherent late-band 25-75%% width = 0.405 (n=10 pairs); scrambled = 0.5 (n=3) ===
+(width ~0.5 = gradual/linear; <0.25 = sharp step/ignition)
+RESULTS SAVED
+=== BASE BATTERY DONE ===

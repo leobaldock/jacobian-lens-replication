@@ -1,0 +1,72 @@
+[
+ {
+  "emotion": "grief",
+  "modulate_medrank": 1,
+  "control_medrank": 5011,
+  "mod_hit1": 4,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "joy",
+  "modulate_medrank": 1,
+  "control_medrank": 2887,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "fear",
+  "modulate_medrank": 1,
+  "control_medrank": 627,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "anger",
+  "modulate_medrank": 1,
+  "control_medrank": 795,
+  "mod_hit1": 4,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "love",
+  "modulate_medrank": 1,
+  "control_medrank": 4612,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "disgust",
+  "modulate_medrank": 1,
+  "control_medrank": 2168,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "pride",
+  "modulate_medrank": 1,
+  "control_medrank": 1720,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "shame",
+  "modulate_medrank": 1,
+  "control_medrank": 3817,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "hope",
+  "modulate_medrank": 1,
+  "control_medrank": 824,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ },
+ {
+  "emotion": "dread",
+  "modulate_medrank": 1,
+  "control_medrank": 56,
+  "mod_hit1": 5,
+  "ctl_hit1": 0
+ }
+]

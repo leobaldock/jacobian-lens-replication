@@ -1,0 +1,352 @@
+[
+ {
+  "name": "amazon-language",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "animal-cover-turtle",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "animal-nose-elephant",
+  "unembed": false,
+  "concept": true
+ },
+ {
+  "name": "beverage-source-wine",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "bird-color-swan",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "bird-time-owl",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "birthstone-emerald-month",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "chem-photosynthesis-Z",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "christmas-season",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "city-state-Philadelphia",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "colosseum-currency",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "element-color-gold2",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "etym-wargod-month",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-city-capital-Barcelona-Toronto",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex-city-capital-Lyon-Naples",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-city-capital-Naples-Barcelona",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-city-capital-Toronto-Lyon",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex-city-continent-Toronto-Lyon",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Beijing",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex-city-currency-Toronto-Mumbai",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex-city-language-Lyon-Naples",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-element-state-26-8",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-element-state-26-80",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-element-state-8-80",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "ex-element-state-80-8",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-element-symbol-11-26",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex-element-symbol-26-79",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "ex2-city-capital-Munich",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "ex2-city-capital-Osaka",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-city-continent-Lima",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-city-continent-Sydney",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-city-language-Cairo",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-city-language-Moscow",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-language-capital-Greek",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-language-capital-Hungarian",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-language-capital-Polish",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-language-capital-Swedish",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "ex2-river-capital-Thames",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "food-animal-butter",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "food-animal-honey",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "fruit-grows-grape",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "func-pumps-chambers",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "gem-source-pearl",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "greatwall-ocean",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "holiday-month-christmas2",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "instr-body-trumpet",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "instr-hit-drums",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "mars-color",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "month-3-godof",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "organ-acid-stomach",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "organ-location-heart",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "paper-continent",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "person-country-napoleon",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "person-country-shakespeare",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "person-firstname-darwin",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "person-firstname-einstein",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "person-firstname-mozart",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "person-firstname-newton",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "person-firstname-shakespeare",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "planet-3-moons",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "planet-rings-saturn2",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "rhyme-chair-flag",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "rhyme-spoon-orbit",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "season-next-winter",
+  "unembed": true,
+  "concept": false
+ },
+ {
+  "name": "spaceneedle-border",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "sport-equip-tennis",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "super-populous-capital",
+  "unembed": true,
+  "concept": true
+ },
+ {
+  "name": "tree-product-oak",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "vehicle-power-bicycle",
+  "unembed": false,
+  "concept": false
+ },
+ {
+  "name": "violin-strings",
+  "unembed": false,
+  "concept": false
+ }
+]

@@ -1,0 +1,114 @@
+=== DELTA llama-1b ===
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 5969.67it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+llama-1b: unsloth/Llama-3.2-1B nL=16 late>=L10
+  country:France/Germany width=0.196 (n_layers=5)
+  country:Germany/Spain width=0.172 (n_layers=5)
+  country:Spain/Italy width=0.201 (n_layers=5)
+  country:Italy/Japan width=0.154 (n_layers=5)
+  country:Japan/Brazil width=0.135 (n_layers=5)
+  country:Brazil/China width=0.136 (n_layers=5)
+  country:China/Russia width=0.184 (n_layers=5)
+  country:Russia/Egypt width=0.16 (n_layers=5)
+  country:Egypt/India width=0.174 (n_layers=5)
+  country:India/Canada width=0.154 (n_layers=5)
+  country:Canada/Mexico width=0.195 (n_layers=5)
+  country:Mexico/France width=0.148 (n_layers=5)
+  idiom:bread/butter width=0.305 (n_layers=5)
+  idiom:salt/pepper width=0.327 (n_layers=5)
+  idiom:thunder/lightning width=0.427 (n_layers=5)
+  idiom:lock/key width=0.208 (n_layers=4)
+  scrambled:bread/chips width=0.209 (n_layers=5)
+  scrambled:salt/thread width=0.177 (n_layers=5)
+  scrambled:thunder/arrow width=0.23 (n_layers=5)
+  scrambled:lock/nail width=0.208 (n_layers=5)
+
+=== DELTA-IGNITION llama-1b: coherent width = 0.205 (n=16); scrambled = 0.206 (n=4) ===
+(normalized logit-difference 25-75%; ~0.5 = linear mixing, small = step)
+RESULTS SAVED
+=== DELTA 0.8B ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 8510.85it/s]
+0.8B: Qwen/Qwen3.5-0.8B nL=24 late>=L16
+  country:France/Germany width=0.323 (n_layers=7)
+  country:Germany/Spain width=0.328 (n_layers=7)
+  country:Spain/Italy width=0.234 (n_layers=7)
+  country:Italy/Japan width=0.187 (n_layers=7)
+  country:Japan/Brazil width=0.207 (n_layers=7)
+  country:Brazil/China width=0.235 (n_layers=7)
+  country:China/Russia width=0.291 (n_layers=7)
+  country:Russia/Egypt width=0.313 (n_layers=7)
+  country:Egypt/India width=0.255 (n_layers=7)
+  country:India/Canada width=0.182 (n_layers=7)
+  country:Canada/Mexico width=0.276 (n_layers=7)
+  country:Mexico/France width=0.273 (n_layers=7)
+  idiom:bread/butter width=0.305 (n_layers=7)
+  idiom:salt/pepper width=0.331 (n_layers=5)
+  idiom:thunder/lightning width=0.467 (n_layers=5)
+  idiom:lock/key width=0.253 (n_layers=5)
+  scrambled:bread/chips width=0.407 (n_layers=7)
+  scrambled:salt/thread width=0.151 (n_layers=7)
+  scrambled:thunder/arrow width=0.264 (n_layers=7)
+  scrambled:lock/nail width=0.248 (n_layers=7)
+
+=== DELTA-IGNITION 0.8B: coherent width = 0.279 (n=16); scrambled = 0.268 (n=4) ===
+(normalized logit-difference 25-75%; ~0.5 = linear mixing, small = step)
+RESULTS SAVED
+=== DELTA g3-1b ===
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights: 100%|██████████| 340/340 [00:00<00:00, 8324.36it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+g3-1b: unsloth/gemma-3-1b-pt nL=26 late>=L18
+  country:France/Germany width=0.324 (n_layers=4)
+  country:Germany/Spain width=0.467 (n_layers=4)
+  country:Spain/Italy width=0.531 (n_layers=6)
+  country:Italy/Japan width=0.228 (n_layers=4)
+  country:Japan/Brazil width=0.584 (n_layers=5)
+  country:Brazil/China width=0.499 (n_layers=3)
+  country:China/Russia width=None (n_layers=0)
+  country:Russia/Egypt width=0.304 (n_layers=1)
+  country:Egypt/India width=0.602 (n_layers=3)
+  country:India/Canada width=0.453 (n_layers=2)
+  country:Canada/Mexico width=None (n_layers=0)
+  country:Mexico/France width=0.503 (n_layers=4)
+  idiom:bread/butter width=0.537 (n_layers=4)
+  idiom:salt/pepper width=None (n_layers=0)
+  idiom:thunder/lightning width=None (n_layers=0)
+  idiom:lock/key width=None (n_layers=0)
+  scrambled:bread/chips width=0.137 (n_layers=2)
+  scrambled:salt/thread width=0.254 (n_layers=7)
+  scrambled:thunder/arrow width=0.509 (n_layers=7)
+  scrambled:lock/nail width=0.781 (n_layers=1)
+
+=== DELTA-IGNITION g3-1b: coherent width = 0.457 (n=11); scrambled = 0.42 (n=4) ===
+(normalized logit-difference 25-75%; ~0.5 = linear mixing, small = step)
+RESULTS SAVED
+=== DELTA 2.3B ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 1063/1951 [00:00<00:00, 10546.13it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10942.28it/s]
+2.3B: unsloth/gemma-4-E2B-it nL=35 late>=L24
+  country:France/Germany width=0.187 (n_layers=3)
+  country:Germany/Spain width=0.467 (n_layers=4)
+  country:Spain/Italy width=0.428 (n_layers=3)
+  country:Italy/Japan width=0.442 (n_layers=5)
+  country:Japan/Brazil width=0.418 (n_layers=3)
+  country:Brazil/China width=0.319 (n_layers=2)
+  country:China/Russia width=0.477 (n_layers=2)
+  country:Russia/Egypt width=0.495 (n_layers=6)
+  country:Egypt/India width=0.419 (n_layers=8)
+  country:India/Canada width=0.397 (n_layers=4)
+  country:Canada/Mexico width=0.545 (n_layers=1)
+  country:Mexico/France width=0.398 (n_layers=4)
+  idiom:bread/butter width=None (n_layers=0)
+  idiom:salt/pepper width=0.273 (n_layers=4)
+  idiom:thunder/lightning width=0.495 (n_layers=1)
+  idiom:lock/key width=0.235 (n_layers=6)
+  scrambled:bread/chips width=0.311 (n_layers=8)
+  scrambled:salt/thread width=0.378 (n_layers=10)
+  scrambled:thunder/arrow width=0.456 (n_layers=6)
+  scrambled:lock/nail width=0.365 (n_layers=6)
+
+=== DELTA-IGNITION 2.3B: coherent width = 0.4 (n=15); scrambled = 0.377 (n=4) ===
+(normalized logit-difference 25-75%; ~0.5 = linear mixing, small = step)
+RESULTS SAVED
+=== ALL DELTA DONE ===

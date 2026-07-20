@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  49%|████▊     | 950/1951 [00:00<00:00, 9498.31it/s]Loading weights:  97%|█████████▋| 1900/1951 [00:00<00:00, 8635.89it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8856.84it/s]
+=== ABLATION v3 (function vs content fluency) k=16 @ L18-28 ===
+  baseline             multihop logP=-8.77  func-word NLL=5.12  content-word NLL=4.56
+  concept k=16         multihop logP=-13.04  func-word NLL=8.17  content-word NLL=8.26
+  random k=16          multihop logP=-8.77  func-word NLL=6.07  content-word NLL=5.39
+
+  Δ from baseline (positive=worse):
+    concept k=16   Δmultihop=+4.27  Δfunc=+3.06  Δcontent=+3.70
+    random k=16    Δmultihop=-0.00  Δfunc=+0.95  Δcontent=+0.83
+RESULTS SAVED

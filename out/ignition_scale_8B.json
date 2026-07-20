@@ -1,0 +1,67 @@
+{
+ "size": "8B",
+ "n_layers": 36,
+ "late_band_from": 25,
+ "coherent_late_width": 0.078,
+ "coherent_n_pairs": 6,
+ "scrambled_late_width": 0.058,
+ "scrambled_n_pairs": 2,
+ "per_pair": [
+  {
+   "kind": "country",
+   "a": "France",
+   "b": "Germany",
+   "late_width": 0.10000000000000003,
+   "n_layers": 10
+  },
+  {
+   "kind": "country",
+   "a": "Germany",
+   "b": "Spain",
+   "late_width": 0.04999999999999993,
+   "n_layers": 10
+  },
+  {
+   "kind": "country",
+   "a": "Spain",
+   "b": "Italy",
+   "late_width": 0.09999999999999987,
+   "n_layers": 10
+  },
+  {
+   "kind": "country",
+   "a": "Italy",
+   "b": "Japan",
+   "late_width": 0.10000000000000003,
+   "n_layers": 10
+  },
+  {
+   "kind": "idiom",
+   "a": "bread",
+   "b": "butter",
+   "late_width": 0.06666666666666665,
+   "n_layers": 9
+  },
+  {
+   "kind": "idiom",
+   "a": "salt",
+   "b": "pepper",
+   "late_width": 0.04999999999999993,
+   "n_layers": 9
+  },
+  {
+   "kind": "scrambled",
+   "a": "bread",
+   "b": "chips",
+   "late_width": 0.04999999999999993,
+   "n_layers": 10
+  },
+  {
+   "kind": "scrambled",
+   "a": "salt",
+   "b": "thread",
+   "late_width": 0.06666666666666665,
+   "n_layers": 9
+  }
+ ]
+}

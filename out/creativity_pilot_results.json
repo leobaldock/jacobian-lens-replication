@@ -1,0 +1,86 @@
+[
+ {
+  "cond": "baseline",
+  "divergence": 0.835,
+  "coherence_nwords": 9.0,
+  "sample": [
+   null,
+   [
+    "quantum",
+    "velvet",
+    "velocity",
+    "murmur",
+    "algorithm",
+    "obsidian"
+   ]
+  ]
+ },
+ {
+  "cond": "temp1.2",
+  "divergence": 0.84,
+  "coherence_nwords": 9.0,
+  "sample": [
+   null,
+   [
+    "quantum",
+    "velvet",
+    "bicycle",
+    "algorithm",
+    "nebula",
+    "laughter"
+   ]
+  ]
+ },
+ {
+  "cond": "rand_inject_s0.5",
+  "divergence": 0.851,
+  "coherence_nwords": 9.0,
+  "sample": [
+   "__rand__",
+   [
+    "quantum",
+    "velvet",
+    "velocity",
+    "symphony",
+    "pebble",
+    "gravity"
+   ]
+  ]
+ },
+ {
+  "cond": "concept_inject_s0.5",
+  "divergence": 0.849,
+  "coherence_nwords": 10.0,
+  "sample": [
+   "volcano",
+   [
+    "quantum",
+    "banana",
+    "symphony",
+    "gravity",
+    "volcano",
+    "keyboard"
+   ]
+  ]
+ },
+ {
+  "cond": "concept_inject_s1.0",
+  "divergence": 0.0,
+  "coherence_nwords": 0.2,
+  "sample": [
+   "volcano",
+   [
+    "water"
+   ]
+  ]
+ },
+ {
+  "cond": "concept_inject_s2.0",
+  "divergence": 0.0,
+  "coherence_nwords": 0.0,
+  "sample": [
+   "volcano",
+   []
+  ]
+ }
+]

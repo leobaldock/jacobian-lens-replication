@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 1131/1951 [00:00<00:00, 11294.88it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 10789.44it/s]
+  ['oceans', 'tigers', 'planets']: per-position readable=0.23/3  distinct-across-positions=2/3
+  ['mountains', 'guitars', 'castles']: per-position readable=0.54/3  distinct-across-positions=2/3
+  ['rivers', 'diamonds', 'comets']: per-position readable=0.15/3  distinct-across-positions=1/3
+  ['forests', 'engines', 'temples']: per-position readable=0.08/3  distinct-across-positions=1/3
+  ['harbors', 'violins', 'glaciers']: per-position readable=0.00/3  distinct-across-positions=0/3
+  ['deserts', 'eagles', 'cathedrals']: per-position readable=0.15/3  distinct-across-positions=2/3
+
+=== PER-POSITION CAPACITY (k=3, n=6) ===
+  mean per-position parallel count: 0.19/3
+  mean distinct-across-positions: 1.33/3
+  verdict: SERIAL (rotates)
+RESULTS SAVED

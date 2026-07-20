@@ -1,0 +1,352 @@
+{
+ "prompt": "The Eiffel Tower is located in the city of",
+ "rows": [
+  {
+   "layer": 0,
+   "top5": [
+    " ,",
+    " ;",
+    " .",
+    " \u060c",
+    " )"
+   ]
+  },
+  {
+   "layer": 1,
+   "top5": [
+    " )",
+    " }",
+    " ,",
+    " .",
+    " )."
+   ]
+  },
+  {
+   "layer": 2,
+   "top5": [
+    " .",
+    " ,",
+    " \u060c",
+    " unrival",
+    " thirty"
+   ]
+  },
+  {
+   "layer": 3,
+   "top5": [
+    "\u2014",
+    "--",
+    ")\u2014",
+    "?\u2014",
+    "\"\u2014"
+   ]
+  },
+  {
+   "layer": 4,
+   "top5": [
+    " civic",
+    " town",
+    " United",
+    " America",
+    " location"
+   ]
+  },
+  {
+   "layer": 5,
+   "top5": [
+    " cities",
+    " said",
+    " people",
+    " great",
+    " many"
+   ]
+  },
+  {
+   "layer": 6,
+   "top5": [
+    " town",
+    " city",
+    " district",
+    " City",
+    " country"
+   ]
+  },
+  {
+   "layer": 7,
+   "top5": [
+    " local",
+    " people",
+    " land",
+    " name",
+    " said"
+   ]
+  },
+  {
+   "layer": 8,
+   "top5": [
+    " cities",
+    " City",
+    " urban",
+    " town",
+    " city"
+   ]
+  },
+  {
+   "layer": 9,
+   "top5": [
+    " country",
+    " United",
+    " town",
+    " City",
+    " city"
+   ]
+  },
+  {
+   "layer": 10,
+   "top5": [
+    "name",
+    " .",
+    " where",
+    " which",
+    ")."
+   ]
+  },
+  {
+   "layer": 11,
+   "top5": [
+    " country",
+    " cities",
+    " metropolis",
+    " municipality",
+    " city"
+   ]
+  },
+  {
+   "layer": 12,
+   "top5": [
+    " municipality",
+    " town",
+    " metropolis",
+    " city",
+    " country"
+   ]
+  },
+  {
+   "layer": 13,
+   "top5": [
+    "OF",
+    " of",
+    "of",
+    "\uae30\uc758",
+    "EndOf"
+   ]
+  },
+  {
+   "layer": 14,
+   "top5": [
+    ".",
+    "\u308b\u3053\u3068\u304c\u3067\u304d\u308b",
+    " \u06af\u06cc\u0627\u06d4",
+    "\u3002",
+    "`."
+   ]
+  },
+  {
+   "layer": 15,
+   "top5": [
+    " \u3002",
+    "\u3002.",
+    "\u3002",
+    ".",
+    "\u0627\u06d4"
+   ]
+  },
+  {
+   "layer": 16,
+   "top5": [
+    " \u3002",
+    "\u3002.",
+    "\u3002",
+    ".\u3002",
+    "\u121d\u1362"
+   ]
+  },
+  {
+   "layer": 17,
+   "top5": [
+    "\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+    " \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28",
+    " \u3002",
+    " \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14",
+    " Amerika"
+   ]
+  },
+  {
+   "layer": 18,
+   "top5": [
+    "\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+    " \u0645\u062f\u064a\u0646\u0629",
+    " \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14",
+    " \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28",
+    "\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14"
+   ]
+  },
+  {
+   "layer": 19,
+   "top5": [
+    "\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+    " \u0645\u062f\u064a\u0646\u0629",
+    " Amerika",
+    " \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28",
+    " \u015fehr"
+   ]
+  },
+  {
+   "layer": 20,
+   "top5": [
+    "\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+    " \u0645\u062f\u064a\u0646\u0629",
+    " Amerika",
+    " \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28",
+    " \u0130stanbul"
+   ]
+  },
+  {
+   "layer": 21,
+   "top5": [
+    "\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+    " Amerika",
+    " \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28",
+    " Inglaterra",
+    " Alexandria"
+   ]
+  },
+  {
+   "layer": 22,
+   "top5": [
+    " Amerika",
+    "\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+    " Alexandria",
+    " Inglaterra",
+    " \u00c1frica"
+   ]
+  },
+  {
+   "layer": 23,
+   "top5": [
+    " Alexandria",
+    " Amerika",
+    " Tokyo",
+    " Constantinople",
+    " America"
+   ]
+  },
+  {
+   "layer": 24,
+   "top5": [
+    " Alexandria",
+    " Istanbul",
+    " Constantinople",
+    " Tokyo",
+    " Ciudad"
+   ]
+  },
+  {
+   "layer": 25,
+   "top5": [
+    " Paris",
+    " Constantinople",
+    " France",
+    " Eiffel",
+    " Versailles"
+   ]
+  },
+  {
+   "layer": 26,
+   "top5": [
+    " Paris",
+    "\ud83d\uddfc",
+    " Eiffel",
+    " France",
+    "Paris"
+   ]
+  },
+  {
+   "layer": 27,
+   "top5": [
+    " Paris",
+    " Eiffel",
+    "Paris",
+    "\ud83d\uddfc",
+    " Tokyo"
+   ]
+  },
+  {
+   "layer": 28,
+   "top5": [
+    " Paris",
+    " Eiffel",
+    "\u5df4\u9ece",
+    " Parisian",
+    "Paris"
+   ]
+  },
+  {
+   "layer": 29,
+   "top5": [
+    " Paris",
+    "Paris",
+    "\u5df4\u9ece",
+    " Parisian",
+    " Eiffel"
+   ]
+  },
+  {
+   "layer": 30,
+   "top5": [
+    " Paris",
+    "Paris",
+    "\ud83d\uddfc",
+    " Parisian",
+    " Eiffel"
+   ]
+  },
+  {
+   "layer": 31,
+   "top5": [
+    " Paris",
+    "Paris",
+    " Parisian",
+    " Par\u00eds",
+    " France"
+   ]
+  },
+  {
+   "layer": 32,
+   "top5": [
+    " Paris",
+    "Paris",
+    " Par\u00eds",
+    "\u30d1\u30ea",
+    "\u5df4\u9ece"
+   ]
+  },
+  {
+   "layer": 33,
+   "top5": [
+    " Paris",
+    "Paris",
+    " Par\u00eds",
+    " Parisian",
+    " paris"
+   ]
+  }
+ ],
+ "model_final_top5": [
+  " Paris",
+  " **",
+  "...",
+  "**",
+  "\n"
+ ]
+}
